@@ -1,0 +1,47 @@
+# Reconstruction guide
+
+These steps describe the recorded experimental design. Exact recovery depends on having the same data snapshots, original partition assignments, code and checkpoints. Some download dates, random states, preprocessing details and software versions remain unavailable. Newly trained models may produce different outputs.
+
+## 1. Assemble the data locally
+
+1. Obtain [QADI](https://aclanthology.org/2021.wanlp-1.1/) and [NADI-2023](https://aclanthology.org/2023.arabicnlp-1.62/) through the providers. Keep MA, DZ, TN and LY. Use 8,000 QADI training tweets per country (sampling seed 42), official QADI development and test splits, and the NADI-2023 development split as an external test. Do not tune on the latter. The NADI-2021 and MADAR script census is separate.
+2. Replace URLs and mentions with placeholders. Keep Arabic, Latin, digits and spaces. Treat line breaks as spaces, shorten runs of three or more identical characters to two and collapse extra spaces. Keep Arabizi digits. Preserve item order, IDs and labels privately across the two scripts.
+3. Acquire [MYC](https://github.com/MouadJb/MYC), [NArabizi](https://github.com/UniversalDependencies/UD_Maghrebi_Arabic_French-Arabizi) and [TUNIZI](https://github.com/chaymafourati/TUNIZI-Sentiment-Analysis-Tunisian-Arabizi-Dataset). Check counts after filtering and deduplication. MYC has 12,543 Arabic, 4,439 Latin and 1,479 mixed texts. The Algerian and Tunisian natural evaluations use 1,286 and 2,949 items. Only the three natural Latin-script sets enter combined macro recall. Corpus membership acts as the country label.
+4. The parallel resource of [Touileb and Barnes](https://aclanthology.org/2021.findings-acl.324/) overlaps 1,230 of the 1,286 normalized NArabizi sentences. Exclude it from transliterator training.
+
+## 2. Build the transliterators and paired evaluation sets
+
+- Use Moroccan Arabic/Arabizi sentence pairs from [DODa](https://github.com/darija-open-dataset/dataset) (47,858) and Tunisian pairs rebuilt from token annotations in [TArC](https://github.com/eligugliotta/tarc) (3,798). Group by a hash of the Arabic side for the 90/5/5 train, development and test split. Reuse the original split files if available. The exact hash-to-partition implementation is not bundled.
+- Fine-tune separate google/byt5-small models in the two directions. Use Adafactor, learning rate 0.001, 200 warm-up steps, effective batch size 32, three epochs, maximum 512 bytes per side, evaluation every 500 steps and the checkpoint with the lowest development loss. Upsample Tunisian training pairs sixfold. Use four-beam decoding. Normalize half the forward training inputs toward tweet spelling of word-final ta marbuta. Provide no country tag. Lowercase Arabizi input for reverse transliteration.
+- For the forward model, process Arabic-token spans of up to 20 tokens. Copy Latin tokens and placeholders. Reject an item when any transliterated span has output/input length ratio outside [0.6, 2.0]. Use the **same retained IDs** for both sides. Confirm 1,435/1,440 QADI test and 397/400 NADI development pairs. Training augmentation keeps the Arabic originals. For the reverse front-end rewrite all Latin-letter spans of up to 20 tokens, including French, with a generation budget of twice the input bytes plus 16.
+- For generator validation use Arabic-only source pairs and tweet-style input. Score pooled edit distances divided by reference lengths at character and word level. Collapse whitespace for both directions and lowercase for generator scoring. Check the rule predictions with `baseline.rule_translit`. The generator passed its pooled character-error criterion on Moroccan pairs and failed on Tunisian pairs. Generated twins can alter content and spelling cues.
+
+## 3. Classification and comparisons
+
+Use seed order 42, 13, 77, 123, 2026. Fine-tune a linear classification head and encoder with learning rate 0.00002, batch size 64, three epochs, weight decay 0.01, length 128 and checkpoint selection by QADI development macro-F1. XLM-R uses 0.00001 with 10% warm-up. The character SVM uses TF-IDF 3–7 grams, minimum document frequency 2, sublinear term frequency, balanced classes and one fit.
+
+| Code | Condition |
+|---|---|
+| C0, C0r | UBC-NLP/MARBERTv2 on Arabic script, first run and rerun |
+| C1 | Remove Latin-bearing tokens except all-caps placeholders, drop two empty items |
+| C2, C2r | MARBERTv2 with generated training and development twins, first run and rerun |
+| C3 | Sampled twins, top-p 0.95 and temperature 1 |
+| C4, C5 | Reverse transliteration followed by C0r and C2r respectively |
+| C6a, C6 | FacebookAI/xlm-roberta-base without and with twins |
+| S0-dz, S2-dz | alger-ia/dziribert without and with twins |
+| S0-mix, S2-mix | SI2M-Lab/DarijaBERT-mix without and with twins |
+| S2-az | SI2M-Lab/DarijaBERT-arabizi with twins |
+| F | Average C5 and S2-dz probability vectors |
+| Fctl-seed, Fctl-C2r | Average C5 with the next cyclic C5 seed or the matching C2r seed |
+
+For a bootstrap draw, sample seeds and items with replacement. Keep paired predictions aligned. For distinct MYC subsets share the seed draw and sample items separately. Use 10,000 replicates and unadjusted 2.5 and 97.5 percentiles. Count ties in both tails. With m the smaller tail count, use min(1, 2(1+m)/10001) and Holm correction within each listed family. In the main test file group by the family column. Direct and Arabic-script tests are two additional families. Each density method forms its own family of 12.
+
+## 4. Density analysis
+
+Use the Universal Dependencies revision and split digests in `results/density_method.json`. Parse train, dev and test with `analysis.density.parse_ud`. Deduplicate on sentence text and align normalized text keys bijectively with the local evaluation order. Count both LangO=fr and lango=fr on integer-ID words. Divide the sum by word count per sentence. The corrected bin sizes are 341, 395, 331, 219. For MYC mixed use the fraction of whitespace tokens containing a Latin character, with upper-inclusive cutoffs 0.25, 0.5 and 0.75.
+
+Pass dictionaries keyed by `narabizi` and `myc_mixed` to `analysis.density.evaluate(assignment, correct)`. Assign each item a zero-based bin number. Supply binary correctness arrays of shape (6, 5, items) in C0r, C4, C5, S0-dz, S2-dz, F order. The primary calculation restarts the random generator separately for each bin. The sensitivity calculation explicitly shares model seed draws across the two bins and samples their items separately. Both use low minus high.
+
+## Scope
+
+The offline verifier checks exported values and arithmetic. Training, individual predictions, overlap detection, human assessment and the complete calibration pipeline cannot be regenerated from these aggregates alone. Local reproductions should document the snapshots, split code, environment and deviations used.

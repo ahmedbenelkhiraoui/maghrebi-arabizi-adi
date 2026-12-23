@@ -1,0 +1,55 @@
+{
+  "ud_repository": "UniversalDependencies/UD_Maghrebi_Arabic_French-Arabizi",
+  "commit": "5735bd2d65e587570cdd64e8bfa7d8373e35d0e6",
+  "sha256": {
+    "train": "465587d76fcbc3370d721aa98e6840505fe4b54ce925f259d6373529c42778ca",
+    "dev": "2097ba9c498ddf050b4492bb1a361ee538d3683962fae42ccd9f5d9c124ae7bc",
+    "test": "87e10a957d770e1bc30dc021bcda49fbe4e2a2d245463f595c147e7164923432"
+  },
+  "rows": 1286,
+  "variant_sentences": 16,
+  "changed_sentences": 13,
+  "historical_to_corrected": [
+    [
+      341,
+      5,
+      3,
+      5
+    ],
+    [
+      0,
+      390,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      328,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      214
+    ]
+  ],
+  "mean_historical": 0.2614374237099376,
+  "mean_corrected": 0.2655355115648015,
+  "french_share": "Per sentence, count integer-ID words tagged LangO=fr or lango=fr, divided by all integer-ID words. Average sentence shares equally.",
+  "bins": "NArabizi: 0, (0,.25], (.25,.5], (.5,1]. MYC mixed: [0,.25], (.25,.5], (.5,.75], (.75,1]. Zero-based indices.",
+  "validation": "All 1286 unique normalized text keys, old shares, 60 saved predictions and 2 tables checked against Notebook 13 snapshot and historical aggregate checks. Positional IDs do not prove earlier provenance.",
+  "bootstrap": "Gap is low minus high. Original restarts RNG for each bin. Paired uses shared model seeds and independent per-bin item draws from the 21 December procedure. Both use unadjusted percentile intervals, two-sided capped add-one tails with ties on both sides, Holm over all 12 per method and data version.",
+  "model_seeds": [
+    42,
+    13,
+    77,
+    123,
+    2026
+  ],
+  "root_seed": 42,
+  "replicates": 10000,
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+}

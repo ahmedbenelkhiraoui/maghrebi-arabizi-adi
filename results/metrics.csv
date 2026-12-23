@@ -1,0 +1,2105 @@
+table,condition,scope,quantity,full,saved
+natural,C0,combined,P_nat_MA,0.7500278530196804,0.75
+natural,C0,combined,SD P_nat_MA,0.019783767529688915,
+natural,C0,combined,F_nat_MA,0.24861072485874006,
+natural,C0,combined,SD F_nat_MA,0.02279272537103539,
+natural,C0,combined,R_MA,0.1494480738905159,0.1494
+natural,C0,combined,SD R_MA,0.01715863584930702,
+natural,C0,combined,P_nat_DZ,0.14142359397925122,0.1414
+natural,C0,combined,SD P_nat_DZ,0.026676993773179575,
+natural,C0,combined,F_nat_DZ,0.08190562606241976,
+natural,C0,combined,SD F_nat_DZ,0.014851478190853857,
+natural,C0,combined,R_DZ,0.05816485225505443,0.0582
+natural,C0,combined,SD R_DZ,0.011735396255000611,
+natural,C0,combined,P_nat_TN,0.3786820364045023,0.3787
+natural,C0,combined,SD P_nat_TN,0.003623504734840373,
+natural,C0,combined,F_nat_TN,0.5337631997470567,
+natural,C0,combined,SD F_nat_TN,0.001826512522801967,
+natural,C0,combined,R_TN,0.9043065445913869,0.9043
+natural,C0,combined,SD R_TN,0.012841744655656063,
+natural,C0,combined,macroF1_natural,0.28809318355607216,0.2881
+natural,C0,combined,SD macroF1_natural,0.012039429848231501,
+natural,C0,combined,macro_recall,0.3706398235789857,0.3706
+natural,C0,combined,SD macro_recall,0.006032598735983156,
+natural,C0,combined,P_bal_MA,0.5726305403280738,0.5726
+natural,C0,combined,SD P_bal_MA,0.03183653314724411,
+natural,C0,combined,F_bal_MA,0.23615413740987162,
+natural,C0,combined,SD F_bal_MA,0.019910100220140118,
+natural,C0,combined,P_bal_DZ,0.33340141757921915,0.3334
+natural,C0,combined,SD P_bal_DZ,0.04956989165275094,
+natural,C0,combined,F_bal_DZ,0.09871674388771659,
+natural,C0,combined,SD F_bal_DZ,0.018282517506011356,
+natural,C0,combined,P_bal_TN,0.3601111189347892,0.3601
+natural,C0,combined,SD P_bal_TN,0.00391940175073221,
+natural,C0,combined,F_bal_TN,0.5150468909975447,
+natural,C0,combined,SD F_bal_TN,0.0032466016952263587,
+natural,C0,combined,macroF1_balanced,0.2833059240983777,0.2833
+natural,C0,combined,SD macroF1_balanced,0.012235438888917491,
+share labelled Tunisian,C0,qadi_test_az,pred_TN,0.6820905923344949,
+share labelled Tunisian,C0,nadi23_test_az,pred_TN,0.7234256926952141,
+share labelled Tunisian,C0,myc_latin,pred_TN,0.7325974318540212,
+share labelled Tunisian,C0,narabizi,pred_TN,0.8748055987558321,
+share labelled Tunisian,C0,tunizi,pred_TN,0.9043065445913869,
+natural,C1,combined,P_nat_MA,0.7372040869635947,0.7372
+natural,C1,combined,SD P_nat_MA,0.0373209309471947,
+natural,C1,combined,F_nat_MA,0.359542329302696,
+natural,C1,combined,SD F_nat_MA,0.10221064055486803,
+natural,C1,combined,R_MA,0.25149808515431404,0.2515
+natural,C1,combined,SD R_MA,0.1103868401939202,
+natural,C1,combined,P_nat_DZ,0.18464880361659178,0.1846
+natural,C1,combined,SD P_nat_DZ,0.02022979355367653,
+natural,C1,combined,F_nat_DZ,0.14638424036123285,
+natural,C1,combined,SD F_nat_DZ,0.018138533978815673,
+natural,C1,combined,R_DZ,0.12503888024883358,0.125
+natural,C1,combined,SD R_DZ,0.02677220645030086,
+natural,C1,combined,P_nat_TN,0.40374964828696525,0.4037
+natural,C1,combined,SD P_nat_TN,0.02922574498043394,
+natural,C1,combined,F_nat_TN,0.5278253240668731,
+natural,C1,combined,SD F_nat_TN,0.008142345837805898,
+natural,C1,combined,R_TN,0.7850118684299763,0.785
+natural,C1,combined,SD R_TN,0.11016166222828169,
+natural,C1,combined,macroF1_natural,0.34458396457693397,0.3446
+natural,C1,combined,SD macroF1_natural,0.036538525316651776,
+natural,C1,combined,macro_recall,0.38718294461104136,0.3872
+natural,C1,combined,SD macro_recall,0.01734688394007554,
+natural,C1,combined,P_bal_MA,0.5639658570964124,0.564
+natural,C1,combined,SD P_bal_MA,0.04804820893398292,
+natural,C1,combined,F_bal_MA,0.3298466664842915,
+natural,C1,combined,SD F_bal_MA,0.07996731837741786,
+natural,C1,combined,P_bal_DZ,0.40311173715155224,0.4031
+natural,C1,combined,SD P_bal_DZ,0.030994460398440594,
+natural,C1,combined,F_bal_DZ,0.18860778651224427,
+natural,C1,combined,SD F_bal_DZ,0.03050581800381808,
+natural,C1,combined,P_bal_TN,0.3754643216781966,0.3755
+natural,C1,combined,SD P_bal_TN,0.015927708600529087,
+natural,C1,combined,F_bal_TN,0.5042825006972489,
+natural,C1,combined,SD F_bal_TN,0.01366935071513347,
+natural,C1,combined,macroF1_balanced,0.3409123178979282,0.3409
+natural,C1,combined,SD macroF1_balanced,0.028067396238668305,
+share labelled Tunisian,C1,qadi_test_az,pred_TN,0.44613240418118466,
+share labelled Tunisian,C1,nadi23_test_az,pred_TN,0.4896725440806045,
+share labelled Tunisian,C1,myc_latin,pred_TN,0.5714350078846587,
+share labelled Tunisian,C1,narabizi,pred_TN,0.748367029548989,
+share labelled Tunisian,C1,tunizi,pred_TN,0.7850118684299763,
+natural,C2,combined,P_nat_MA,0.8799026786599967,0.8799
+natural,C2,combined,SD P_nat_MA,0.002225321487363632,
+natural,C2,combined,F_nat_MA,0.45836945973620596,
+natural,C2,combined,SD F_nat_MA,0.006435054253900459,
+natural,C2,combined,R_MA,0.3099346699707141,0.3099
+natural,C2,combined,SD R_MA,0.00586652519324929,
+natural,C2,combined,P_nat_DZ,0.30616950782678665,0.3062
+natural,C2,combined,SD P_nat_DZ,0.04164983970629335,
+natural,C2,combined,F_nat_DZ,0.19726643849046063,
+natural,C2,combined,SD F_nat_DZ,0.015421461111797593,
+natural,C2,combined,R_DZ,0.14618973561430793,0.1462
+natural,C2,combined,SD R_DZ,0.010490464668143108,
+natural,C2,combined,P_nat_TN,0.457378596306025,0.4574
+natural,C2,combined,SD P_nat_TN,0.006222025666865851,
+natural,C2,combined,F_nat_TN,0.548808391669952,
+natural,C2,combined,SD F_nat_TN,0.012555521598602036,
+natural,C2,combined,R_TN,0.6863343506273313,0.6863
+natural,C2,combined,SD R_TN,0.027877073076791072,
+natural,C2,combined,macroF1_natural,0.4014814299655395,0.4015
+natural,C2,combined,SD macroF1_natural,0.009561450294796015,
+natural,C2,combined,macro_recall,0.38081958540411776,0.3808
+natural,C2,combined,SD macro_recall,0.011994604427937013,
+natural,C2,combined,P_bal_MA,0.7439992768171053,0.744
+natural,C2,combined,SD P_bal_MA,0.0037322486018317304,
+natural,C2,combined,F_bal_MA,0.4375462787116513,
+natural,C2,combined,SD F_bal_MA,0.0059116772555445575,
+natural,C2,combined,P_bal_DZ,0.5671430110707416,0.5671
+natural,C2,combined,SD P_bal_DZ,0.04894303384941918,
+natural,C2,combined,F_bal_DZ,0.2322178232713735,
+natural,C2,combined,SD F_bal_DZ,0.01552623625397058,
+natural,C2,combined,P_bal_TN,0.4049757498075076,0.405
+natural,C2,combined,SD P_bal_TN,0.007240894874290792,
+natural,C2,combined,F_bal_TN,0.509306115467582,
+natural,C2,combined,SD F_bal_TN,0.012975774984782869,
+natural,C2,combined,macroF1_balanced,0.3930234058168689,0.393
+natural,C2,combined,SD macroF1_balanced,0.009689247394795908,
+natural,C3,combined,P_nat_MA,0.8852029800114775,0.8852
+natural,C3,combined,SD P_nat_MA,0.007807814924921207,
+natural,C3,combined,F_nat_MA,0.46800255315773337,
+natural,C3,combined,SD F_nat_MA,0.008513532939738583,
+natural,C3,combined,R_MA,0.31813471502590673,0.3181
+natural,C3,combined,SD R_MA,0.007628045031788525,
+natural,C3,combined,P_nat_DZ,0.305313011543679,0.3053
+natural,C3,combined,SD P_nat_DZ,0.03062652967543909,
+natural,C3,combined,F_nat_DZ,0.21014351551487281,
+natural,C3,combined,SD F_nat_DZ,0.024101338285325236,
+natural,C3,combined,R_DZ,0.16080870917573872,0.1608
+natural,C3,combined,SD R_DZ,0.02150130490749124,
+natural,C3,combined,P_nat_TN,0.46140636442533445,0.4614
+natural,C3,combined,SD P_nat_TN,0.010645983437725541,
+natural,C3,combined,F_nat_TN,0.5410438894783365,
+natural,C3,combined,SD F_nat_TN,0.011065181971100447,
+natural,C3,combined,R_TN,0.6561546286876908,0.6562
+natural,C3,combined,SD R_TN,0.03915605579270602,
+natural,C3,combined,macroF1_natural,0.4063966527169809,0.4064
+natural,C3,combined,SD macroF1_natural,0.013071729645099183,
+natural,C3,combined,macro_recall,0.37836601762977873,0.3784
+natural,C3,combined,SD macro_recall,0.01755372585234968,
+natural,C3,combined,P_bal_MA,0.7509300928709839,0.7509
+natural,C3,combined,SD P_bal_MA,0.017751737701790424,
+natural,C3,combined,F_bal_MA,0.4468417460537152,
+natural,C3,combined,SD F_bal_MA,0.008695853191493458,
+natural,C3,combined,P_bal_DZ,0.5680117500965814,0.568
+natural,C3,combined,SD P_bal_DZ,0.032615474518691755,
+natural,C3,combined,F_bal_DZ,0.2501375551027573,
+natural,C3,combined,SD F_bal_DZ,0.028415742498634135,
+natural,C3,combined,P_bal_TN,0.4051134896713179,0.4051
+natural,C3,combined,SD P_bal_TN,0.007878318841241277,
+natural,C3,combined,F_bal_TN,0.500533509257284,
+natural,C3,combined,SD F_bal_TN,0.014244700292995575,
+natural,C3,combined,macroF1_balanced,0.39917093680458554,0.3992
+natural,C3,combined,SD macroF1_balanced,0.015426212615907094,
+natural,C0r,combined,P_nat_MA,0.7530047287542776,0.753
+natural,C0r,combined,SD P_nat_MA,0.020268551526749175,
+natural,C0r,combined,F_nat_MA,0.22987055213681953,
+natural,C0r,combined,SD F_nat_MA,0.03891937040175458,
+natural,C0r,combined,R_MA,0.13665239918900654,0.1367
+natural,C0r,combined,SD R_MA,0.027655081286140294,
+natural,C0r,combined,P_nat_DZ,0.14151007075830138,0.1415
+natural,C0r,combined,SD P_nat_DZ,0.01679111523273354,
+natural,C0r,combined,F_nat_DZ,0.0787576138050525,
+natural,C0r,combined,SD F_nat_DZ,0.014578802742598923,
+natural,C0r,combined,R_DZ,0.05536547433903577,0.0554
+natural,C0r,combined,SD R_DZ,0.012542360904296083,
+natural,C0r,combined,P_nat_TN,0.3754322303435786,0.3754
+natural,C0r,combined,SD P_nat_TN,0.007988464200719105,
+natural,C0r,combined,F_nat_TN,0.531763959327739,
+natural,C0r,combined,SD F_nat_TN,0.004472432648228942,
+natural,C0r,combined,R_TN,0.9125127161749745,0.9125
+natural,C0r,combined,SD R_TN,0.02231563716491762,
+natural,C0r,combined,macroF1_natural,0.28013070842320364,0.2801
+natural,C0r,combined,SD macroF1_natural,0.01823385702543216,
+natural,C0r,combined,macro_recall,0.36817686323433896,0.3682
+natural,C0r,combined,SD macro_recall,0.006110043281745098,
+natural,C0r,combined,P_bal_MA,0.5734671566698494,0.5735
+natural,C0r,combined,SD P_bal_MA,0.03210914023653526,
+natural,C0r,combined,F_bal_MA,0.2187286968580636,
+natural,C0r,combined,SD F_bal_MA,0.03451451296841102,
+natural,C0r,combined,P_bal_DZ,0.3350294485241296,0.335
+natural,C0r,combined,SD P_bal_DZ,0.030113191779067478,
+natural,C0r,combined,F_bal_DZ,0.09445218508659266,
+natural,C0r,combined,SD F_bal_DZ,0.019221508662981886,
+natural,C0r,combined,P_bal_TN,0.35833907144281896,0.3583
+natural,C0r,combined,SD P_bal_TN,0.006061773693490447,
+natural,C0r,combined,F_bal_TN,0.5144331893868531,
+natural,C0r,combined,SD F_bal_TN,0.0037453439165285604,
+natural,C0r,combined,macroF1_balanced,0.2758713571105032,0.2759
+natural,C0r,combined,SD macroF1_balanced,0.017800463520455615,
+share labelled Tunisian,C0r,qadi_test_az,pred_TN,0.6917073170731707,
+share labelled Tunisian,C0r,nadi23_test_az,pred_TN,0.7299748110831235,
+share labelled Tunisian,C0r,myc_latin,pred_TN,0.7548997521964407,
+share labelled Tunisian,C0r,narabizi,pred_TN,0.8807153965785381,
+share labelled Tunisian,C0r,tunizi,pred_TN,0.9125127161749745,
+natural,C4,combined,P_nat_MA,0.8541524053804936,0.8542
+natural,C4,combined,SD P_nat_MA,0.006347669672012057,
+natural,C4,combined,F_nat_MA,0.647409592228938,
+natural,C4,combined,SD F_nat_MA,0.011992489349782705,
+natural,C4,combined,R_MA,0.5215138544717278,0.5215
+natural,C4,combined,SD R_MA,0.016823152812366973,
+natural,C4,combined,P_nat_DZ,0.2793696690274721,0.2794
+natural,C4,combined,SD P_nat_DZ,0.030401856217980514,
+natural,C4,combined,F_nat_DZ,0.26521752940542115,
+natural,C4,combined,SD F_nat_DZ,0.010516973809434008,
+natural,C4,combined,R_DZ,0.2555209953343701,0.2555
+natural,C4,combined,SD R_DZ,0.017308306010513516,
+natural,C4,combined,P_nat_TN,0.5248225190729903,0.5248
+natural,C4,combined,SD P_nat_TN,0.012558960195295019,
+natural,C4,combined,F_nat_TN,0.5903579389195197,
+natural,C4,combined,SD F_nat_TN,0.005416561733272276,
+natural,C4,combined,R_TN,0.6754153950491691,0.6754
+natural,C4,combined,SD R_TN,0.017599676183990328,
+natural,C4,combined,macroF1_natural,0.5009950201846264,0.501
+natural,C4,combined,SD macroF1_natural,0.006961632813506817,
+natural,C4,combined,macro_recall,0.48415008161842243,0.4842
+natural,C4,combined,SD macro_recall,0.006705531616354144,
+natural,C4,combined,P_bal_MA,0.712107461561303,0.7121
+natural,C4,combined,SD P_bal_MA,0.009430593923960558,
+natural,C4,combined,F_bal_MA,0.6018790957408494,
+natural,C4,combined,SD F_bal_MA,0.010856243978643218,
+natural,C4,combined,P_bal_DZ,0.5291039644347657,0.5291
+natural,C4,combined,SD P_bal_DZ,0.03725431970359325,
+natural,C4,combined,F_bal_DZ,0.34346120502737226,
+natural,C4,combined,SD F_bal_DZ,0.012165891539132943,
+natural,C4,combined,P_bal_TN,0.4540056086798689,0.454
+natural,C4,combined,SD P_bal_TN,0.007687694729970153,
+natural,C4,combined,F_bal_TN,0.5428105869742332,
+natural,C4,combined,SD F_bal_TN,0.004872961273054954,
+natural,C4,combined,macroF1_balanced,0.49605029591415173,0.4961
+natural,C4,combined,SD macroF1_balanced,0.006586222022713267,
+natural,C2r,combined,P_nat_MA,0.8848706167299081,0.8849
+natural,C2r,combined,SD P_nat_MA,0.004127532122106703,
+natural,C2r,combined,F_nat_MA,0.45474539512475215,
+natural,C2r,combined,SD F_nat_MA,0.011055767499086221,
+natural,C2r,combined,R_MA,0.3060599234061726,0.3061
+natural,C2r,combined,SD R_MA,0.009590090619545,
+natural,C2r,combined,P_nat_DZ,0.3226170861101202,0.3226
+natural,C2r,combined,SD P_nat_DZ,0.02959087291434283,
+natural,C2r,combined,F_nat_DZ,0.20533654126325412,
+natural,C2r,combined,SD F_nat_DZ,0.00405401036971787,
+natural,C2r,combined,R_DZ,0.15132192846034215,0.1513
+natural,C2r,combined,SD R_DZ,0.005598755832037328,
+natural,C2r,combined,P_nat_TN,0.459264715351232,0.4593
+natural,C2r,combined,SD P_nat_TN,0.009763841422752342,
+natural,C2r,combined,F_nat_TN,0.5449011579429236,
+natural,C2r,combined,SD F_nat_TN,0.012243484247035525,
+natural,C2r,combined,R_TN,0.6714818582570363,0.6715
+natural,C2r,combined,SD R_TN,0.0365379628468108,
+natural,C2r,combined,macroF1_natural,0.40166103144364323,0.4017
+natural,C2r,combined,SD macroF1_natural,0.007217366562601561,
+natural,C2r,combined,macro_recall,0.376287903374517,0.3763
+natural,C2r,combined,SD macro_recall,0.013708037150151542,
+natural,C2r,combined,P_bal_MA,0.7473463107105657,0.7473
+natural,C2r,combined,SD P_bal_MA,0.0116540245466073,
+natural,C2r,combined,F_bal_MA,0.434243787469032,
+natural,C2r,combined,SD F_bal_MA,0.011481697704718926,
+natural,C2r,combined,P_bal_DZ,0.5880995866320227,0.5881
+natural,C2r,combined,SD P_bal_DZ,0.032494779827354915,
+natural,C2r,combined,F_bal_DZ,0.2404142990521235,
+natural,C2r,combined,SD F_bal_DZ,0.005374365160320054,
+natural,C2r,combined,P_bal_TN,0.40611638240211134,0.4061
+natural,C2r,combined,SD P_bal_TN,0.007320337684511676,
+natural,C2r,combined,F_bal_TN,0.5057437011773867,
+natural,C2r,combined,SD F_bal_TN,0.012539044135366089,
+natural,C2r,combined,macroF1_balanced,0.39346726256618075,0.3935
+natural,C2r,combined,SD macroF1_balanced,0.007429700332716896,
+natural,C5,combined,P_nat_MA,0.8637382657536081,0.8637
+natural,C5,combined,SD P_nat_MA,0.003418099018132446,
+natural,C5,combined,F_nat_MA,0.6355760744268777,
+natural,C5,combined,SD F_nat_MA,0.009174289271033958,
+natural,C5,combined,R_MA,0.5029060599234062,0.5029
+natural,C5,combined,SD R_MA,0.012288261747564692,
+natural,C5,combined,P_nat_DZ,0.34361523892136325,0.3436
+natural,C5,combined,SD P_nat_DZ,0.037986629298469105,
+natural,C5,combined,F_nat_DZ,0.32158810840653274,
+natural,C5,combined,SD F_nat_DZ,0.0230981887015331,
+natural,C5,combined,R_DZ,0.30388802488335925,0.3039
+natural,C5,combined,SD R_DZ,0.020780538249471965,
+natural,C5,combined,P_nat_TN,0.5380372349633472,0.538
+natural,C5,combined,SD P_nat_TN,0.006410120153365493,
+natural,C5,combined,F_nat_TN,0.6006958579734982,
+natural,C5,combined,SD F_nat_TN,0.007068102197073462,
+natural,C5,combined,R_TN,0.6800271278399458,0.68
+natural,C5,combined,SD R_TN,0.012968625542693938,
+natural,C5,combined,macroF1_natural,0.5192866802689695,0.5193
+natural,C5,combined,SD macroF1_natural,0.010010909584830686,
+natural,C5,combined,macro_recall,0.4956070708822371,0.4956
+natural,C5,combined,SD macro_recall,0.011386634516336926,
+natural,C5,combined,P_bal_MA,0.7221650131491663,0.7222
+natural,C5,combined,SD P_bal_MA,0.003655619293166315,
+natural,C5,combined,F_bal_MA,0.5928169038396774,
+natural,C5,combined,SD F_bal_MA,0.008341125274908632,
+natural,C5,combined,P_bal_DZ,0.5994053856545488,0.5994
+natural,C5,combined,SD P_bal_DZ,0.039573886194520964,
+natural,C5,combined,F_bal_DZ,0.4027630547794668,
+natural,C5,combined,SD F_bal_DZ,0.022622494349655357,
+natural,C5,combined,P_bal_TN,0.47417467619704673,0.4742
+natural,C5,combined,SD P_bal_TN,0.007299178751972897,
+natural,C5,combined,F_bal_TN,0.5587148717728281,
+natural,C5,combined,SD F_bal_TN,0.008580324645144155,
+natural,C5,combined,macroF1_balanced,0.5180982767973241,0.5181
+natural,C5,combined,SD macroF1_balanced,0.010811193585108077,
+natural,C6a,combined,P_nat_MA,0.45445909053128386,0.4545
+natural,C6a,combined,SD P_nat_MA,0.005993798994322023,
+natural,C6a,combined,F_nat_MA,0.5084697195812324,
+natural,C6a,combined,SD F_nat_MA,0.022310606838589278,
+natural,C6a,combined,R_MA,0.57909439062852,0.5791
+natural,C6a,combined,SD R_MA,0.05150906199945124,
+natural,C6a,combined,P_nat_DZ,0.08277821267641296,0.0828
+natural,C6a,combined,SD P_nat_DZ,0.026957417615227512,
+natural,C6a,combined,F_nat_DZ,0.0625252470125342,
+natural,C6a,combined,SD F_nat_DZ,0.029438626635780344,
+natural,C6a,combined,R_DZ,0.052877138413685854,0.0529
+natural,C6a,combined,SD R_DZ,0.03190265979460798,
+natural,C6a,combined,P_nat_TN,0.2786256153559926,0.2786
+natural,C6a,combined,SD P_nat_TN,0.017715414999378988,
+natural,C6a,combined,F_nat_TN,0.16395948200231966,
+natural,C6a,combined,SD F_nat_TN,0.028338440960181645,
+natural,C6a,combined,R_TN,0.11746354696507288,0.1175
+natural,C6a,combined,SD R_TN,0.027542273469875804,
+natural,C6a,combined,macroF1_natural,0.24498481619869547,0.245
+natural,C6a,combined,SD macroF1_natural,0.007354204304186806,
+natural,C6a,combined,macro_recall,0.24981169200242626,0.2498
+natural,C6a,combined,SD macro_recall,0.00946018490813993,
+natural,C6a,combined,P_bal_MA,0.2780721849653209,0.2781
+natural,C6a,combined,SD P_bal_MA,0.005184333564389759,
+natural,C6a,combined,F_bal_MA,0.3752377980555008,
+natural,C6a,combined,SD F_bal_MA,0.014137861779784303,
+natural,C6a,combined,P_bal_DZ,0.20492163329339658,0.2049
+natural,C6a,combined,SD P_bal_DZ,0.056788793777005075,
+natural,C6a,combined,F_bal_DZ,0.08200408645743469,
+natural,C6a,combined,SD F_bal_DZ,0.04281934301825319,
+natural,C6a,combined,P_bal_TN,0.3137531743308438,0.3138
+natural,C6a,combined,SD P_bal_TN,0.015392575280098927,
+natural,C6a,combined,F_bal_TN,0.16913111542707554,
+natural,C6a,combined,SD F_bal_TN,0.028084036626797156,
+natural,C6a,combined,macroF1_balanced,0.20879099998000364,0.2088
+natural,C6a,combined,SD macroF1_balanced,0.009636664035385267,
+natural,C6,combined,P_nat_MA,0.8353134218653565,0.8353
+natural,C6,combined,SD P_nat_MA,0.016415328084454655,
+natural,C6,combined,F_nat_MA,0.4571667054684223,
+natural,C6,combined,SD F_nat_MA,0.01858646089461466,
+natural,C6,combined,R_MA,0.31516107231358415,0.3152
+natural,C6,combined,SD R_MA,0.018909766858691866,
+natural,C6,combined,P_nat_DZ,0.11324151072783298,0.1132
+natural,C6,combined,SD P_nat_DZ,0.040634601586859526,
+natural,C6,combined,F_nat_DZ,0.06074540932593209,
+natural,C6,combined,SD F_nat_DZ,0.021479061125374645,
+natural,C6,combined,R_DZ,0.04307931570762053,0.0431
+natural,C6,combined,SD R_DZ,0.016396958448643483,
+natural,C6,combined,P_nat_TN,0.4097409172277834,0.4097
+natural,C6,combined,SD P_nat_TN,0.008989712135251892,
+natural,C6,combined,F_nat_TN,0.46759608168084804,
+natural,C6,combined,SD F_nat_TN,0.008692580227911393,
+natural,C6,combined,R_TN,0.5447270261105459,0.5447
+natural,C6,combined,SD R_TN,0.013720024063205416,
+natural,C6,combined,macroF1_natural,0.3285027321584008,0.3285
+natural,C6,combined,SD macroF1_natural,0.010662264789024115,
+natural,C6,combined,macro_recall,0.30098913804391686,0.301
+natural,C6,combined,SD macro_recall,0.00870530278534124,
+natural,C6,combined,P_bal_MA,0.6780384062843618,0.678
+natural,C6,combined,SD P_bal_MA,0.023835706810876413,
+natural,C6,combined,F_bal_MA,0.4296681877807943,
+natural,C6,combined,SD F_bal_MA,0.015795589922664437,
+natural,C6,combined,P_bal_DZ,0.2701729580027062,0.2702
+natural,C6,combined,SD P_bal_DZ,0.07740441021526238,
+natural,C6,combined,F_bal_DZ,0.0732807666327651,
+natural,C6,combined,SD F_bal_DZ,0.026516390717294374,
+natural,C6,combined,P_bal_TN,0.3501606325444086,0.3502
+natural,C6,combined,SD P_bal_TN,0.01040802441250416,
+natural,C6,combined,F_bal_TN,0.42624115815984115,
+natural,C6,combined,SD F_bal_TN,0.011001117128136761,
+natural,C6,combined,macroF1_balanced,0.3097300375244668,0.3097
+natural,C6,combined,SD macroF1_balanced,0.013006466961654382,
+natural,S0-mix,combined,P_nat_MA,0.9074330122515324,0.9074
+natural,S0-mix,combined,SD P_nat_MA,0.01227764339122251,
+natural,S0-mix,combined,F_nat_MA,0.7882207118077279,
+natural,S0-mix,combined,SD F_nat_MA,0.009405717754259945,
+natural,S0-mix,combined,R_MA,0.69691371930615,0.6969
+natural,S0-mix,combined,SD R_MA,0.014464471207401764,
+natural,S0-mix,combined,P_nat_DZ,0.3899009989214243,0.3899
+natural,S0-mix,combined,SD P_nat_DZ,0.015794279495320317,
+natural,S0-mix,combined,F_nat_DZ,0.48062182062525627,
+natural,S0-mix,combined,SD F_nat_DZ,0.025160578640935634,
+natural,S0-mix,combined,R_DZ,0.6278382581648523,0.6278
+natural,S0-mix,combined,SD R_DZ,0.0535240818947046,
+natural,S0-mix,combined,P_nat_TN,0.6651894634810036,0.6652
+natural,S0-mix,combined,SD P_nat_TN,0.03024861161930851,
+natural,S0-mix,combined,F_nat_TN,0.6525083531453642,
+natural,S0-mix,combined,SD F_nat_TN,0.020683495472805354,
+natural,S0-mix,combined,R_TN,0.6425228891149543,0.6425
+natural,S0-mix,combined,SD R_TN,0.038046976859302806,
+natural,S0-mix,combined,macroF1_natural,0.6404502951927827,0.6405
+natural,S0-mix,combined,SD macroF1_natural,0.016203200014048135,
+natural,S0-mix,combined,macro_recall,0.6557582888619855,0.6558
+natural,S0-mix,combined,SD macro_recall,0.022265954603374268,
+natural,S0-mix,combined,P_bal_MA,0.8206002064923682,0.8206
+natural,S0-mix,combined,SD P_bal_MA,0.025507032419416212,
+natural,S0-mix,combined,F_bal_MA,0.7534265364177418,
+natural,S0-mix,combined,SD F_bal_MA,0.01277870354441339,
+natural,S0-mix,combined,P_bal_DZ,0.6347645967387805,0.6348
+natural,S0-mix,combined,SD P_bal_DZ,0.01692397904248762,
+natural,S0-mix,combined,F_bal_DZ,0.6305518427018171,
+natural,S0-mix,combined,SD F_bal_DZ,0.03250157939347786,
+natural,S0-mix,combined,P_bal_TN,0.6105332895782072,0.6105
+natural,S0-mix,combined,SD P_bal_TN,0.0354786020262661,
+natural,S0-mix,combined,F_bal_TN,0.6249787449673944,
+natural,S0-mix,combined,SD F_bal_TN,0.0242033409372622,
+natural,S0-mix,combined,macroF1_balanced,0.6696523746956511,0.6697
+natural,S0-mix,combined,SD macroF1_balanced,0.021291188425189827,
+natural,S2-mix,combined,P_nat_MA,0.9154875063612316,0.9155
+natural,S2-mix,combined,SD P_nat_MA,0.004747416981624982,
+natural,S2-mix,combined,F_nat_MA,0.7303100262878977,
+natural,S2-mix,combined,SD F_nat_MA,0.011960961027414984,
+natural,S2-mix,combined,R_MA,0.6077044379364722,0.6077
+natural,S2-mix,combined,SD R_MA,0.017761463257915104,
+natural,S2-mix,combined,P_nat_DZ,0.3712984105427836,0.3713
+natural,S2-mix,combined,SD P_nat_DZ,0.0285128814881063,
+natural,S2-mix,combined,F_nat_DZ,0.45119061572260577,
+natural,S2-mix,combined,SD F_nat_DZ,0.02172496563645954,
+natural,S2-mix,combined,R_DZ,0.5772939346811821,0.5773
+natural,S2-mix,combined,SD R_DZ,0.011445330944307379,
+natural,S2-mix,combined,P_nat_TN,0.6220731788870908,0.6221
+natural,S2-mix,combined,SD P_nat_TN,0.010162766250946443,
+natural,S2-mix,combined,F_nat_TN,0.5886274386289785,
+natural,S2-mix,combined,SD F_nat_TN,0.015881399417360425,
+natural,S2-mix,combined,R_TN,0.559579518480841,0.5596
+natural,S2-mix,combined,SD R_TN,0.02985711187885456,
+natural,S2-mix,combined,macroF1_natural,0.590042693546494,0.59
+natural,S2-mix,combined,SD macroF1_natural,0.015305565502688478,
+natural,S2-mix,combined,macro_recall,0.5815259636994983,0.5815
+natural,S2-mix,combined,SD macro_recall,0.014687860862927303,
+natural,S2-mix,combined,P_bal_MA,0.8091118035484532,0.8091
+natural,S2-mix,combined,SD P_bal_MA,0.007941294330903128,
+natural,S2-mix,combined,F_bal_MA,0.693902382598897,
+natural,S2-mix,combined,SD F_bal_MA,0.011199127916466284,
+natural,S2-mix,combined,P_bal_DZ,0.627039088467682,0.627
+natural,S2-mix,combined,SD P_bal_DZ,0.027977598842895694,
+natural,S2-mix,combined,F_bal_DZ,0.6007291479715569,
+natural,S2-mix,combined,SD F_bal_DZ,0.013737154366869187,
+natural,S2-mix,combined,P_bal_TN,0.5844426578143065,0.5844
+natural,S2-mix,combined,SD P_bal_TN,0.005649708438236685,
+natural,S2-mix,combined,F_bal_TN,0.5712888496570729,
+natural,S2-mix,combined,SD F_bal_TN,0.015468214300998628,
+natural,S2-mix,combined,macroF1_balanced,0.6219734600758422,0.622
+natural,S2-mix,combined,SD macroF1_balanced,0.012397884431980638,
+natural,S0-dz,combined,P_nat_MA,0.8825613577772501,0.8826
+natural,S0-dz,combined,SD P_nat_MA,0.021034113725022695,
+natural,S0-dz,combined,F_nat_MA,0.7322552973984766,
+natural,S0-dz,combined,SD F_nat_MA,0.02758589837418604,
+natural,S0-dz,combined,R_MA,0.6281594953818429,0.6282
+natural,S0-dz,combined,SD R_MA,0.04890504046884836,
+natural,S0-dz,combined,P_nat_DZ,0.5457474808271001,0.5457
+natural,S0-dz,combined,SD P_nat_DZ,0.04172943871098076,
+natural,S0-dz,combined,F_nat_DZ,0.6516789384807218,
+natural,S0-dz,combined,SD F_nat_DZ,0.021493148636831046,
+natural,S0-dz,combined,R_DZ,0.8139968895800933,0.814
+natural,S0-dz,combined,SD R_DZ,0.029316429526074803,
+natural,S0-dz,combined,P_nat_TN,0.7520133242289521,0.752
+natural,S0-dz,combined,SD P_nat_TN,0.03512194481432931,
+natural,S0-dz,combined,F_nat_TN,0.7610203523994714,
+natural,S0-dz,combined,SD F_nat_TN,0.006703848797315605,
+natural,S0-dz,combined,R_TN,0.774432010851136,0.7744
+natural,S0-dz,combined,SD R_TN,0.04406051034580596,
+natural,S0-dz,combined,macroF1_natural,0.7149848627595566,0.715
+natural,S0-dz,combined,SD macroF1_natural,0.01518197684617702,
+natural,S0-dz,combined,macro_recall,0.7388627986043572,0.7389
+natural,S0-dz,combined,SD macro_recall,0.009965284412338443,
+natural,S0-dz,combined,P_bal_MA,0.7945519508439747,0.7946
+natural,S0-dz,combined,SD P_bal_MA,0.028423699076723024,
+natural,S0-dz,combined,F_bal_MA,0.6995128233505958,
+natural,S0-dz,combined,SD F_bal_MA,0.020660160957075995,
+natural,S0-dz,combined,P_bal_DZ,0.7821343299362224,0.7821
+natural,S0-dz,combined,SD P_bal_DZ,0.026592824250244652,
+natural,S0-dz,combined,F_bal_DZ,0.7968883531781581,
+natural,S0-dz,combined,SD F_bal_DZ,0.00864430050298463,
+natural,S0-dz,combined,P_bal_TN,0.760658079268341,0.7607
+natural,S0-dz,combined,SD P_bal_TN,0.029594743901918387,
+natural,S0-dz,combined,F_bal_TN,0.7657325111102077,
+natural,S0-dz,combined,SD F_bal_TN,0.008655033057172046,
+natural,S0-dz,combined,macroF1_balanced,0.7540445625463206,0.754
+natural,S0-dz,combined,SD macroF1_balanced,0.007176835115208083,
+natural,S2-dz,combined,P_nat_MA,0.924873498374863,0.9249
+natural,S2-dz,combined,SD P_nat_MA,0.0034898136675417537,
+natural,S2-dz,combined,F_nat_MA,0.6858215340520442,
+natural,S2-dz,combined,SD F_nat_MA,0.02031734532892925,
+natural,S2-dz,combined,R_MA,0.5454832169407524,0.5455
+natural,S2-dz,combined,SD R_MA,0.026424630401331507,
+natural,S2-dz,combined,P_nat_DZ,0.5344681620019724,0.5345
+natural,S2-dz,combined,SD P_nat_DZ,0.012612490399176538,
+natural,S2-dz,combined,F_nat_DZ,0.6126321571547024,
+natural,S2-dz,combined,SD F_nat_DZ,0.011635383263220039,
+natural,S2-dz,combined,R_DZ,0.7178849144634526,0.7179
+natural,S2-dz,combined,SD R_DZ,0.016556961206825226,
+natural,S2-dz,combined,P_nat_TN,0.6320787964379143,0.6321
+natural,S2-dz,combined,SD P_nat_TN,0.016986042549357712,
+natural,S2-dz,combined,F_nat_TN,0.673700588462369,
+natural,S2-dz,combined,SD F_nat_TN,0.007353015041223462,
+natural,S2-dz,combined,R_TN,0.721804001356392,0.7218
+natural,S2-dz,combined,SD R_TN,0.012251906824342424,
+natural,S2-dz,combined,macroF1_natural,0.6573847598897051,0.6574
+natural,S2-dz,combined,SD macroF1_natural,0.012557895210920125,
+natural,S2-dz,combined,macro_recall,0.6617240442535323,0.6617
+natural,S2-dz,combined,SD macro_recall,0.012165609897288512,
+natural,S2-dz,combined,P_bal_MA,0.8468183846391082,0.8468
+natural,S2-dz,combined,SD P_bal_MA,0.007017993207674381,
+natural,S2-dz,combined,F_bal_MA,0.663114132760912,
+natural,S2-dz,combined,SD F_bal_MA,0.01882067117740989,
+natural,S2-dz,combined,P_bal_DZ,0.7728255265228668,0.7728
+natural,S2-dz,combined,SD P_bal_DZ,0.008784230451722429,
+natural,S2-dz,combined,F_bal_DZ,0.7442566071496692,
+natural,S2-dz,combined,SD F_bal_DZ,0.011015846658787883,
+natural,S2-dz,combined,P_bal_TN,0.6444267562458305,0.6444
+natural,S2-dz,combined,SD P_bal_TN,0.015124944400286515,
+natural,S2-dz,combined,F_bal_TN,0.6806859022226665,
+natural,S2-dz,combined,SD F_bal_TN,0.005763552685690384,
+natural,S2-dz,combined,macroF1_balanced,0.6960188807110826,0.696
+natural,S2-dz,combined,SD macroF1_balanced,0.011082083096602849,
+natural,S2-az,combined,P_nat_MA,0.8903431118686503,0.8903
+natural,S2-az,combined,SD P_nat_MA,0.013290872871403488,
+natural,S2-az,combined,F_nat_MA,0.7700095107578959,
+natural,S2-az,combined,SD F_nat_MA,0.023786171219984796,
+natural,S2-az,combined,R_MA,0.6799729668844334,0.68
+natural,S2-az,combined,SD R_MA,0.042259897330628945,
+natural,S2-az,combined,P_nat_DZ,0.38608036886248964,0.3861
+natural,S2-az,combined,SD P_nat_DZ,0.033067682834349105,
+natural,S2-az,combined,F_nat_DZ,0.4384599534664778,
+natural,S2-az,combined,SD F_nat_DZ,0.02539535171827448,
+natural,S2-az,combined,R_DZ,0.5124416796267496,0.5124
+natural,S2-az,combined,SD R_DZ,0.04530708573428385,
+natural,S2-az,combined,P_nat_TN,0.6822574902828615,0.6823
+natural,S2-az,combined,SD P_nat_TN,0.026758017916203632,
+natural,S2-az,combined,F_nat_TN,0.6236961481608428,
+natural,S2-az,combined,SD F_nat_TN,0.003745681156873454,
+natural,S2-az,combined,R_TN,0.5759918616480164,0.576
+natural,S2-az,combined,SD R_TN,0.02255814874145937,
+natural,S2-az,combined,macroF1_natural,0.6107218707950723,0.6107
+natural,S2-az,combined,SD macroF1_natural,0.016296675961359447,
+natural,S2-az,combined,macro_recall,0.5894688360530664,0.5895
+natural,S2-az,combined,SD macro_recall,0.01782202720353175,
+natural,S2-az,combined,P_bal_MA,0.7708082317465459,0.7708
+natural,S2-az,combined,SD P_bal_MA,0.021894192020757392,
+natural,S2-az,combined,F_bal_MA,0.7212641712174265,
+natural,S2-az,combined,SD F_bal_MA,0.01913001364887615,
+natural,S2-az,combined,P_bal_DZ,0.6409502355440573,0.641
+natural,S2-az,combined,SD P_bal_DZ,0.02923030906872351,
+natural,S2-az,combined,F_bal_DZ,0.5678713265689056,
+natural,S2-az,combined,SD F_bal_DZ,0.02747574984814651,
+natural,S2-az,combined,P_bal_TN,0.6063171836115521,0.6063
+natural,S2-az,combined,SD P_bal_TN,0.03751259305936201,
+natural,S2-az,combined,F_bal_TN,0.5892894419553747,
+natural,S2-az,combined,SD F_bal_TN,0.006380628401952088,
+natural,S2-az,combined,macroF1_balanced,0.6261416465805688,0.6261
+natural,S2-az,combined,SD macroF1_balanced,0.014327042103781018,
+natural,F,combined,P_nat_MA,0.9071691765694508,0.9072
+natural,F,combined,SD P_nat_MA,0.0060414000142155165,
+natural,F,combined,F_nat_MA,0.6896571294979879,
+natural,F,combined,SD F_nat_MA,0.016653032314083306,
+natural,F,combined,R_MA,0.5567019599008786,0.5567
+natural,F,combined,SD R_MA,0.02262174514224459,
+natural,F,combined,P_nat_DZ,0.5250711936567622,0.5251
+natural,F,combined,SD P_nat_DZ,0.032950178588931116,
+natural,F,combined,F_nat_DZ,0.5231815177609022,
+natural,F,combined,SD F_nat_DZ,0.03294214733696267,
+natural,F,combined,R_DZ,0.5216174183514775,0.5216
+natural,F,combined,SD R_DZ,0.03508506777534474,
+natural,F,combined,P_nat_TN,0.5903217152932283,0.5903
+natural,F,combined,SD P_nat_TN,0.009625905454341596,
+natural,F,combined,F_nat_TN,0.6583124248167633,
+natural,F,combined,SD F_nat_TN,0.009046606741053086,
+natural,F,combined,R_TN,0.7442522889114954,0.7443
+natural,F,combined,SD R_TN,0.015296890783751313,
+natural,F,combined,macroF1_natural,0.6237170240252178,0.6237
+natural,F,combined,SD macroF1_natural,0.012452553945504726,
+natural,F,combined,macro_recall,0.6075238890546172,0.6075
+natural,F,combined,SD macro_recall,0.016021525908073368,
+natural,F,combined,P_bal_MA,0.8050504045426214,0.8051
+natural,F,combined,SD P_bal_MA,0.008917740229264884,
+natural,F,combined,F_bal_MA,0.6578789316753353,
+natural,F,combined,SD F_bal_MA,0.014854088074792415,
+natural,F,combined,P_bal_DZ,0.7629273501818403,0.7629
+natural,F,combined,SD P_bal_DZ,0.02407149789670162,
+natural,F,combined,F_bal_DZ,0.6193202250717023,
+natural,F,combined,SD F_bal_DZ,0.032300741127454895,
+natural,F,combined,P_bal_TN,0.5582508175459479,0.5583
+natural,F,combined,SD P_bal_TN,0.012648533315215291,
+natural,F,combined,F_bal_TN,0.6379449788357929,
+natural,F,combined,SD F_bal_TN,0.013292101526974848,
+natural,F,combined,macroF1_balanced,0.6383813785276101,0.6384
+natural,F,combined,SD macroF1_balanced,0.014783098938918353,
+natural,Fctl-seed,combined,P_nat_MA,0.8646393566322447,0.8646
+natural,Fctl-seed,combined,SD P_nat_MA,0.0019908157888330054,
+natural,Fctl-seed,combined,F_nat_MA,0.6377315050773801,
+natural,Fctl-seed,combined,SD F_nat_MA,0.007809877944113005,
+natural,Fctl-seed,combined,R_MA,0.5052489299391755,0.5052
+natural,Fctl-seed,combined,SD R_MA,0.010203185827473519,
+natural,Fctl-seed,combined,P_nat_DZ,0.34327657622042346,0.3433
+natural,Fctl-seed,combined,SD P_nat_DZ,0.023873709036136163,
+natural,Fctl-seed,combined,F_nat_DZ,0.3202646417104623,
+natural,Fctl-seed,combined,SD F_nat_DZ,0.014793331437984175,
+natural,Fctl-seed,combined,R_DZ,0.3006220839813375,0.3006
+natural,Fctl-seed,combined,SD R_DZ,0.01087090644933207,
+natural,Fctl-seed,combined,P_nat_TN,0.538520477183872,0.5385
+natural,Fctl-seed,combined,SD P_nat_TN,0.00370591947745252,
+natural,Fctl-seed,combined,F_nat_TN,0.6024683178648403,
+natural,Fctl-seed,combined,SD F_nat_TN,0.004597932716917733,
+natural,Fctl-seed,combined,R_TN,0.6836893862326212,0.6837
+natural,Fctl-seed,combined,SD R_TN,0.00780190734348559,
+natural,Fctl-seed,combined,macroF1_natural,0.5201548215508942,0.5202
+natural,Fctl-seed,combined,SD macroF1_natural,0.005100502726449683,
+natural,Fctl-seed,combined,macro_recall,0.49652013338437817,0.4965
+natural,Fctl-seed,combined,SD macro_recall,0.004468684098499432,
+natural,Fctl-seed,combined,P_bal_MA,0.7225592509729931,0.7226
+natural,Fctl-seed,combined,SD P_bal_MA,0.0013684414079726166,
+natural,Fctl-seed,combined,F_bal_MA,0.5946199558316034,
+natural,Fctl-seed,combined,SD F_bal_MA,0.0073272087865871435,
+natural,Fctl-seed,combined,P_bal_DZ,0.5998716601968739,0.5999
+natural,Fctl-seed,combined,SD P_bal_DZ,0.02521725875721087,
+natural,Fctl-seed,combined,F_bal_DZ,0.4003963882275607,
+natural,Fctl-seed,combined,SD F_bal_DZ,0.013514436829320716,
+natural,Fctl-seed,combined,P_bal_TN,0.47421338556183495,0.4742
+natural,Fctl-seed,combined,SD P_bal_TN,0.005219870009227118,
+natural,Fctl-seed,combined,F_bal_TN,0.559995824464383,
+natural,Fctl-seed,combined,SD F_bal_TN,0.005909712822887399,
+natural,Fctl-seed,combined,macroF1_balanced,0.518337389507849,0.5183
+natural,Fctl-seed,combined,SD macroF1_balanced,0.005392598444591152,
+natural,Fctl-C2r,combined,P_nat_MA,0.8797269071443286,0.8797
+natural,Fctl-C2r,combined,SD P_nat_MA,0.0023005908707147186,
+natural,Fctl-C2r,combined,F_nat_MA,0.6250477205520204,
+natural,Fctl-C2r,combined,SD F_nat_MA,0.011052556931158674,
+natural,Fctl-C2r,combined,R_MA,0.48483892768641584,0.4848
+natural,Fctl-C2r,combined,SD R_MA,0.012971983841340304,
+natural,Fctl-C2r,combined,P_nat_DZ,0.3751271506198132,0.3751
+natural,Fctl-C2r,combined,SD P_nat_DZ,0.03862739965773171,
+natural,Fctl-C2r,combined,F_nat_DZ,0.2989584861414051,
+natural,Fctl-C2r,combined,SD F_nat_DZ,0.014551645924688895,
+natural,Fctl-C2r,combined,R_DZ,0.24992223950233283,0.2499
+natural,Fctl-C2r,combined,SD R_DZ,0.012611592493134243,
+natural,Fctl-C2r,combined,P_nat_TN,0.5272505742861473,0.5273
+natural,Fctl-C2r,combined,SD P_nat_TN,0.004525316125363267,
+natural,Fctl-C2r,combined,F_nat_TN,0.6087691774655487,
+natural,Fctl-C2r,combined,SD F_nat_TN,0.006988926179760008,
+natural,Fctl-C2r,combined,R_TN,0.7204476093591048,0.7204
+natural,Fctl-C2r,combined,SD R_TN,0.019002320907222692,
+natural,Fctl-C2r,combined,macroF1_natural,0.5109251280529914,0.5109
+natural,Fctl-C2r,combined,SD macroF1_natural,0.007521595117126794,
+natural,Fctl-C2r,combined,macro_recall,0.4850695921826178,0.4851
+natural,Fctl-C2r,combined,SD macro_recall,0.010590576244301998,
+natural,Fctl-C2r,combined,P_bal_MA,0.7438110660018656,0.7438
+natural,Fctl-C2r,combined,SD P_bal_MA,0.007486783670947752,
+natural,Fctl-C2r,combined,F_bal_MA,0.5869665875386919,
+natural,Fctl-C2r,combined,SD F_bal_MA,0.01118695308885279,
+natural,Fctl-C2r,combined,P_bal_DZ,0.6359372012003697,0.6359
+natural,Fctl-C2r,combined,SD P_bal_DZ,0.038791190773757936,
+natural,Fctl-C2r,combined,F_bal_DZ,0.35833290223517317,
+natural,Fctl-C2r,combined,SD F_bal_DZ,0.013696451069038997,
+natural,Fctl-C2r,combined,P_bal_TN,0.4624056478644191,0.4624
+natural,Fctl-C2r,combined,SD P_bal_TN,0.004232175592115223,
+natural,Fctl-C2r,combined,F_bal_TN,0.5631924251667686,
+natural,Fctl-C2r,combined,SD F_bal_TN,0.007193647034350956,
+natural,Fctl-C2r,combined,macroF1_balanced,0.5028306383135446,0.5028
+natural,Fctl-C2r,combined,SD macroF1_balanced,0.007766524574723452,
+per class,C0r,qadi_test_ar,P_MA,0.7686526968256832,0.7687
+per class,C0r,qadi_test_ar,SD P_MA,0.02581908380678871,
+per class,C0r,qadi_test_ar,P_DZ,0.694435364065005,0.6944
+per class,C0r,qadi_test_ar,SD P_DZ,0.011112209721055838,
+per class,C0r,qadi_test_ar,P_TN,0.5656713368061355,0.5657
+per class,C0r,qadi_test_ar,SD P_TN,0.01609238790214838,
+per class,C0r,qadi_test_ar,P_LY,0.9374286950528677,0.9374
+per class,C0r,qadi_test_ar,SD P_LY,0.0032511466257204506,
+per class,C0r,qadi_test_ar,R_MA,0.7226666666666667,0.7227
+per class,C0r,qadi_test_ar,SD R_MA,0.010366136701947186,
+per class,C0r,qadi_test_ar,R_DZ,0.7753943217665615,0.7754
+per class,C0r,qadi_test_ar,SD R_DZ,0.028801797376689767,
+per class,C0r,qadi_test_ar,R_TN,0.7480662983425415,0.7481
+per class,C0r,qadi_test_ar,SD R_TN,0.011900916700849756,
+per class,C0r,qadi_test_ar,R_LY,0.8286516853932584,0.8287
+per class,C0r,qadi_test_ar,SD R_LY,0.008285326518962145,
+per class,C0r,qadi_test_ar,F_MA,0.7446580029589421,0.7447
+per class,C0r,qadi_test_ar,SD F_MA,0.011839059987772887,
+per class,C0r,qadi_test_ar,F_DZ,0.7322369613174151,0.7322
+per class,C0r,qadi_test_ar,SD F_DZ,0.009227227589399272,
+per class,C0r,qadi_test_ar,F_TN,0.6439822373328623,0.644
+per class,C0r,qadi_test_ar,SD F_TN,0.009592274342682783,
+per class,C0r,qadi_test_ar,F_LY,0.8796579198970118,0.8797
+per class,C0r,qadi_test_ar,SD F_LY,0.004124181526761555,
+per class,C0r,qadi_test_az,P_MA,0.2543412505108532,0.2543
+per class,C0r,qadi_test_az,SD P_MA,0.0236557794730341,
+per class,C0r,qadi_test_az,P_DZ,0.3363397462851673,0.3363
+per class,C0r,qadi_test_az,SD P_DZ,0.02843848644545815,
+per class,C0r,qadi_test_az,P_TN,0.1468073180560716,0.1468
+per class,C0r,qadi_test_az,SD P_TN,0.007597405705831115,
+per class,C0r,qadi_test_az,P_LY,0.8821861618210504,0.8822
+per class,C0r,qadi_test_az,SD P_LY,0.08832027503122902,
+per class,C0r,qadi_test_az,R_MA,0.3822222222222222,0.3822
+per class,C0r,qadi_test_az,SD R_MA,0.08009870454093376,
+per class,C0r,qadi_test_az,R_DZ,0.07886435331230283,0.0789
+per class,C0r,qadi_test_az,SD R_DZ,0.021946406474354682,
+per class,C0r,qadi_test_az,R_TN,0.8,0.8
+per class,C0r,qadi_test_az,SD R_TN,0.06361033354530056,
+per class,C0r,qadi_test_az,R_LY,0.024719101123595506,0.0247
+per class,C0r,qadi_test_az,SD R_LY,0.016679812178992722,
+per class,C0r,qadi_test_az,F_MA,0.29915952778783855,0.2992
+per class,C0r,qadi_test_az,SD F_MA,0.007621366763749676,
+per class,C0r,qadi_test_az,F_DZ,0.1268299850959883,0.1268
+per class,C0r,qadi_test_az,SD F_DZ,0.030930515940225688,
+per class,C0r,qadi_test_az,F_TN,0.24752277890708935,0.2475
+per class,C0r,qadi_test_az,SD F_TN,0.0074907040118709686,
+per class,C0r,qadi_test_az,F_LY,0.0473010785594888,0.0473
+per class,C0r,qadi_test_az,SD F_LY,0.03082746500910312,
+per class,C0r,nadi23_test_ar,P_MA,0.966441796936922,0.9664
+per class,C0r,nadi23_test_ar,SD P_MA,0.0099385471021738,
+per class,C0r,nadi23_test_ar,P_DZ,0.9274787063214653,0.9275
+per class,C0r,nadi23_test_ar,SD P_DZ,0.01229703615390229,
+per class,C0r,nadi23_test_ar,P_TN,0.8939470913203852,0.8939
+per class,C0r,nadi23_test_ar,SD P_TN,0.02120149861851545,
+per class,C0r,nadi23_test_ar,P_LY,0.863506764072181,0.8635
+per class,C0r,nadi23_test_ar,SD P_LY,0.011896186597150476,
+per class,C0r,nadi23_test_ar,R_MA,0.936734693877551,0.9367
+per class,C0r,nadi23_test_ar,SD R_MA,0.007636035483212134,
+per class,C0r,nadi23_test_ar,R_DZ,0.8747474747474747,0.8747
+per class,C0r,nadi23_test_ar,SD R_DZ,0.017611712903194625,
+per class,C0r,nadi23_test_ar,R_TN,0.8699999999999999,0.87
+per class,C0r,nadi23_test_ar,SD R_TN,0.016733200530681523,
+per class,C0r,nadi23_test_ar,R_LY,0.96,0.96
+per class,C0r,nadi23_test_ar,SD R_LY,0.010954451150103331,
+per class,C0r,nadi23_test_ar,F_MA,0.9513035715851785,0.9513
+per class,C0r,nadi23_test_ar,SD F_MA,0.005202915577116109,
+per class,C0r,nadi23_test_ar,F_DZ,0.9001534077515394,0.9002
+per class,C0r,nadi23_test_ar,SD F_DZ,0.008268838987267128,
+per class,C0r,nadi23_test_ar,F_TN,0.8814967079635163,0.8815
+per class,C0r,nadi23_test_ar,SD F_TN,0.009083489398286912,
+per class,C0r,nadi23_test_ar,F_LY,0.909110869166976,0.9091
+per class,C0r,nadi23_test_ar,SD F_LY,0.007289682542601711,
+per class,C0r,nadi23_test_az,P_MA,0.41430944628305044,0.4143
+per class,C0r,nadi23_test_az,SD P_MA,0.029576143295889593,
+per class,C0r,nadi23_test_az,P_DZ,0.7327723043240285,0.7328
+per class,C0r,nadi23_test_az,SD P_DZ,0.07913183645534522,
+per class,C0r,nadi23_test_az,P_TN,0.3186247082545272,0.3186
+per class,C0r,nadi23_test_az,SD P_TN,0.028467464910162502,
+per class,C0r,nadi23_test_az,P_LY,0.8933333333333333,0.8933
+per class,C0r,nadi23_test_az,SD P_LY,0.09469900334516672,
+per class,C0r,nadi23_test_az,R_MA,0.35102040816326535,0.351
+per class,C0r,nadi23_test_az,SD R_MA,0.10537412770143337,
+per class,C0r,nadi23_test_az,R_DZ,0.13333333333333333,0.1333
+per class,C0r,nadi23_test_az,SD R_DZ,0.0492365963917331,
+per class,C0r,nadi23_test_az,R_TN,0.914,0.914
+per class,C0r,nadi23_test_az,SD R_TN,0.0366606055596467,
+per class,C0r,nadi23_test_az,R_LY,0.046,0.046
+per class,C0r,nadi23_test_az,SD R_LY,0.024979991993593596,
+per class,C0r,nadi23_test_az,F_MA,0.3709606966366243,0.371
+per class,C0r,nadi23_test_az,SD F_MA,0.0544142047782488,
+per class,C0r,nadi23_test_az,F_DZ,0.22153271275448927,0.2215
+per class,C0r,nadi23_test_az,SD F_DZ,0.07195614573296015,
+per class,C0r,nadi23_test_az,F_TN,0.47109496484562596,0.4711
+per class,C0r,nadi23_test_az,SD F_TN,0.025672801198684113,
+per class,C0r,nadi23_test_az,F_LY,0.0859702413075322,0.086
+per class,C0r,nadi23_test_az,SD F_LY,0.0446547925879519,
+per class,C2,qadi_test_ar,P_MA,0.7623153208711931,0.7623
+per class,C2,qadi_test_ar,SD P_MA,0.017631750886850872,
+per class,C2,qadi_test_ar,P_DZ,0.7055001953434671,0.7055
+per class,C2,qadi_test_ar,SD P_DZ,0.011997533897430246,
+per class,C2,qadi_test_ar,P_TN,0.5869463376582494,0.5869
+per class,C2,qadi_test_ar,SD P_TN,0.01003344090103456,
+per class,C2,qadi_test_ar,P_LY,0.9359635862497543,0.936
+per class,C2,qadi_test_ar,SD P_LY,0.004287405869359726,
+per class,C2,qadi_test_ar,R_MA,0.7555555555555556,0.7556
+per class,C2,qadi_test_ar,SD R_MA,0.014054567378526115,
+per class,C2,qadi_test_ar,R_DZ,0.7671924290220821,0.7672
+per class,C2,qadi_test_ar,SD R_DZ,0.011530389200313601,
+per class,C2,qadi_test_ar,R_TN,0.7767955801104973,0.7768
+per class,C2,qadi_test_ar,SD R_TN,0.004419889502762419,
+per class,C2,qadi_test_ar,R_LY,0.8247191011235955,0.8247
+per class,C2,qadi_test_ar,SD R_LY,0.0094174464124945,
+per class,C2,qadi_test_ar,F_MA,0.7586184703234452,0.7586
+per class,C2,qadi_test_ar,SD F_MA,0.004942168235290894,
+per class,C2,qadi_test_ar,F_DZ,0.7349796375387471,0.735
+per class,C2,qadi_test_ar,SD F_DZ,0.009203003545898132,
+per class,C2,qadi_test_ar,F_TN,0.6686245487816359,0.6686
+per class,C2,qadi_test_ar,SD F_TN,0.007753672486921442,
+per class,C2,qadi_test_ar,F_LY,0.8767854804631714,0.8768
+per class,C2,qadi_test_ar,SD F_LY,0.004969797972777173,
+per class,C2,qadi_test_az,P_MA,0.5625257713803451,0.5625
+per class,C2,qadi_test_az,SD P_MA,0.01477053675120862,
+per class,C2,qadi_test_az,P_DZ,0.5121771920163296,0.5122
+per class,C2,qadi_test_az,SD P_DZ,0.01241550991887247,
+per class,C2,qadi_test_az,P_TN,0.39654685394020384,0.3965
+per class,C2,qadi_test_az,SD P_TN,0.01629207824674885,
+per class,C2,qadi_test_az,P_LY,0.7904378853196895,0.7904
+per class,C2,qadi_test_az,SD P_LY,0.00699559108508098,
+per class,C2,qadi_test_az,R_MA,0.5804444444444444,0.5804
+per class,C2,qadi_test_az,SD R_MA,0.01877218851728253,
+per class,C2,qadi_test_az,R_DZ,0.5848580441640379,0.5849
+per class,C2,qadi_test_az,SD R_DZ,0.02244851340650749,
+per class,C2,qadi_test_az,R_TN,0.5900552486187844,0.5901
+per class,C2,qadi_test_az,SD R_TN,0.03881584103922718,
+per class,C2,qadi_test_az,R_LY,0.6339887640449439,0.634
+per class,C2,qadi_test_az,SD R_LY,0.01806509572001522,
+per class,C2,qadi_test_az,F_MA,0.5710120119755784,0.571
+per class,C2,qadi_test_az,SD F_MA,0.009365310726184635,
+per class,C2,qadi_test_az,F_DZ,0.5459752415382185,0.546
+per class,C2,qadi_test_az,SD F_DZ,0.014909837651695798,
+per class,C2,qadi_test_az,F_TN,0.47394588920197867,0.4739
+per class,C2,qadi_test_az,SD F_TN,0.021584691963805157,
+per class,C2,qadi_test_az,F_LY,0.7034171933211989,0.7034
+per class,C2,qadi_test_az,SD F_LY,0.010014783713778445,
+per class,C2,nadi23_test_ar,P_MA,0.9625535920143793,0.9626
+per class,C2,nadi23_test_ar,SD P_MA,0.013462943180026431,
+per class,C2,nadi23_test_ar,P_DZ,0.9250520351526366,0.9251
+per class,C2,nadi23_test_ar,SD P_DZ,0.010434675226696364,
+per class,C2,nadi23_test_ar,P_TN,0.8866252733520774,0.8866
+per class,C2,nadi23_test_ar,SD P_TN,0.01274522722529639,
+per class,C2,nadi23_test_ar,P_LY,0.8616037655860666,0.8616
+per class,C2,nadi23_test_ar,SD P_LY,0.012440993257003116,
+per class,C2,nadi23_test_ar,R_MA,0.9387755102040817,0.9388
+per class,C2,nadi23_test_ar,SD R_MA,0.006453627877894659,
+per class,C2,nadi23_test_ar,R_DZ,0.8707070707070708,0.8707
+per class,C2,nadi23_test_ar,SD R_DZ,0.0075589038116645295,
+per class,C2,nadi23_test_ar,R_TN,0.86,0.86
+per class,C2,nadi23_test_ar,SD R_TN,0.014142135623730963,
+per class,C2,nadi23_test_ar,R_LY,0.958,0.958
+per class,C2,nadi23_test_ar,SD R_LY,0.014696938456699081,
+per class,C2,nadi23_test_ar,F_MA,0.9504479079395807,0.9504
+per class,C2,nadi23_test_ar,SD F_MA,0.006706806566103437,
+per class,C2,nadi23_test_ar,F_DZ,0.896992314578512,0.897
+per class,C2,nadi23_test_ar,SD F_DZ,0.004813746217367176,
+per class,C2,nadi23_test_ar,F_TN,0.8730821829024954,0.8731
+per class,C2,nadi23_test_ar,SD F_TN,0.012580383822303665,
+per class,C2,nadi23_test_ar,F_LY,0.9071930694538514,0.9072
+per class,C2,nadi23_test_ar,SD F_LY,0.011429988124004385,
+per class,C2,nadi23_test_az,P_MA,0.777648214857758,0.7776
+per class,C2,nadi23_test_az,SD P_MA,0.034389432914103034,
+per class,C2,nadi23_test_az,P_DZ,0.7247582673401094,0.7248
+per class,C2,nadi23_test_az,SD P_DZ,0.006338539580624231,
+per class,C2,nadi23_test_az,P_TN,0.6640824676645634,0.6641
+per class,C2,nadi23_test_az,SD P_TN,0.03890063993631304,
+per class,C2,nadi23_test_az,P_LY,0.6375952860889129,0.6376
+per class,C2,nadi23_test_az,SD P_LY,0.016291248937755732,
+per class,C2,nadi23_test_az,R_MA,0.7489795918367347,0.749
+per class,C2,nadi23_test_az,SD R_MA,0.01657967021354275,
+per class,C2,nadi23_test_az,R_DZ,0.595959595959596,0.596
+per class,C2,nadi23_test_az,SD R_DZ,0.027846563135535785,
+per class,C2,nadi23_test_az,R_TN,0.8039999999999999,0.804
+per class,C2,nadi23_test_az,SD R_TN,0.018547236990991388,
+per class,C2,nadi23_test_az,R_LY,0.634,0.634
+per class,C2,nadi23_test_az,SD R_LY,0.04758150901348129,
+per class,C2,nadi23_test_az,F_MA,0.7624498717906235,0.7624
+per class,C2,nadi23_test_az,SD F_MA,0.015312512592168733,
+per class,C2,nadi23_test_az,F_DZ,0.6537632215002467,0.6538
+per class,C2,nadi23_test_az,SD F_DZ,0.01783509682718803,
+per class,C2,nadi23_test_az,F_TN,0.7262619402231469,0.7263
+per class,C2,nadi23_test_az,SD F_TN,0.016712023729777613,
+per class,C2,nadi23_test_az,F_LY,0.6351119797056449,0.6351
+per class,C2,nadi23_test_az,SD F_LY,0.029342483319014543,
+per class,C4,qadi_test_ar,P_MA,0.7654400262548446,0.7654
+per class,C4,qadi_test_ar,SD P_MA,0.023653095597475582,
+per class,C4,qadi_test_ar,P_DZ,0.6906449524471772,0.6906
+per class,C4,qadi_test_ar,SD P_DZ,0.010199634797713438,
+per class,C4,qadi_test_ar,P_TN,0.5686619404170423,0.5687
+per class,C4,qadi_test_ar,SD P_TN,0.014766343440918168,
+per class,C4,qadi_test_ar,P_LY,0.9328285314712865,0.9328
+per class,C4,qadi_test_ar,SD P_LY,0.0034665152434883617,
+per class,C4,qadi_test_ar,R_MA,0.7217777777777779,0.7218
+per class,C4,qadi_test_ar,SD R_MA,0.009977753031397158,
+per class,C4,qadi_test_ar,R_DZ,0.7703470031545742,0.7703
+per class,C4,qadi_test_ar,SD R_DZ,0.02810228069567206,
+per class,C4,qadi_test_ar,R_TN,0.7370165745856353,0.737
+per class,C4,qadi_test_ar,SD R_TN,0.01423657317870176,
+per class,C4,qadi_test_ar,R_LY,0.83061797752809,0.8306
+per class,C4,qadi_test_ar,SD R_LY,0.008266257848068618,
+per class,C4,qadi_test_ar,F_MA,0.7426943563873885,0.7427
+per class,C4,qadi_test_ar,SD F_MA,0.010119357523123014,
+per class,C4,qadi_test_ar,F_DZ,0.7279030628173546,0.7279
+per class,C4,qadi_test_ar,SD F_DZ,0.009021018512293245,
+per class,C4,qadi_test_ar,F_TN,0.641746124517058,0.6417
+per class,C4,qadi_test_ar,SD F_TN,0.00837930639932563,
+per class,C4,qadi_test_ar,F_LY,0.8787326377877974,0.8787
+per class,C4,qadi_test_ar,SD F_LY,0.004530558247255466,
+per class,C4,qadi_test_az,P_MA,0.5659209620486204,0.5659
+per class,C4,qadi_test_az,SD P_MA,0.008358684061311454,
+per class,C4,qadi_test_az,P_DZ,0.5794714625121736,0.5795
+per class,C4,qadi_test_az,SD P_DZ,0.007731195464803786,
+per class,C4,qadi_test_az,P_TN,0.3643224757791284,0.3643
+per class,C4,qadi_test_az,SD P_TN,0.012227704219280362,
+per class,C4,qadi_test_az,P_LY,0.9061530747556168,0.9062
+per class,C4,qadi_test_az,SD P_LY,0.003632216636204075,
+per class,C4,qadi_test_az,R_MA,0.7102222222222222,0.7102
+per class,C4,qadi_test_az,SD R_MA,0.012057475525556036,
+per class,C4,qadi_test_az,R_DZ,0.6384858044164038,0.6385
+per class,C4,qadi_test_az,SD R_DZ,0.019710409276736035,
+per class,C4,qadi_test_az,R_TN,0.6298342541436465,0.6298
+per class,C4,qadi_test_az,SD R_TN,0.014407077138569395,
+per class,C4,qadi_test_az,R_LY,0.6235955056179775,0.6236
+per class,C4,qadi_test_az,SD R_LY,0.005102781495669915,
+per class,C4,qadi_test_az,F_MA,0.6298704408083686,0.6299
+per class,C4,qadi_test_az,SD F_MA,0.008448309765070414,
+per class,C4,qadi_test_az,F_DZ,0.6073326500270083,0.6073
+per class,C4,qadi_test_az,SD F_DZ,0.008104315653710118,
+per class,C4,qadi_test_az,F_TN,0.4614905316556732,0.4615
+per class,C4,qadi_test_az,SD F_TN,0.011540817295322798,
+per class,C4,qadi_test_az,F_LY,0.7387577551281577,0.7388
+per class,C4,qadi_test_az,SD F_LY,0.0031051530153041297,
+per class,C4,nadi23_test_ar,P_MA,0.9456396149819064,0.9456
+per class,C4,nadi23_test_ar,SD P_MA,0.011246664644525402,
+per class,C4,nadi23_test_ar,P_DZ,0.9419642451501524,0.942
+per class,C4,nadi23_test_ar,SD P_DZ,0.007255890955208684,
+per class,C4,nadi23_test_ar,P_TN,0.8860600821038076,0.8861
+per class,C4,nadi23_test_ar,SD P_TN,0.021121337363052547,
+per class,C4,nadi23_test_ar,P_LY,0.8513245505723382,0.8513
+per class,C4,nadi23_test_ar,SD P_LY,0.01538013542355918,
+per class,C4,nadi23_test_ar,R_MA,0.9551020408163264,0.9551
+per class,C4,nadi23_test_ar,SD R_MA,0.010406162272638301,
+per class,C4,nadi23_test_ar,R_DZ,0.8505050505050505,0.8505
+per class,C4,nadi23_test_ar,SD R_DZ,0.016161616161616186,
+per class,C4,nadi23_test_ar,R_TN,0.8480000000000001,0.848
+per class,C4,nadi23_test_ar,SD R_TN,0.02135415650406264,
+per class,C4,nadi23_test_ar,R_LY,0.96,0.96
+per class,C4,nadi23_test_ar,SD R_LY,0.010954451150103331,
+per class,C4,nadi23_test_ar,F_MA,0.9502594411404439,0.9503
+per class,C4,nadi23_test_ar,SD F_MA,0.005849817415383207,
+per class,C4,nadi23_test_ar,F_DZ,0.8937727614421735,0.8938
+per class,C4,nadi23_test_ar,SD F_DZ,0.00767657422430651,
+per class,C4,nadi23_test_ar,F_TN,0.8661708040329469,0.8662
+per class,C4,nadi23_test_ar,SD F_TN,0.008486886725660617,
+per class,C4,nadi23_test_ar,F_LY,0.9023091766259965,0.9023
+per class,C4,nadi23_test_ar,SD F_LY,0.010357492450392292,
+per class,C4,nadi23_test_az,P_MA,0.8172959017810276,0.8173
+per class,C4,nadi23_test_az,SD P_MA,0.01240730963598249,
+per class,C4,nadi23_test_az,P_DZ,0.871452750280814,0.8715
+per class,C4,nadi23_test_az,SD P_DZ,0.013505901846631713,
+per class,C4,nadi23_test_az,P_TN,0.7243584321511802,0.7244
+per class,C4,nadi23_test_az,SD P_TN,0.019552921755920372,
+per class,C4,nadi23_test_az,P_LY,0.937661107105104,0.9377
+per class,C4,nadi23_test_az,SD P_LY,0.011751228130859818,
+per class,C4,nadi23_test_az,R_MA,0.9571428571428571,0.9571
+per class,C4,nadi23_test_az,SD R_MA,0.007636035483212086,
+per class,C4,nadi23_test_az,R_DZ,0.7656565656565657,0.7657
+per class,C4,nadi23_test_az,SD R_DZ,0.011779700797667261,
+per class,C4,nadi23_test_az,R_TN,0.906,0.906
+per class,C4,nadi23_test_az,SD R_TN,0.013564659966250548,
+per class,C4,nadi23_test_az,R_LY,0.656,0.656
+per class,C4,nadi23_test_az,SD R_LY,0.023323807579381222,
+per class,C4,nadi23_test_az,F_MA,0.8816247154887351,0.8816
+per class,C4,nadi23_test_az,SD F_MA,0.006673631364315624,
+per class,C4,nadi23_test_az,F_DZ,0.8150486876065981,0.815
+per class,C4,nadi23_test_az,SD F_DZ,0.009253361496995157,
+per class,C4,nadi23_test_az,F_TN,0.8047669035968792,0.8048
+per class,C4,nadi23_test_az,SD F_TN,0.00944308992475187,
+per class,C4,nadi23_test_az,F_LY,0.771525372937513,0.7715
+per class,C4,nadi23_test_az,SD F_LY,0.01290206306062241,
+per class,S0-dz,qadi_test_ar,P_MA,0.7391763934474932,0.7392
+per class,S0-dz,qadi_test_ar,SD P_MA,0.015484956655113844,
+per class,S0-dz,qadi_test_ar,P_DZ,0.6887199326108937,0.6887
+per class,S0-dz,qadi_test_ar,SD P_DZ,0.01761650961783318,
+per class,S0-dz,qadi_test_ar,P_TN,0.5592950616026752,0.5593
+per class,S0-dz,qadi_test_ar,SD P_TN,0.025989048941366957,
+per class,S0-dz,qadi_test_ar,P_LY,0.9248033016899975,0.9248
+per class,S0-dz,qadi_test_ar,SD P_LY,0.005744321979853233,
+per class,S0-dz,qadi_test_ar,R_MA,0.7262222222222222,0.7262
+per class,S0-dz,qadi_test_ar,SD R_MA,0.015293022696964642,
+per class,S0-dz,qadi_test_ar,R_DZ,0.7583596214511041,0.7584
+per class,S0-dz,qadi_test_ar,SD R_DZ,0.011904077138241749,
+per class,S0-dz,qadi_test_ar,R_TN,0.7314917127071823,0.7315
+per class,S0-dz,qadi_test_ar,SD R_TN,0.014659115095493473,
+per class,S0-dz,qadi_test_ar,R_LY,0.8143258426966291,0.8143
+per class,S0-dz,qadi_test_ar,SD R_LY,0.008014237425666917,
+per class,S0-dz,qadi_test_ar,F_MA,0.7324029358331441,0.7324
+per class,S0-dz,qadi_test_ar,SD F_MA,0.008110371048887129,
+per class,S0-dz,qadi_test_ar,F_DZ,0.721584525638491,0.7216
+per class,S0-dz,qadi_test_ar,SD F_DZ,0.0064398371702365734,
+per class,S0-dz,qadi_test_ar,F_TN,0.6332797113436571,0.6333
+per class,S0-dz,qadi_test_ar,SD F_TN,0.012316544825460586,
+per class,S0-dz,qadi_test_ar,F_LY,0.8660044372350513,0.866
+per class,S0-dz,qadi_test_ar,SD F_LY,0.0028168474304050817,
+per class,S0-dz,qadi_test_az,P_MA,0.26167701542438143,0.2617
+per class,S0-dz,qadi_test_az,SD P_MA,0.010077823132907561,
+per class,S0-dz,qadi_test_az,P_DZ,0.47203048364044975,0.472
+per class,S0-dz,qadi_test_az,SD P_DZ,0.02772773566462213,
+per class,S0-dz,qadi_test_az,P_TN,0.177055294966235,0.1771
+per class,S0-dz,qadi_test_az,SD P_TN,0.008217991650009023,
+per class,S0-dz,qadi_test_az,P_LY,0.7066412534833587,0.7066
+per class,S0-dz,qadi_test_az,SD P_LY,0.047715836674382166,
+per class,S0-dz,qadi_test_az,R_MA,0.8017777777777777,0.8018
+per class,S0-dz,qadi_test_az,SD R_MA,0.012122828175098528,
+per class,S0-dz,qadi_test_az,R_DZ,0.25867507886435337,0.2587
+per class,S0-dz,qadi_test_az,SD R_DZ,0.03160876984195672,
+per class,S0-dz,qadi_test_az,R_TN,0.5060773480662982,0.5061
+per class,S0-dz,qadi_test_az,SD R_TN,0.026748549031845748,
+per class,S0-dz,qadi_test_az,R_LY,0.048876404494382034,0.0489
+per class,S0-dz,qadi_test_az,SD R_LY,0.020126948446823438,
+per class,S0-dz,qadi_test_az,F_MA,0.394377754043449,0.3944
+per class,S0-dz,qadi_test_az,SD F_MA,0.010329595249582746,
+per class,S0-dz,qadi_test_az,F_DZ,0.3317380833733243,0.3317
+per class,S0-dz,qadi_test_az,SD F_DZ,0.019226893610107317,
+per class,S0-dz,qadi_test_az,F_TN,0.2618536234691002,0.2619
+per class,S0-dz,qadi_test_az,SD F_TN,0.00607146840314745,
+per class,S0-dz,qadi_test_az,F_LY,0.09059019662537286,0.0906
+per class,S0-dz,qadi_test_az,SD F_LY,0.035686570860098674,
+per class,S0-dz,nadi23_test_ar,P_MA,0.9428814896862878,0.9429
+per class,S0-dz,nadi23_test_ar,SD P_MA,0.015202487753945119,
+per class,S0-dz,nadi23_test_ar,P_DZ,0.9274579305406373,0.9275
+per class,S0-dz,nadi23_test_ar,SD P_DZ,0.01424468469705878,
+per class,S0-dz,nadi23_test_ar,P_TN,0.8945304226644598,0.8945
+per class,S0-dz,nadi23_test_ar,SD P_TN,0.01462992726270261,
+per class,S0-dz,nadi23_test_ar,P_LY,0.8080285272003538,0.808
+per class,S0-dz,nadi23_test_ar,SD P_LY,0.015342831601821398,
+per class,S0-dz,nadi23_test_ar,R_MA,0.9061224489795918,0.9061
+per class,S0-dz,nadi23_test_ar,SD R_MA,0.004081632653061229,
+per class,S0-dz,nadi23_test_ar,R_DZ,0.9030303030303031,0.903
+per class,S0-dz,nadi23_test_ar,SD R_DZ,0.015117807623329068,
+per class,S0-dz,nadi23_test_ar,R_TN,0.8140000000000001,0.814
+per class,S0-dz,nadi23_test_ar,SD R_TN,0.023323807579381177,
+per class,S0-dz,nadi23_test_ar,R_LY,0.932,0.932
+per class,S0-dz,nadi23_test_ar,SD R_LY,0.01469693845669903,
+per class,S0-dz,nadi23_test_ar,F_MA,0.9240903287142593,0.9241
+per class,S0-dz,nadi23_test_ar,SD F_MA,0.00862328107834216,
+per class,S0-dz,nadi23_test_ar,F_DZ,0.9150358201465011,0.915
+per class,S0-dz,nadi23_test_ar,SD F_DZ,0.013208932376951848,
+per class,S0-dz,nadi23_test_ar,F_TN,0.8522350941985675,0.8522
+per class,S0-dz,nadi23_test_ar,SD F_TN,0.01718868094213365,
+per class,S0-dz,nadi23_test_ar,F_LY,0.8654090260916145,0.8654
+per class,S0-dz,nadi23_test_ar,SD F_LY,0.00834767900768108,
+per class,S0-dz,nadi23_test_az,P_MA,0.47835537150637053,0.4784
+per class,S0-dz,nadi23_test_az,SD P_MA,0.01774852519854391,
+per class,S0-dz,nadi23_test_az,P_DZ,0.8023497586649715,0.8023
+per class,S0-dz,nadi23_test_az,SD P_DZ,0.02895210414852355,
+per class,S0-dz,nadi23_test_az,P_TN,0.5433929809182565,0.5434
+per class,S0-dz,nadi23_test_az,SD P_TN,0.015654788417814404,
+per class,S0-dz,nadi23_test_az,P_LY,0.702857142857143,0.7029
+per class,S0-dz,nadi23_test_az,SD P_LY,0.1674295465598127,
+per class,S0-dz,nadi23_test_az,R_MA,0.9183673469387756,0.9184
+per class,S0-dz,nadi23_test_az,SD R_MA,1.1102230246251565e-16,
+per class,S0-dz,nadi23_test_az,R_DZ,0.5333333333333334,0.5333
+per class,S0-dz,nadi23_test_az,SD R_DZ,0.04754990826642351,
+per class,S0-dz,nadi23_test_az,R_TN,0.73,0.73
+per class,S0-dz,nadi23_test_az,SD R_TN,0.05176871642217914,
+per class,S0-dz,nadi23_test_az,R_LY,0.052000000000000005,0.052
+per class,S0-dz,nadi23_test_az,SD R_LY,0.027129319932501072,
+per class,S0-dz,nadi23_test_az,F_MA,0.6288585589130053,0.6289
+per class,S0-dz,nadi23_test_az,SD F_MA,0.015262971752996062,
+per class,S0-dz,nadi23_test_az,F_DZ,0.6388519140125829,0.6389
+per class,S0-dz,nadi23_test_az,SD F_DZ,0.030021813529408845,
+per class,S0-dz,nadi23_test_az,F_TN,0.62225164305635,0.6223
+per class,S0-dz,nadi23_test_az,SD F_TN,0.022670566501040663,
+per class,S0-dz,nadi23_test_az,F_LY,0.09422569292009793,0.0942
+per class,S0-dz,nadi23_test_az,SD F_LY,0.046730011874420156,
+per class,S2-dz,qadi_test_ar,P_MA,0.7310305000719519,0.731
+per class,S2-dz,qadi_test_ar,SD P_MA,0.017984401919460588,
+per class,S2-dz,qadi_test_ar,P_DZ,0.6894613480588505,0.6895
+per class,S2-dz,qadi_test_ar,SD P_DZ,0.032377338895561894,
+per class,S2-dz,qadi_test_ar,P_TN,0.5449191414965744,0.5449
+per class,S2-dz,qadi_test_ar,SD P_TN,0.01227931744743141,
+per class,S2-dz,qadi_test_ar,P_LY,0.9302196562421121,0.9302
+per class,S2-dz,qadi_test_ar,SD P_LY,0.0068391430721927585,
+per class,S2-dz,qadi_test_ar,R_MA,0.736,0.736
+per class,S2-dz,qadi_test_ar,SD R_MA,0.023785045618239346,
+per class,S2-dz,qadi_test_ar,R_DZ,0.7501577287066246,0.7502
+per class,S2-dz,qadi_test_ar,SD R_DZ,0.0064340940234608865,
+per class,S2-dz,qadi_test_ar,R_TN,0.7359116022099448,0.7359
+per class,S2-dz,qadi_test_ar,SD R_TN,0.013259668508287258,
+per class,S2-dz,qadi_test_ar,R_LY,0.8070224719101123,0.807
+per class,S2-dz,qadi_test_ar,SD R_LY,0.012674735025481415,
+per class,S2-dz,qadi_test_ar,F_MA,0.7329844253261839,0.733
+per class,S2-dz,qadi_test_ar,SD F_MA,0.007918149407652258,
+per class,S2-dz,qadi_test_ar,F_DZ,0.7180035064247146,0.718
+per class,S2-dz,qadi_test_ar,SD F_DZ,0.01568122863148314,
+per class,S2-dz,qadi_test_ar,F_TN,0.6260022595744208,0.626
+per class,S2-dz,qadi_test_ar,SD F_TN,0.007690129470002002,
+per class,S2-dz,qadi_test_ar,F_LY,0.8641442766247918,0.8641
+per class,S2-dz,qadi_test_ar,SD F_LY,0.0049216460418996365,
+per class,S2-dz,qadi_test_az,P_MA,0.6681709430071947,0.6682
+per class,S2-dz,qadi_test_az,SD P_MA,0.03280943094827534,
+per class,S2-dz,qadi_test_az,P_DZ,0.5846917555668912,0.5847
+per class,S2-dz,qadi_test_az,SD P_DZ,0.014589626297186005,
+per class,S2-dz,qadi_test_az,P_TN,0.4460818733571945,0.4461
+per class,S2-dz,qadi_test_az,SD P_TN,0.009863993377366608,
+per class,S2-dz,qadi_test_az,P_LY,0.8644442948248704,0.8644
+per class,S2-dz,qadi_test_az,SD P_LY,0.00849836135384439,
+per class,S2-dz,qadi_test_az,R_MA,0.6888888888888889,0.6889
+per class,S2-dz,qadi_test_az,SD R_MA,0.018645490634136022,
+per class,S2-dz,qadi_test_az,R_DZ,0.7022082018927446,0.7022
+per class,S2-dz,qadi_test_az,SD R_DZ,0.024646088308674614,
+per class,S2-dz,qadi_test_az,R_TN,0.6209944751381216,0.621
+per class,S2-dz,qadi_test_az,SD R_TN,0.016239711001877422,
+per class,S2-dz,qadi_test_az,R_LY,0.6904494382022472,0.6904
+per class,S2-dz,qadi_test_az,SD R_LY,0.013488996857913452,
+per class,S2-dz,qadi_test_az,F_MA,0.6774977832815191,0.6775
+per class,S2-dz,qadi_test_az,SD F_MA,0.012916354743447874,
+per class,S2-dz,qadi_test_az,F_DZ,0.6375938165557609,0.6376
+per class,S2-dz,qadi_test_az,SD F_DZ,0.007269698931468391,
+per class,S2-dz,qadi_test_az,F_TN,0.5189478679901811,0.5189
+per class,S2-dz,qadi_test_az,SD F_TN,0.004961776093833509,
+per class,S2-dz,qadi_test_az,F_LY,0.7675838711267392,0.7676
+per class,S2-dz,qadi_test_az,SD F_LY,0.007254616884039582,
+per class,S2-dz,nadi23_test_ar,P_MA,0.9508808053077098,0.9509
+per class,S2-dz,nadi23_test_ar,SD P_MA,0.0049875220111577235,
+per class,S2-dz,nadi23_test_ar,P_DZ,0.9234224627735191,0.9234
+per class,S2-dz,nadi23_test_ar,SD P_DZ,0.01694645391215461,
+per class,S2-dz,nadi23_test_ar,P_TN,0.900100215849522,0.9001
+per class,S2-dz,nadi23_test_ar,SD P_TN,0.007074922566156564,
+per class,S2-dz,nadi23_test_ar,P_LY,0.8308984404572641,0.8309
+per class,S2-dz,nadi23_test_ar,SD P_LY,0.01013533376413382,
+per class,S2-dz,nadi23_test_ar,R_MA,0.9081632653061223,0.9082
+per class,S2-dz,nadi23_test_ar,SD R_MA,1.1102230246251565e-16,
+per class,S2-dz,nadi23_test_ar,R_DZ,0.8949494949494949,0.8949
+per class,S2-dz,nadi23_test_ar,SD R_DZ,0.013701676733586422,
+per class,S2-dz,nadi23_test_ar,R_TN,0.8459999999999999,0.846
+per class,S2-dz,nadi23_test_ar,SD R_TN,0.01200000000000001,
+per class,S2-dz,nadi23_test_ar,R_LY,0.9419999999999998,0.942
+per class,S2-dz,nadi23_test_ar,SD R_LY,0.017204650534085226,
+per class,S2-dz,nadi23_test_ar,F_MA,0.9290248691099476,0.929
+per class,S2-dz,nadi23_test_ar,SD F_MA,0.0023778859850316367,
+per class,S2-dz,nadi23_test_ar,F_DZ,0.9087383118674968,0.9087
+per class,S2-dz,nadi23_test_ar,SD F_DZ,0.005470687129033674,
+per class,S2-dz,nadi23_test_ar,F_TN,0.8721329511185918,0.8721
+per class,S2-dz,nadi23_test_ar,SD F_TN,0.00568848077071115,
+per class,S2-dz,nadi23_test_ar,F_LY,0.8828173764139311,0.8828
+per class,S2-dz,nadi23_test_ar,SD F_LY,0.007033789991140765,
+per class,S2-dz,nadi23_test_az,P_MA,0.8971678984719311,0.8972
+per class,S2-dz,nadi23_test_az,SD P_MA,0.016255219855546853,
+per class,S2-dz,nadi23_test_az,P_DZ,0.7730456575069271,0.773
+per class,S2-dz,nadi23_test_az,SD P_DZ,0.014146402266034431,
+per class,S2-dz,nadi23_test_az,P_TN,0.8140808731160416,0.8141
+per class,S2-dz,nadi23_test_az,SD P_TN,0.011914202040046082,
+per class,S2-dz,nadi23_test_az,P_LY,0.7315793066383757,0.7316
+per class,S2-dz,nadi23_test_az,SD P_LY,0.004303029183712964,
+per class,S2-dz,nadi23_test_az,R_MA,0.8346938775510205,0.8347
+per class,S2-dz,nadi23_test_az,SD R_MA,0.011899901826214912,
+per class,S2-dz,nadi23_test_az,R_DZ,0.8040404040404041,0.804
+per class,S2-dz,nadi23_test_az,SD R_DZ,0.02441019388604965,
+per class,S2-dz,nadi23_test_az,R_TN,0.8140000000000001,0.814
+per class,S2-dz,nadi23_test_az,SD R_TN,0.014966629547095732,
+per class,S2-dz,nadi23_test_az,R_LY,0.752,0.752
+per class,S2-dz,nadi23_test_az,SD R_LY,0.017204650534085267,
+per class,S2-dz,nadi23_test_az,F_MA,0.864716403658585,0.8647
+per class,S2-dz,nadi23_test_az,SD F_MA,0.011022194697245042,
+per class,S2-dz,nadi23_test_az,F_DZ,0.7880073812850106,0.788
+per class,S2-dz,nadi23_test_az,SD F_DZ,0.0139716562042776,
+per class,S2-dz,nadi23_test_az,F_TN,0.8139755740497485,0.814
+per class,S2-dz,nadi23_test_az,SD F_TN,0.011360760542806745,
+per class,S2-dz,nadi23_test_az,F_LY,0.7415274967558236,0.7415
+per class,S2-dz,nadi23_test_az,SD F_LY,0.007760019783545995,
+per class,F,qadi_test_ar,P_MA,0.7874787240669558,0.7875
+per class,F,qadi_test_ar,SD P_MA,0.03353695449941831,
+per class,F,qadi_test_ar,P_DZ,0.7182523611755257,0.7183
+per class,F,qadi_test_ar,SD P_DZ,0.007381085269343043,
+per class,F,qadi_test_ar,P_TN,0.5810930565870109,0.5811
+per class,F,qadi_test_ar,SD P_TN,0.009757312007102453,
+per class,F,qadi_test_ar,P_LY,0.9373914210449851,0.9374
+per class,F,qadi_test_ar,SD P_LY,0.002375195867202915,
+per class,F,qadi_test_ar,R_MA,0.7564444444444445,0.7564
+per class,F,qadi_test_ar,SD R_MA,0.0102896328024802,
+per class,F,qadi_test_ar,R_DZ,0.7779179810725552,0.7779
+per class,F,qadi_test_ar,SD R_DZ,0.012868188046921856,
+per class,F,qadi_test_ar,R_TN,0.7580110497237569,0.758
+per class,F,qadi_test_ar,SD R_TN,0.006443040767784895,
+per class,F,qadi_test_ar,R_LY,0.8410112359550561,0.841
+per class,F,qadi_test_ar,SD R_LY,0.0035972608075465445,
+per class,F,qadi_test_ar,F_MA,0.7711218106907582,0.7711
+per class,F,qadi_test_ar,SD F_MA,0.013144656329022997,
+per class,F,qadi_test_ar,F_DZ,0.7467914272108022,0.7468
+per class,F,qadi_test_ar,SD F_DZ,0.005240891304005209,
+per class,F,qadi_test_ar,F_TN,0.657772323627431,0.6578
+per class,F,qadi_test_ar,SD F_TN,0.004685746895070643,
+per class,F,qadi_test_ar,F_LY,0.8865828871814196,0.8866
+per class,F,qadi_test_ar,SD F_LY,0.0019859547244601484,
+per class,F,qadi_test_az,P_MA,0.6408953624479075,0.6409
+per class,F,qadi_test_az,SD P_MA,0.019976862971532956,
+per class,F,qadi_test_az,P_DZ,0.6322349862180573,0.6322
+per class,F,qadi_test_az,SD P_DZ,0.0061745901351826695,
+per class,F,qadi_test_az,P_TN,0.4409252740602253,0.4409
+per class,F,qadi_test_az,SD P_TN,0.013873600084478327,
+per class,F,qadi_test_az,P_LY,0.9064037127933444,0.9064
+per class,F,qadi_test_az,SD P_LY,0.0026105935054773597,
+per class,F,qadi_test_az,R_MA,0.7182222222222221,0.7182
+per class,F,qadi_test_az,SD R_MA,0.00997775303139719,
+per class,F,qadi_test_az,R_DZ,0.7154574132492113,0.7155
+per class,F,qadi_test_az,SD R_DZ,0.018652044793810073,
+per class,F,qadi_test_az,R_TN,0.6585635359116023,0.6586
+per class,F,qadi_test_az,SD R_TN,0.014575586694224214,
+per class,F,qadi_test_az,R_LY,0.7042134831460674,0.7042
+per class,F,qadi_test_az,SD R_LY,0.01372098285597731,
+per class,F,qadi_test_az,F_MA,0.6771468192921873,0.6771
+per class,F,qadi_test_az,SD F_MA,0.011392137537666828,
+per class,F,qadi_test_az,F_DZ,0.6711093123639333,0.6711
+per class,F,qadi_test_az,SD F_DZ,0.007503194749566957,
+per class,F,qadi_test_az,F_TN,0.5280238858369273,0.528
+per class,F,qadi_test_az,SD F_TN,0.01122190764829565,
+per class,F,qadi_test_az,F_LY,0.7925281953502921,0.7925
+per class,F,qadi_test_az,SD F_LY,0.007997275347714867,
+per class,F,nadi23_test_ar,P_MA,0.9661561849028887,0.9662
+per class,F,nadi23_test_ar,SD P_MA,0.007721886797773635,
+per class,F,nadi23_test_ar,P_DZ,0.943888584192577,0.9439
+per class,F,nadi23_test_ar,SD P_DZ,0.012807316106364774,
+per class,F,nadi23_test_ar,P_TN,0.9054624458343163,0.9055
+per class,F,nadi23_test_ar,SD P_TN,0.008541443777688779,
+per class,F,nadi23_test_ar,P_LY,0.8608701414430102,0.8609
+per class,F,nadi23_test_ar,SD P_LY,0.016775125293253493,
+per class,F,nadi23_test_ar,R_MA,0.9306122448979594,0.9306
+per class,F,nadi23_test_ar,SD R_MA,0.007636035483212134,
+per class,F,nadi23_test_ar,R_DZ,0.8767676767676769,0.8768
+per class,F,nadi23_test_ar,SD R_DZ,0.020602099044819303,
+per class,F,nadi23_test_ar,R_TN,0.882,0.882
+per class,F,nadi23_test_ar,SD R_TN,0.017204650534085267,
+per class,F,nadi23_test_ar,R_LY,0.9739999999999999,0.974
+per class,F,nadi23_test_ar,SD R_LY,0.013564659966250548,
+per class,F,nadi23_test_ar,F_MA,0.948023546342718,0.948
+per class,F,nadi23_test_ar,SD F_MA,0.005711117822658638,
+per class,F,nadi23_test_ar,F_DZ,0.9088091080326741,0.9088
+per class,F,nadi23_test_ar,SD F_DZ,0.007244691079788765,
+per class,F,nadi23_test_ar,F_TN,0.8935527059825127,0.8936
+per class,F,nadi23_test_ar,SD F_TN,0.01291246666503299,
+per class,F,nadi23_test_ar,F_LY,0.9137528416023308,0.9138
+per class,F,nadi23_test_ar,SD F_LY,0.008120277814424183,
+per class,F,nadi23_test_az,P_MA,0.8614485522181807,0.8614
+per class,F,nadi23_test_az,SD P_MA,0.015723631411511205,
+per class,F,nadi23_test_az,P_DZ,0.8637357937864312,0.8637
+per class,F,nadi23_test_az,SD P_DZ,0.019345957847159194,
+per class,F,nadi23_test_az,P_TN,0.7964885036380592,0.7965
+per class,F,nadi23_test_az,SD P_TN,0.015591566143056698,
+per class,F,nadi23_test_az,P_LY,0.8875708399704472,0.8876
+per class,F,nadi23_test_az,SD P_LY,0.004499055836508859,
+per class,F,nadi23_test_az,R_MA,0.936734693877551,0.9367
+per class,F,nadi23_test_az,SD R_MA,0.00999791731748237,
+per class,F,nadi23_test_az,R_DZ,0.8424242424242424,0.8424
+per class,F,nadi23_test_az,SD R_DZ,0.015117807623329073,
+per class,F,nadi23_test_az,R_TN,0.906,0.906
+per class,F,nadi23_test_az,SD R_TN,0.00489897948556636,
+per class,F,nadi23_test_az,R_LY,0.71,0.71
+per class,F,nadi23_test_az,SD R_LY,0.0316227766016838,
+per class,F,nadi23_test_az,F_MA,0.8974155736053208,0.8974
+per class,F,nadi23_test_az,SD F_MA,0.009650780090215895,
+per class,F,nadi23_test_az,F_DZ,0.852796911744649,0.8528
+per class,F,nadi23_test_az,SD F_DZ,0.012962430854918569,
+per class,F,nadi23_test_az,F_TN,0.847609477360572,0.8476
+per class,F,nadi23_test_az,SD F_TN,0.00784801510307206,
+per class,F,nadi23_test_az,F_LY,0.7885127609103167,0.7885
+per class,F,nadi23_test_az,SD F_LY,0.018716628720629448,
+Table 9,C0,qadi_test_ar,mean,0.7535011381163759,0.7535
+Table 9,C0,qadi_test_ar,SD,0.00498586762680842,
+Table 9,C0,qadi_test_az,mean,0.18265573494052645,0.1827
+Table 9,C0,qadi_test_az,SD,0.009874129362361808,
+Table 9,C0,nadi23_test_ar,mean,0.9096523414141293,0.9097
+Table 9,C0,nadi23_test_ar,SD,0.004186456896569487,
+Table 9,C0,nadi23_test_az,mean,0.2970406691979802,0.297
+Table 9,C0,nadi23_test_az,SD,0.019220846386140234,
+Table 9,C0,myc_arabic,mean,0.5655903691301921,0.5656
+Table 9,C0,myc_arabic,SD,0.015724002598488,
+Table 9,C0,myc_mixed,mean,0.6243407707910751,0.6243
+Table 9,C0,myc_mixed,SD,0.015923459205467068,
+counts,C0,myc_latin,correct,3317.0,
+counts,C0,myc_latin,total,22195.0,
+Table 9,C0,myc_latin,mean,0.1494480738905159,0.1494
+Table 9,C0,myc_latin,SD,0.01715863584930702,
+counts,C0,narabizi,correct,374.0,
+counts,C0,narabizi,total,6430.0,
+Table 9,C0,narabizi,mean,0.05816485225505443,0.0582
+Table 9,C0,narabizi,SD,0.011735396255000611,
+counts,C0,tunizi,correct,13334.0,
+counts,C0,tunizi,total,14745.0,
+Table 9,C0,tunizi,mean,0.9043065445913869,0.9043
+Table 9,C0,tunizi,SD,0.012841744655656063,
+Table 9,C0,combined,macro_recall,0.3706398235789857,0.3706
+Table 9,SVM,qadi_test_ar,mean,0.7337013955817401,
+Table 9,SVM,qadi_test_ar,SD,0.0,
+Table 9,SVM,qadi_test_az,mean,0.2560767990625136,
+Table 9,SVM,qadi_test_az,SD,0.0,
+Table 9,SVM,nadi23_test_ar,mean,0.8287192336430353,
+Table 9,SVM,nadi23_test_ar,SD,0.0,
+Table 9,SVM,nadi23_test_az,mean,0.3247398053634969,
+Table 9,SVM,nadi23_test_az,SD,0.0,
+Table 9,SVM,myc_arabic,mean,0.5406202662839831,
+Table 9,SVM,myc_arabic,SD,0.0,
+Table 9,SVM,myc_mixed,mean,0.605814739688979,
+Table 9,SVM,myc_mixed,SD,0.0,
+counts,SVM,myc_latin,correct,119.0,
+counts,SVM,myc_latin,total,4439.0,
+Table 9,SVM,myc_latin,mean,0.026807839603514304,
+Table 9,SVM,myc_latin,SD,0.0,
+counts,SVM,narabizi,correct,118.0,
+counts,SVM,narabizi,total,1286.0,
+Table 9,SVM,narabizi,mean,0.09175738724727839,
+Table 9,SVM,narabizi,SD,0.0,
+counts,SVM,tunizi,correct,2319.0,
+counts,SVM,tunizi,total,2949.0,
+Table 9,SVM,tunizi,mean,0.7863682604272635,
+Table 9,SVM,tunizi,SD,0.0,
+Table 9,SVM,combined,macro_recall,0.3016444957593521,
+Table 9,C1,qadi_test_ar,mean,0.762914719113248,0.7629
+Table 9,C1,qadi_test_ar,SD,0.003722991806858242,
+Table 9,C1,qadi_test_az,mean,0.21092708181149109,0.2109
+Table 9,C1,qadi_test_az,SD,0.03846228384370751,
+Table 9,C1,nadi23_test_ar,mean,0.8975443342266287,0.8975
+Table 9,C1,nadi23_test_ar,SD,0.006373354800406111,
+Table 9,C1,nadi23_test_az,mean,0.32983047210904637,0.3298
+Table 9,C1,nadi23_test_az,SD,0.04095421791050537,
+Table 9,C1,myc_arabic,mean,0.5768635892529697,0.5769
+Table 9,C1,myc_arabic,SD,0.020098263788369677,
+Table 9,C1,myc_mixed,mean,0.6508451656524679,0.6508
+Table 9,C1,myc_mixed,SD,0.024778573460005674,
+counts,C1,myc_latin,correct,5582.0,
+counts,C1,myc_latin,total,22195.0,
+Table 9,C1,myc_latin,mean,0.25149808515431404,0.2515
+Table 9,C1,myc_latin,SD,0.1103868401939202,
+counts,C1,narabizi,correct,804.0,
+counts,C1,narabizi,total,6430.0,
+Table 9,C1,narabizi,mean,0.12503888024883358,0.125
+Table 9,C1,narabizi,SD,0.02677220645030086,
+counts,C1,tunizi,correct,11575.0,
+counts,C1,tunizi,total,14745.0,
+Table 9,C1,tunizi,mean,0.7850118684299763,0.785
+Table 9,C1,tunizi,SD,0.11016166222828169,
+Table 9,C1,combined,macro_recall,0.3871829446110413,0.3872
+Table 9,C2,qadi_test_ar,mean,0.7597520342767499,0.7598
+Table 9,C2,qadi_test_ar,SD,0.005016017112120809,
+Table 9,C2,qadi_test_az,mean,0.5735875840092436,0.5736
+Table 9,C2,qadi_test_az,SD,0.009733116677582452,
+Table 9,C2,nadi23_test_ar,mean,0.9069288687186099,0.9069
+Table 9,C2,nadi23_test_ar,SD,0.00551367565506682,
+Table 9,C2,nadi23_test_az,mean,0.6943967533049156,0.6944
+Table 9,C2,nadi23_test_az,SD,0.009270495065571472,
+Table 9,C2,myc_arabic,mean,0.5765127959818225,0.5765
+Table 9,C2,myc_arabic,SD,0.005511903721392403,
+Table 9,C2,myc_mixed,mean,0.6244759972954699,0.6245
+Table 9,C2,myc_mixed,SD,0.005634257378228433,
+counts,C2,myc_latin,correct,6879.0,
+counts,C2,myc_latin,total,22195.0,
+Table 9,C2,myc_latin,mean,0.3099346699707141,0.3099
+Table 9,C2,myc_latin,SD,0.00586652519324929,
+counts,C2,narabizi,correct,940.0,
+counts,C2,narabizi,total,6430.0,
+Table 9,C2,narabizi,mean,0.14618973561430793,0.1462
+Table 9,C2,narabizi,SD,0.010490464668143108,
+counts,C2,tunizi,correct,10120.0,
+counts,C2,tunizi,total,14745.0,
+Table 9,C2,tunizi,mean,0.6863343506273313,0.6863
+Table 9,C2,tunizi,SD,0.027877073076791072,
+Table 9,C2,combined,macro_recall,0.3808195854041178,0.3808
+Table 9,C3,qadi_test_ar,mean,0.761880423427147,0.7619
+Table 9,C3,qadi_test_ar,SD,0.0030415215622372383,
+Table 9,C3,qadi_test_az,mean,0.5637248875786642,0.5637
+Table 9,C3,qadi_test_az,SD,0.008948797347397659,
+Table 9,C3,nadi23_test_ar,mean,0.9069857241218162,0.907
+Table 9,C3,nadi23_test_ar,SD,0.003366999116544643,
+Table 9,C3,nadi23_test_az,mean,0.6889505594419898,0.689
+Table 9,C3,nadi23_test_az,SD,0.0023119426305297066,
+Table 9,C3,myc_arabic,mean,0.5755560870605119,0.5756
+Table 9,C3,myc_arabic,SD,0.006800077817243468,
+Table 9,C3,myc_mixed,mean,0.6240703177822853,0.6241
+Table 9,C3,myc_mixed,SD,0.008690341589214131,
+counts,C3,myc_latin,correct,7061.0,
+counts,C3,myc_latin,total,22195.0,
+Table 9,C3,myc_latin,mean,0.31813471502590673,0.3181
+Table 9,C3,myc_latin,SD,0.007628045031788525,
+counts,C3,narabizi,correct,1034.0,
+counts,C3,narabizi,total,6430.0,
+Table 9,C3,narabizi,mean,0.16080870917573872,0.1608
+Table 9,C3,narabizi,SD,0.02150130490749124,
+counts,C3,tunizi,correct,9675.0,
+counts,C3,tunizi,total,14745.0,
+Table 9,C3,tunizi,mean,0.6561546286876908,0.6562
+Table 9,C3,tunizi,SD,0.03915605579270602,
+Table 9,C3,combined,macro_recall,0.3783660176297788,0.3784
+Table 9,C0r,qadi_test_ar,mean,0.7501337803765578,0.7501
+Table 9,C0r,qadi_test_ar,SD,0.006677661283476523,
+Table 9,C0r,qadi_test_az,mean,0.18020334258760123,0.1802
+Table 9,C0r,qadi_test_az,SD,0.013765971967286135,
+Table 9,C0r,nadi23_test_ar,mean,0.9105161391168025,0.9105
+Table 9,C0r,nadi23_test_ar,SD,0.004404336960063303,
+Table 9,C0r,nadi23_test_az,mean,0.28738965388606796,0.2874
+Table 9,C0r,nadi23_test_az,SD,0.03544159837783507,
+Table 9,C0r,myc_arabic,mean,0.5726381248505142,0.5726
+Table 9,C0r,myc_arabic,SD,0.010637529625507113,
+Table 9,C0r,myc_mixed,mean,0.6328600405679514,0.6329
+Table 9,C0r,myc_mixed,SD,0.012072326772503394,
+counts,C0r,myc_latin,correct,3033.0,
+counts,C0r,myc_latin,total,22195.0,
+Table 9,C0r,myc_latin,mean,0.13665239918900654,0.1367
+Table 9,C0r,myc_latin,SD,0.027655081286140294,
+counts,C0r,narabizi,correct,356.0,
+counts,C0r,narabizi,total,6430.0,
+Table 9,C0r,narabizi,mean,0.05536547433903577,0.0554
+Table 9,C0r,narabizi,SD,0.012542360904296083,
+counts,C0r,tunizi,correct,13455.0,
+counts,C0r,tunizi,total,14745.0,
+Table 9,C0r,tunizi,mean,0.9125127161749745,0.9125
+Table 9,C0r,tunizi,SD,0.02231563716491762,
+Table 9,C0r,combined,macro_recall,0.36817686323433896,0.3682
+Table 9,C4,qadi_test_ar,mean,0.7477690453773996,0.7478
+Table 9,C4,qadi_test_ar,SD,0.0059608847184783546,
+Table 9,C4,qadi_test_az,mean,0.6093628444048018,0.6094
+Table 9,C4,qadi_test_az,SD,0.00649456235599492,
+Table 9,C4,nadi23_test_ar,mean,0.9031280458103902,0.9031
+Table 9,C4,nadi23_test_ar,SD,0.005545237579272896,
+Table 9,C4,nadi23_test_az,mean,0.8182414199074314,0.8182
+Table 9,C4,nadi23_test_az,SD,0.006687852981831303,
+Table 9,C4,myc_arabic,mean,0.5726221797018258,0.5726
+Table 9,C4,myc_arabic,SD,0.010638366128180135,
+Table 9,C4,myc_mixed,mean,0.6474645030425964,0.6475
+Table 9,C4,myc_mixed,SD,0.00970055790910666,
+counts,C4,myc_latin,correct,11575.0,
+counts,C4,myc_latin,total,22195.0,
+Table 9,C4,myc_latin,mean,0.5215138544717278,0.5215
+Table 9,C4,myc_latin,SD,0.016823152812366973,
+counts,C4,narabizi,correct,1643.0,
+counts,C4,narabizi,total,6430.0,
+Table 9,C4,narabizi,mean,0.2555209953343701,0.2555
+Table 9,C4,narabizi,SD,0.017308306010513516,
+counts,C4,tunizi,correct,9959.0,
+counts,C4,tunizi,total,14745.0,
+Table 9,C4,tunizi,mean,0.6754153950491691,0.6754
+Table 9,C4,tunizi,SD,0.017599676183990328,
+Table 9,C4,combined,macro_recall,0.4841500816184224,0.4842
+Table 9,C2r,qadi_test_ar,mean,0.7568727277636069,0.7569
+Table 9,C2r,qadi_test_ar,SD,0.004659787253321936,
+Table 9,C2r,qadi_test_az,mean,0.5755949512009346,0.5756
+Table 9,C2r,qadi_test_az,SD,0.008731716441814448,
+Table 9,C2r,nadi23_test_ar,mean,0.9079597416790317,0.908
+Table 9,C2r,nadi23_test_ar,SD,0.005324783800282249,
+Table 9,C2r,nadi23_test_az,mean,0.7027574011785933,0.7028
+Table 9,C2r,nadi23_test_az,SD,0.008226360556322225,
+Table 9,C2r,myc_arabic,mean,0.5699274495734673,0.5699
+Table 9,C2r,myc_arabic,SD,0.007883840088039216,
+Table 9,C2r,myc_mixed,mean,0.6186612576064908,0.6187
+Table 9,C2r,myc_mixed,SD,0.0070913377158225085,
+counts,C2r,myc_latin,correct,6793.0,
+counts,C2r,myc_latin,total,22195.0,
+Table 9,C2r,myc_latin,mean,0.3060599234061726,0.3061
+Table 9,C2r,myc_latin,SD,0.009590090619545,
+counts,C2r,narabizi,correct,973.0,
+counts,C2r,narabizi,total,6430.0,
+Table 9,C2r,narabizi,mean,0.15132192846034215,0.1513
+Table 9,C2r,narabizi,SD,0.005598755832037328,
+counts,C2r,tunizi,correct,9901.0,
+counts,C2r,tunizi,total,14745.0,
+Table 9,C2r,tunizi,mean,0.6714818582570363,0.6715
+Table 9,C2r,tunizi,SD,0.0365379628468108,
+Table 9,C2r,combined,macro_recall,0.376287903374517,0.3763
+Table 9,C5,qadi_test_ar,mean,0.7535684164728125,0.7536
+Table 9,C5,qadi_test_ar,SD,0.004833011883088723,
+Table 9,C5,qadi_test_az,mean,0.6192195303970633,0.6192
+Table 9,C5,qadi_test_az,SD,0.009505062022840603,
+Table 9,C5,nadi23_test_ar,mean,0.8959822337334629,0.896
+Table 9,C5,nadi23_test_ar,SD,0.009403035701804115,
+Table 9,C5,nadi23_test_az,mean,0.8213731676495716,0.8214
+Table 9,C5,nadi23_test_az,SD,0.011386453850961983,
+Table 9,C5,myc_arabic,mean,0.5699274495734673,0.5699
+Table 9,C5,myc_arabic,SD,0.007883840088039216,
+Table 9,C5,myc_mixed,mean,0.6338066260987153,0.6338
+Table 9,C5,myc_mixed,SD,0.009653316185300758,
+counts,C5,myc_latin,correct,11162.0,
+counts,C5,myc_latin,total,22195.0,
+Table 9,C5,myc_latin,mean,0.5029060599234062,0.5029
+Table 9,C5,myc_latin,SD,0.012288261747564692,
+counts,C5,narabizi,correct,1954.0,
+counts,C5,narabizi,total,6430.0,
+Table 9,C5,narabizi,mean,0.30388802488335925,0.3039
+Table 9,C5,narabizi,SD,0.020780538249471965,
+counts,C5,tunizi,correct,10027.0,
+counts,C5,tunizi,total,14745.0,
+Table 9,C5,tunizi,mean,0.6800271278399458,0.68
+Table 9,C5,tunizi,SD,0.012968625542693938,
+Table 9,C5,combined,macro_recall,0.49560707088223704,0.4956
+Table 9,C6a,qadi_test_ar,mean,0.5565192443659204,0.5565
+Table 9,C6a,qadi_test_ar,SD,0.012155822390986646,
+Table 9,C6a,qadi_test_az,mean,0.11555946828150629,0.1156
+Table 9,C6a,qadi_test_az,SD,0.01871365073593434,
+Table 9,C6a,nadi23_test_ar,mean,0.6518428999843566,0.6518
+Table 9,C6a,nadi23_test_ar,SD,0.004278645519129814,
+Table 9,C6a,nadi23_test_az,mean,0.12886969045708216,0.1289
+Table 9,C6a,nadi23_test_az,SD,0.004623499636052761,
+Table 9,C6a,myc_arabic,mean,0.4296898668580084,0.4297
+Table 9,C6a,myc_arabic,SD,0.012037647409739732,
+Table 9,C6a,myc_mixed,mean,0.5559161595672751,0.5559
+Table 9,C6a,myc_mixed,SD,0.02503480528267616,
+counts,C6a,myc_latin,correct,12853.0,
+counts,C6a,myc_latin,total,22195.0,
+Table 9,C6a,myc_latin,mean,0.57909439062852,0.5791
+Table 9,C6a,myc_latin,SD,0.05150906199945124,
+counts,C6a,narabizi,correct,340.0,
+counts,C6a,narabizi,total,6430.0,
+Table 9,C6a,narabizi,mean,0.052877138413685854,0.0529
+Table 9,C6a,narabizi,SD,0.03190265979460798,
+counts,C6a,tunizi,correct,1732.0,
+counts,C6a,tunizi,total,14745.0,
+Table 9,C6a,tunizi,mean,0.11746354696507288,0.1175
+Table 9,C6a,tunizi,SD,0.027542273469875804,
+Table 9,C6a,combined,macro_recall,0.24981169200242626,0.2498
+Table 9,C6,qadi_test_ar,mean,0.5773659279832721,0.5774
+Table 9,C6,qadi_test_ar,SD,0.02198537526315,
+Table 9,C6,qadi_test_az,mean,0.4978636414764985,0.4979
+Table 9,C6,qadi_test_az,SD,0.008453614694504232,
+Table 9,C6,nadi23_test_ar,mean,0.681680006666534,0.6817
+Table 9,C6,nadi23_test_ar,SD,0.026283888377162726,
+Table 9,C6,nadi23_test_az,mean,0.6111160398966635,0.6111
+Table 9,C6,nadi23_test_az,SD,0.02026359876150246,
+Table 9,C6,myc_arabic,mean,0.4418560153073427,0.4419
+Table 9,C6,myc_arabic,SD,0.01395800829835611,
+Table 9,C6,myc_mixed,mean,0.5357674104124408,0.5358
+Table 9,C6,myc_mixed,SD,0.021815518241768923,
+counts,C6,myc_latin,correct,6995.0,
+counts,C6,myc_latin,total,22195.0,
+Table 9,C6,myc_latin,mean,0.31516107231358415,0.3152
+Table 9,C6,myc_latin,SD,0.018909766858691866,
+counts,C6,narabizi,correct,277.0,
+counts,C6,narabizi,total,6430.0,
+Table 9,C6,narabizi,mean,0.04307931570762053,0.0431
+Table 9,C6,narabizi,SD,0.016396958448643483,
+counts,C6,tunizi,correct,8032.0,
+counts,C6,tunizi,total,14745.0,
+Table 9,C6,tunizi,mean,0.5447270261105459,0.5447
+Table 9,C6,tunizi,SD,0.013720024063205416,
+Table 9,C6,combined,macro_recall,0.3009891380439169,0.301
+Table 9,S0-mix,qadi_test_ar,mean,0.6721107012512916,0.6721
+Table 9,S0-mix,qadi_test_ar,SD,0.010942676302842914,
+Table 9,S0-mix,qadi_test_az,mean,0.35397498284285966,0.354
+Table 9,S0-mix,qadi_test_az,SD,0.014576311168259325,
+Table 9,S0-mix,nadi23_test_ar,mean,0.7563972864301577,0.7564
+Table 9,S0-mix,nadi23_test_ar,SD,0.02965952896768039,
+Table 9,S0-mix,nadi23_test_az,mean,0.540784349368264,0.5408
+Table 9,S0-mix,nadi23_test_az,SD,0.013648815580809954,
+Table 9,S0-mix,myc_arabic,mean,0.6706848441361717,0.6707
+Table 9,S0-mix,myc_arabic,SD,0.006652892356976557,
+Table 9,S0-mix,myc_mixed,mean,0.7455037187288709,0.7455
+Table 9,S0-mix,myc_mixed,SD,0.010006761325219727,
+counts,S0-mix,myc_latin,correct,15468.0,
+counts,S0-mix,myc_latin,total,22195.0,
+Table 9,S0-mix,myc_latin,mean,0.69691371930615,0.6969
+Table 9,S0-mix,myc_latin,SD,0.014464471207401764,
+counts,S0-mix,narabizi,correct,4037.0,
+counts,S0-mix,narabizi,total,6430.0,
+Table 9,S0-mix,narabizi,mean,0.6278382581648523,0.6278
+Table 9,S0-mix,narabizi,SD,0.0535240818947046,
+counts,S0-mix,tunizi,correct,9474.0,
+counts,S0-mix,tunizi,total,14745.0,
+Table 9,S0-mix,tunizi,mean,0.6425228891149543,0.6425
+Table 9,S0-mix,tunizi,SD,0.038046976859302806,
+Table 9,S0-mix,combined,macro_recall,0.6557582888619855,0.6558
+Table 9,S2-mix,qadi_test_ar,mean,0.6897106180243988,0.6897
+Table 9,S2-mix,qadi_test_ar,SD,0.012667471652738465,
+Table 9,S2-mix,qadi_test_az,mean,0.6093601952738957,0.6094
+Table 9,S2-mix,qadi_test_az,SD,0.008350885770901897,
+Table 9,S2-mix,nadi23_test_ar,mean,0.8044723014137618,0.8045
+Table 9,S2-mix,nadi23_test_ar,SD,0.011753190658449783,
+Table 9,S2-mix,nadi23_test_az,mean,0.7695328061054247,0.7695
+Table 9,S2-mix,nadi23_test_az,SD,0.008675019730622189,
+Table 9,S2-mix,myc_arabic,mean,0.6409152515347205,0.6409
+Table 9,S2-mix,myc_arabic,SD,0.009815660507092117,
+Table 9,S2-mix,myc_mixed,mean,0.6968221771467207,0.6968
+Table 9,S2-mix,myc_mixed,SD,0.0059958889188358065,
+counts,S2-mix,myc_latin,correct,13488.0,
+counts,S2-mix,myc_latin,total,22195.0,
+Table 9,S2-mix,myc_latin,mean,0.6077044379364722,0.6077
+Table 9,S2-mix,myc_latin,SD,0.017761463257915104,
+counts,S2-mix,narabizi,correct,3712.0,
+counts,S2-mix,narabizi,total,6430.0,
+Table 9,S2-mix,narabizi,mean,0.5772939346811821,0.5773
+Table 9,S2-mix,narabizi,SD,0.011445330944307379,
+counts,S2-mix,tunizi,correct,8251.0,
+counts,S2-mix,tunizi,total,14745.0,
+Table 9,S2-mix,tunizi,mean,0.559579518480841,0.5596
+Table 9,S2-mix,tunizi,SD,0.02985711187885456,
+Table 9,S2-mix,combined,macro_recall,0.5815259636994983,0.5815
+Table 9,S0-dz,qadi_test_ar,mean,0.7383179025125858,0.7383
+Table 9,S0-dz,qadi_test_ar,SD,0.0028891825136873987,
+Table 9,S0-dz,qadi_test_az,mean,0.2696399143778116,0.2696
+Table 9,S0-dz,qadi_test_az,SD,0.010891126823422378,
+Table 9,S0-dz,nadi23_test_ar,mean,0.8891925672877357,0.8892
+Table 9,S0-dz,nadi23_test_ar,SD,0.008727390710421303,
+Table 9,S0-dz,nadi23_test_az,mean,0.49604695222550904,0.496
+Table 9,S0-dz,nadi23_test_az,SD,0.01006346564657706,
+Table 9,S0-dz,myc_arabic,mean,0.5906401977198437,0.5906
+Table 9,S0-dz,myc_arabic,SD,0.013083439031622944,
+Table 9,S0-dz,myc_mixed,mean,0.6743745774171738,0.6744
+Table 9,S0-dz,myc_mixed,SD,0.005995888918835805,
+counts,S0-dz,myc_latin,correct,13942.0,
+counts,S0-dz,myc_latin,total,22195.0,
+Table 9,S0-dz,myc_latin,mean,0.6281594953818429,0.6282
+Table 9,S0-dz,myc_latin,SD,0.04890504046884836,
+counts,S0-dz,narabizi,correct,5234.0,
+counts,S0-dz,narabizi,total,6430.0,
+Table 9,S0-dz,narabizi,mean,0.8139968895800933,0.814
+Table 9,S0-dz,narabizi,SD,0.029316429526074803,
+counts,S0-dz,tunizi,correct,11419.0,
+counts,S0-dz,tunizi,total,14745.0,
+Table 9,S0-dz,tunizi,mean,0.774432010851136,0.7744
+Table 9,S0-dz,tunizi,SD,0.04406051034580596,
+Table 9,S0-dz,combined,macro_recall,0.7388627986043574,0.7389
+Table 9,S2-dz,qadi_test_ar,mean,0.7352836169875278,0.7353
+Table 9,S2-dz,qadi_test_ar,SD,0.00825671723583374,
+Table 9,S2-dz,qadi_test_az,mean,0.6504058347385501,0.6504
+Table 9,S2-dz,qadi_test_az,SD,0.007013801997574754,
+Table 9,S2-dz,nadi23_test_ar,mean,0.8981783771274918,0.8982
+Table 9,S2-dz,nadi23_test_ar,SD,0.003783294409650597,
+Table 9,S2-dz,nadi23_test_az,mean,0.8020567139372918,0.8021
+Table 9,S2-dz,nadi23_test_az,SD,0.00292090653126904,
+Table 9,S2-dz,myc_arabic,mean,0.595136729650004,0.5951
+Table 9,S2-dz,myc_arabic,SD,0.012505449844359674,
+Table 9,S2-dz,myc_mixed,mean,0.658553076402975,0.6586
+Table 9,S2-dz,myc_mixed,SD,0.01141042494102987,
+counts,S2-dz,myc_latin,correct,12107.0,
+counts,S2-dz,myc_latin,total,22195.0,
+Table 9,S2-dz,myc_latin,mean,0.5454832169407524,0.5455
+Table 9,S2-dz,myc_latin,SD,0.026424630401331507,
+counts,S2-dz,narabizi,correct,4616.0,
+counts,S2-dz,narabizi,total,6430.0,
+Table 9,S2-dz,narabizi,mean,0.7178849144634526,0.7179
+Table 9,S2-dz,narabizi,SD,0.016556961206825226,
+counts,S2-dz,tunizi,correct,10643.0,
+counts,S2-dz,tunizi,total,14745.0,
+Table 9,S2-dz,tunizi,mean,0.721804001356392,0.7218
+Table 9,S2-dz,tunizi,SD,0.012251906824342424,
+Table 9,S2-dz,combined,macro_recall,0.6617240442535324,0.6617
+Table 9,S2-az,qadi_test_ar,mean,0.6750651785290022,0.6751
+Table 9,S2-az,qadi_test_ar,SD,0.006240844690695258,
+Table 9,S2-az,qadi_test_az,mean,0.6193321800330207,0.6193
+Table 9,S2-az,qadi_test_az,SD,0.005540821035423758,
+Table 9,S2-az,nadi23_test_ar,mean,0.8114575047958159,0.8115
+Table 9,S2-az,nadi23_test_ar,SD,0.006317468605512392,
+Table 9,S2-az,nadi23_test_az,mean,0.7846711829961934,0.7847
+Table 9,S2-az,nadi23_test_az,SD,0.01116387220710366,
+Table 9,S2-az,myc_arabic,mean,0.6195965877381806,0.6196
+Table 9,S2-az,myc_arabic,SD,0.02099586800538488,
+Table 9,S2-az,myc_mixed,mean,0.6747802569303584,0.6748
+Table 9,S2-az,myc_mixed,SD,0.02129119732890231,
+counts,S2-az,myc_latin,correct,15092.0,
+counts,S2-az,myc_latin,total,22195.0,
+Table 9,S2-az,myc_latin,mean,0.6799729668844334,0.68
+Table 9,S2-az,myc_latin,SD,0.042259897330628945,
+counts,S2-az,narabizi,correct,3295.0,
+counts,S2-az,narabizi,total,6430.0,
+Table 9,S2-az,narabizi,mean,0.5124416796267496,0.5124
+Table 9,S2-az,narabizi,SD,0.04530708573428385,
+counts,S2-az,tunizi,correct,8493.0,
+counts,S2-az,tunizi,total,14745.0,
+Table 9,S2-az,tunizi,mean,0.5759918616480164,0.576
+Table 9,S2-az,tunizi,SD,0.02255814874145937,
+Table 9,S2-az,combined,macro_recall,0.5894688360530665,0.5895
+Table 9,F,qadi_test_ar,mean,0.7655671121776028,0.7656
+Table 9,F,qadi_test_ar,SD,0.003870116457128549,
+Table 9,F,qadi_test_az,mean,0.667202053210835,0.6672
+Table 9,F,qadi_test_az,SD,0.006904808233821454,
+Table 9,F,nadi23_test_ar,mean,0.9160345504900589,0.916
+Table 9,F,nadi23_test_ar,SD,0.0072610717988227024,
+Table 9,F,nadi23_test_az,mean,0.8465836809052145,0.8466
+Table 9,F,nadi23_test_az,SD,0.011261710342112027,
+Table 9,F,myc_arabic,mean,0.5965558478832815,0.5966
+Table 9,F,myc_arabic,SD,0.010514444322100252,
+Table 9,F,myc_mixed,mean,0.6647734956051387,0.6648
+Table 9,F,myc_mixed,SD,0.0074485135112483634,
+counts,F,myc_latin,correct,12356.0,
+counts,F,myc_latin,total,22195.0,
+Table 9,F,myc_latin,mean,0.5567019599008786,0.5567
+Table 9,F,myc_latin,SD,0.02262174514224459,
+counts,F,narabizi,correct,3354.0,
+counts,F,narabizi,total,6430.0,
+Table 9,F,narabizi,mean,0.5216174183514775,0.5216
+Table 9,F,narabizi,SD,0.03508506777534474,
+counts,F,tunizi,correct,10974.0,
+counts,F,tunizi,total,14745.0,
+Table 9,F,tunizi,mean,0.7442522889114954,0.7443
+Table 9,F,tunizi,SD,0.015296890783751313,
+Table 9,F,combined,macro_recall,0.6075238890546172,0.6075
+Table 9,Fctl-seed,qadi_test_ar,mean,0.7573116382456879,0.7573
+Table 9,Fctl-seed,qadi_test_ar,SD,0.00534985615052369,
+Table 9,Fctl-seed,qadi_test_az,mean,0.618410367087036,0.6184
+Table 9,Fctl-seed,qadi_test_az,SD,0.0034817247232098543,
+Table 9,Fctl-seed,nadi23_test_ar,mean,0.9019860577075377,0.902
+Table 9,Fctl-seed,nadi23_test_ar,SD,0.003046735993314225,
+Table 9,Fctl-seed,nadi23_test_az,mean,0.8263121153501432,0.8263
+Table 9,Fctl-seed,nadi23_test_az,SD,0.006284876957541857,
+Table 9,Fctl-seed,myc_arabic,mean,0.5738659012995296,0.5739
+Table 9,Fctl-seed,myc_arabic,SD,0.00490297117484551,
+Table 9,Fctl-seed,myc_mixed,mean,0.6319134550371872,0.6319
+Table 9,Fctl-seed,myc_mixed,SD,0.007572684246112211,
+counts,Fctl-seed,myc_latin,correct,11214.0,
+counts,Fctl-seed,myc_latin,total,22195.0,
+Table 9,Fctl-seed,myc_latin,mean,0.5052489299391755,0.5052
+Table 9,Fctl-seed,myc_latin,SD,0.010203185827473519,
+counts,Fctl-seed,narabizi,correct,1933.0,
+counts,Fctl-seed,narabizi,total,6430.0,
+Table 9,Fctl-seed,narabizi,mean,0.3006220839813375,0.3006
+Table 9,Fctl-seed,narabizi,SD,0.01087090644933207,
+counts,Fctl-seed,tunizi,correct,10081.0,
+counts,Fctl-seed,tunizi,total,14745.0,
+Table 9,Fctl-seed,tunizi,mean,0.6836893862326212,0.6837
+Table 9,Fctl-seed,tunizi,SD,0.00780190734348559,
+Table 9,Fctl-seed,combined,macro_recall,0.49652013338437817,0.4965
+Table 9,Fctl-C2r,qadi_test_ar,mean,0.7557356980304839,0.7557
+Table 9,Fctl-C2r,qadi_test_ar,SD,0.004812495244499504,
+Table 9,Fctl-C2r,qadi_test_az,mean,0.6380123326456332,0.638
+Table 9,Fctl-C2r,qadi_test_az,SD,0.005796207818677096,
+Table 9,Fctl-C2r,nadi23_test_ar,mean,0.9057645222760957,0.9058
+Table 9,Fctl-C2r,nadi23_test_ar,SD,0.00697566144918184,
+Table 9,Fctl-C2r,nadi23_test_az,mean,0.8367837342863871,0.8368
+Table 9,Fctl-C2r,nadi23_test_az,SD,0.0060947139610712945,
+Table 9,Fctl-C2r,myc_arabic,mean,0.5699274495734673,0.5699
+Table 9,Fctl-C2r,myc_arabic,SD,0.007883840088039216,
+Table 9,Fctl-C2r,myc_mixed,mean,0.633130493576741,0.6331
+Table 9,Fctl-C2r,myc_mixed,SD,0.00891469897165629,
+counts,Fctl-C2r,myc_latin,correct,10761.0,
+counts,Fctl-C2r,myc_latin,total,22195.0,
+Table 9,Fctl-C2r,myc_latin,mean,0.48483892768641584,0.4848
+Table 9,Fctl-C2r,myc_latin,SD,0.012971983841340304,
+counts,Fctl-C2r,narabizi,correct,1607.0,
+counts,Fctl-C2r,narabizi,total,6430.0,
+Table 9,Fctl-C2r,narabizi,mean,0.24992223950233283,0.2499
+Table 9,Fctl-C2r,narabizi,SD,0.012611592493134243,
+counts,Fctl-C2r,tunizi,correct,10623.0,
+counts,Fctl-C2r,tunizi,total,14745.0,
+Table 9,Fctl-C2r,tunizi,mean,0.7204476093591048,0.7204
+Table 9,Fctl-C2r,tunizi,SD,0.019002320907222692,
+Table 9,Fctl-C2r,combined,macro_recall,0.4850695921826178,0.4851
+reliability,C0r,nadi23_test_ar,ECE,0.03361955963694476,0.0336
+reliability,C0r,nadi23_test_ar,Conf_w,0.7549581654874978,0.755
+reliability,C0r,nadi23_test_ar,A@50,0.9889447236180903,0.9889
+reliability,C0r,nadi23_test_ar,AURC,0.018821043829814872,0.0188
+reliability,C0r,nadi23_test_az,ECE,0.47234483155555634,0.4723
+reliability,C0r,nadi23_test_az,Conf_w,0.8153868618859559,0.8154
+reliability,C0r,nadi23_test_az,A@50,0.4341708542713568,0.4342
+reliability,C0r,nadi23_test_az,AURC,0.5341698982288121,0.5342
+reliability,C0r,myc_latin,ECE,0.6600525553442922,0.6601
+reliability,C0r,myc_latin,Conf_w,0.8110968659289746,0.8111
+reliability,C0r,myc_latin,A@50,0.06864864864864866,0.0686
+reliability,C0r,myc_latin,AURC,0.9102710159309069,0.9103
+reliability,C0r,narabizi,ECE,0.8489426644417584,0.8489
+reliability,C0r,narabizi,Conf_w,0.9104299373348737,0.9104
+reliability,C0r,narabizi,A@50,0.010264385692068431,0.0103
+reliability,C0r,narabizi,AURC,0.9837351220101367,0.9837
+reliability,C0r,tunizi,ECE,0.024498576089542746,0.0245
+reliability,C0r,tunizi,Conf_w,0.6792981096109653,0.6793
+reliability,C0r,tunizi,A@50,0.9902372881355934,0.9902
+reliability,C0r,tunizi,AURC,0.018312011335639193,0.0183
+reliability,C0r,combined,ECE,0.4565092127918785,0.4565
+reliability,C0r,combined,Conf_w,0.8275331010745518,0.8275
+reliability,C0r,combined,A@50,0.45524556144800554,0.4552
+reliability,C0r,combined,AURC,0.5277777810881458,0.5278
+reliability,C4,nadi23_test_ar,ECE,0.034259440181237354,0.0343
+reliability,C4,nadi23_test_ar,Conf_w,0.7433905273005005,0.7434
+reliability,C4,nadi23_test_ar,A@50,0.9909547738693467,0.991
+reliability,C4,nadi23_test_ar,AURC,0.019368308450900606,0.0194
+reliability,C4,nadi23_test_az,ECE,0.08614936805792359,0.0861
+reliability,C4,nadi23_test_az,Conf_w,0.7535524045816333,0.7536
+reliability,C4,nadi23_test_az,A@50,0.9748743718592964,0.9749
+reliability,C4,nadi23_test_az,AURC,0.04665774773045488,0.0467
+reliability,C4,myc_latin,ECE,0.2547646800578513,0.2548
+reliability,C4,myc_latin,Conf_w,0.6462202202951831,0.6462
+reliability,C4,myc_latin,A@50,0.7768543374835511,0.7769
+reliability,C4,myc_latin,AURC,0.2129890941438703,0.213
+reliability,C4,narabizi,ECE,0.5969758930139557,0.597
+reliability,C4,narabizi,Conf_w,0.8592390044199731,0.8592
+reliability,C4,narabizi,A@50,0.2087091757387248,0.2087
+reliability,C4,narabizi,AURC,0.8265032590072783,0.8265
+reliability,C4,tunizi,ECE,0.12211537816112994,0.1221
+reliability,C4,tunizi,Conf_w,0.6541531303938996,0.6542
+reliability,C4,tunizi,A@50,0.8687457627118647,0.8687
+reliability,C4,tunizi,AURC,0.14450747316655838,0.1445
+reliability,C4,combined,ECE,0.2586260510633034,0.2586
+reliability,C4,combined,Conf_w,0.6986832664042655,0.6987
+reliability,C4,combined,A@50,0.7207747290753977,0.7208
+reliability,C4,combined,AURC,0.2487882904835677,0.2488
+reliability,S0-dz,nadi23_test_ar,ECE,0.04019730127128007,0.0402
+reliability,S0-dz,nadi23_test_ar,Conf_w,0.7110952247533419,0.7111
+reliability,S0-dz,nadi23_test_ar,A@50,0.9949748743718594,0.995
+reliability,S0-dz,nadi23_test_ar,AURC,0.01821176436720729,0.0182
+reliability,S0-dz,nadi23_test_az,ECE,0.2151130937959445,0.2151
+reliability,S0-dz,nadi23_test_az,Conf_w,0.6777735473593871,0.6778
+reliability,S0-dz,nadi23_test_az,A@50,0.7517587939698492,0.7518
+reliability,S0-dz,nadi23_test_az,AURC,0.2379704467996206,0.238
+reliability,S0-dz,myc_latin,ECE,0.06974080152730734,0.0697
+reliability,S0-dz,myc_latin,Conf_w,0.5112134204179398,0.5112
+reliability,S0-dz,myc_latin,A@50,0.8616317623341487,0.8616
+reliability,S0-dz,myc_latin,AURC,0.1601957811648123,0.1602
+reliability,S0-dz,narabizi,ECE,0.047661087820726464,0.0477
+reliability,S0-dz,narabizi,Conf_w,0.602619783280994,0.6026
+reliability,S0-dz,narabizi,A@50,0.9437013996889579,0.9437
+reliability,S0-dz,narabizi,AURC,0.07570489668694429,0.0757
+reliability,S0-dz,tunizi,ECE,0.05663928324467209,0.0566
+reliability,S0-dz,tunizi,Conf_w,0.545741794207468,0.5457
+reliability,S0-dz,tunizi,A@50,0.9380338983050848,0.938
+reliability,S0-dz,tunizi,AURC,0.09296647118618398,0.093
+reliability,S0-dz,combined,ECE,0.035631681968051485,0.0356
+reliability,S0-dz,combined,Conf_w,0.5280253918674847,0.528
+reliability,S0-dz,combined,A@50,0.9133041272769196,0.9133
+reliability,S0-dz,combined,AURC,0.11576449840366503,0.1158
+reliability,S2-dz,nadi23_test_ar,ECE,0.04696065107881273,0.047
+reliability,S2-dz,nadi23_test_ar,Conf_w,0.7498117722586392,0.7498
+reliability,S2-dz,nadi23_test_ar,A@50,0.9949748743718594,0.995
+reliability,S2-dz,nadi23_test_ar,AURC,0.017730998950778027,0.0177
+reliability,S2-dz,nadi23_test_az,ECE,0.07633172239104206,0.0763
+reliability,S2-dz,nadi23_test_az,Conf_w,0.6701774039368855,0.6702
+reliability,S2-dz,nadi23_test_az,A@50,0.9738693467336683,0.9739
+reliability,S2-dz,nadi23_test_az,AURC,0.05628133925527542,0.0563
+reliability,S2-dz,myc_latin,ECE,0.15613626923800641,0.1561
+reliability,S2-dz,myc_latin,Conf_w,0.5471705298757605,0.5472
+reliability,S2-dz,myc_latin,A@50,0.7972972972972974,0.7973
+reliability,S2-dz,myc_latin,AURC,0.20268968404861995,0.2027
+reliability,S2-dz,narabizi,ECE,0.08706530192128238,0.0871
+reliability,S2-dz,narabizi,Conf_w,0.6424853544769631,0.6425
+reliability,S2-dz,narabizi,A@50,0.9141524105754278,0.9142
+reliability,S2-dz,narabizi,AURC,0.1317509900836853,0.1318
+reliability,S2-dz,tunizi,ECE,0.06670010843370759,0.0667
+reliability,S2-dz,tunizi,Conf_w,0.6117123648050125,0.6117
+reliability,S2-dz,tunizi,A@50,0.8530169491525426,0.853
+reliability,S2-dz,tunizi,AURC,0.1383939221415366,0.1384
+reliability,S2-dz,combined,ECE,0.0966948696475494,0.0967
+reliability,S2-dz,combined,Conf_w,0.5744367117440137,0.5744
+reliability,S2-dz,combined,A@50,0.8489278302974407,0.8489
+reliability,S2-dz,combined,AURC,0.16032430808176742,0.1603
+reliability,F,nadi23_test_ar,ECE,0.03473698951735604,0.0347
+reliability,F,nadi23_test_ar,Conf_w,0.634075246514352,0.6341
+reliability,F,nadi23_test_ar,A@50,1.0,1.0
+reliability,F,nadi23_test_ar,AURC,0.011392954281950193,0.0114
+reliability,F,nadi23_test_az,ECE,0.04656176083634421,0.0466
+reliability,F,nadi23_test_az,Conf_w,0.5735672418675202,0.5736
+reliability,F,nadi23_test_az,A@50,0.9899497487437185,0.9899
+reliability,F,nadi23_test_az,AURC,0.03284029051717492,0.0328
+reliability,F,myc_latin,ECE,0.1126824438491365,0.1127
+reliability,F,myc_latin,Conf_w,0.5064523844803445,0.5065
+reliability,F,myc_latin,A@50,0.7939639639639641,0.794
+reliability,F,myc_latin,AURC,0.19264070735421054,0.1926
+reliability,F,narabizi,ECE,0.1473142732172324,0.1473
+reliability,F,narabizi,Conf_w,0.6067167860970947,0.6067
+reliability,F,narabizi,A@50,0.625194401244168,0.6252
+reliability,F,narabizi,AURC,0.34157582570868483,0.3416
+reliability,F,tunizi,ECE,0.050854765895909496,0.0509
+reliability,F,tunizi,Conf_w,0.5357836519670538,0.5358
+reliability,F,tunizi,A@50,0.9166101694915255,0.9166
+reliability,F,tunizi,AURC,0.09990674391432314,0.0999
+reliability,F,combined,ECE,0.06531872241582799,0.0653
+reliability,F,combined,Conf_w,0.5313925764696631,0.5314
+reliability,F,combined,A@50,0.8281761586350014,0.8282
+reliability,F,combined,AURC,0.17093835092036028,0.1709
+original tests,C1 - C0,qadi_test_az,difference,0.02827134687096462,0.0283
+original tests,C1 - C0,qadi_test_az,CI low,-0.0017230404319340546,-0.0017
+original tests,C1 - C0,qadi_test_az,CI high,0.06872874331086262,0.0687
+original tests,C1 - C0,myc_latin,difference,0.10205001126379816,0.1021
+original tests,C1 - C0,myc_latin,CI low,0.017256138769993233,0.0173
+original tests,C1 - C0,myc_latin,CI high,0.21603964856949762,0.216
+original tests,C1 - C0,narabizi,difference,0.06687402799377914,0.0669
+original tests,C1 - C0,narabizi,CI low,0.03732503888024884,0.0373
+original tests,C1 - C0,narabizi,CI high,0.0953382581648522,0.0953
+original tests,C1 - C0,tunizi,difference,-0.11929467616141068,-0.1193
+original tests,C1 - C0,tunizi,CI low,-0.221430993557138,-0.2214
+original tests,C1 - C0,tunizi,CI high,-0.02102407595795188,-0.021
+original tests,C1 - C0,qadi_test_ar,difference,0.009413580996872261,0.0094
+original tests,C1 - C0,qadi_test_ar,CI low,-0.0017505333444060285,-0.0018
+original tests,C1 - C0,qadi_test_ar,CI high,0.020850642269874837,0.0209
+original tests,C1 - C0,nadi23_test_ar,difference,-0.012108007187500824,-0.0121
+original tests,C1 - C0,nadi23_test_ar,CI low,-0.027338143947480312,-0.0273
+original tests,C1 - C0,nadi23_test_ar,CI high,0.0023237273679092463,0.0023
+original tests,C1 - C0,nadi23_test_az,difference,0.03278980291106622,0.0328
+original tests,C1 - C0,nadi23_test_az,CI low,-0.013128858482382908,-0.0131
+original tests,C1 - C0,nadi23_test_az,CI high,0.0848027078405159,0.0848
+original tests,C2 - C0,qadi_test_az,difference,0.39093184906871714,0.3909
+original tests,C2 - C0,qadi_test_az,CI low,0.3625683522880067,0.3626
+original tests,C2 - C0,qadi_test_az,CI high,0.4180475464645284,0.418
+original tests,C2 - C0,myc_latin,difference,0.16048659608019827,0.1605
+original tests,C2 - C0,myc_latin,CI low,0.14066231133138096,0.1407
+original tests,C2 - C0,myc_latin,CI high,0.1789592250506871,0.179
+original tests,C2 - C0,narabizi,difference,0.0880248833592535,0.088
+original tests,C2 - C0,narabizi,CI low,0.06687402799377917,0.0669
+original tests,C2 - C0,narabizi,CI high,0.11026438569206842,0.1103
+original tests,C2 - C0,tunizi,difference,-0.21797219396405562,-0.218
+original tests,C2 - C0,tunizi,CI low,-0.2514072566971855,-0.2514
+original tests,C2 - C0,tunizi,CI high,-0.18582570362834863,-0.1858
+original tests,C2 - C0,qadi_test_ar,difference,0.006250896160374153,0.0063
+original tests,C2 - C0,qadi_test_ar,CI low,-0.004822326235936019,-0.0048
+original tests,C2 - C0,qadi_test_ar,CI high,0.016678560385161665,0.0167
+original tests,C2 - C0,nadi23_test_ar,difference,-0.0027234726955195133,-0.0027
+original tests,C2 - C0,nadi23_test_ar,CI low,-0.018084344728009356,-0.0181
+original tests,C2 - C0,nadi23_test_ar,CI high,0.01217190887576642,0.0122
+original tests,C2 - C0,nadi23_test_az,difference,0.39735608410693535,0.3974
+original tests,C2 - C0,nadi23_test_az,CI low,0.3414846730389223,0.3415
+original tests,C2 - C0,nadi23_test_az,CI high,0.4520474320038093,0.452
+original tests,C4 - C0r,qadi_test_az,difference,0.4291595018172007,0.4292
+original tests,C4 - C0r,qadi_test_az,CI low,0.3973294307574289,0.3973
+original tests,C4 - C0r,qadi_test_az,CI high,0.4607821908875326,0.4608
+original tests,C4 - C0r,myc_latin,difference,0.3848614552827213,0.3849
+original tests,C4 - C0r,myc_latin,CI low,0.36440639783735085,0.3644
+original tests,C4 - C0r,myc_latin,CI high,0.40482090560937145,0.4048
+original tests,C4 - C0r,narabizi,difference,0.20015552099533435,0.2002
+original tests,C4 - C0r,narabizi,CI low,0.17029548989113533,0.1703
+original tests,C4 - C0r,narabizi,CI high,0.2297045101088647,0.2297
+original tests,C4 - C0r,tunizi,difference,-0.2370973211258053,-0.2371
+original tests,C4 - C0r,tunizi,CI low,-0.2674126822651746,-0.2674
+original tests,C4 - C0r,tunizi,CI high,-0.2050186503899627,-0.205
+original tests,C4 - C0r,qadi_test_ar,difference,-0.0023647349991582135,-0.0024
+original tests,C4 - C0r,qadi_test_ar,CI low,-0.006651904327682452,-0.0067
+original tests,C4 - C0r,qadi_test_ar,CI high,0.0013492738331106642,0.0013
+original tests,C4 - C0r,nadi23_test_ar,difference,-0.007388093306412324,-0.0074
+original tests,C4 - C0r,nadi23_test_ar,CI low,-0.021117343524143163,-0.0211
+original tests,C4 - C0r,nadi23_test_ar,CI high,0.005109969110155636,0.0051
+original tests,C4 - C2,qadi_test_az,difference,0.0357752603955583,0.0358
+original tests,C4 - C2,qadi_test_az,CI low,0.007723652248377973,0.0077
+original tests,C4 - C2,qadi_test_az,CI high,0.06455670144746038,0.0646
+original tests,C4 - C2,myc_latin,difference,0.21157918450101382,0.2116
+original tests,C4 - C2,myc_latin,CI low,0.19035818878125702,0.1904
+original tests,C4 - C2,myc_latin,CI high,0.23424194638432078,0.2342
+original tests,C4 - C2,narabizi,difference,0.10933125972006222,0.1093
+original tests,C4 - C2,narabizi,CI low,0.08739891135303267,0.0874
+original tests,C4 - C2,narabizi,CI high,0.1317262830482115,0.1317
+original tests,C4 - C2,tunizi,difference,-0.010918955578162092,-0.0109
+original tests,C4 - C2,tunizi,CI low,-0.05140725669718547,-0.0514
+original tests,C4 - C2,tunizi,CI high,0.02957104103085793,0.0296
+original tests,S0-dz - C0r,qadi_test_az,difference,0.08943657179021033,0.0894
+original tests,S0-dz - C0r,qadi_test_az,CI low,0.06399468036367961,0.064
+original tests,S0-dz - C0r,qadi_test_az,CI high,0.1139592523407928,0.114
+original tests,S0-dz - C0r,myc_latin,difference,0.49150709619283617,0.4915
+original tests,S0-dz - C0r,myc_latin,CI low,0.44244086505969815,0.4424
+original tests,S0-dz - C0r,myc_latin,CI high,0.5484579860328903,0.5485
+original tests,S0-dz - C0r,narabizi,difference,0.7586314152410575,0.7586
+original tests,S0-dz - C0r,narabizi,CI low,0.7258164852255055,0.7258
+original tests,S0-dz - C0r,narabizi,CI high,0.7900466562986003,0.79
+original tests,S0-dz - C0r,tunizi,difference,-0.13808070532383857,-0.1381
+original tests,S0-dz - C0r,tunizi,CI low,-0.17172092234655814,-0.1717
+original tests,S0-dz - C0r,tunizi,CI high,-0.1053916581892167,-0.1054
+original tests,S0-dz - C0r,qadi_test_ar,difference,-0.011815877863972046,-0.0118
+original tests,S0-dz - C0r,qadi_test_ar,CI low,-0.03151925926047617,-0.0315
+original tests,S0-dz - C0r,qadi_test_ar,CI high,0.00796114605042622,0.008
+original tests,S0-dz - C0r,nadi23_test_ar,difference,-0.021323571829066922,-0.0213
+original tests,S0-dz - C0r,nadi23_test_ar,CI low,-0.05179345851547155,-0.0518
+original tests,S0-dz - C0r,nadi23_test_ar,CI high,0.007445540174103989,0.0074
+original tests,S2-dz - C2r,qadi_test_az,difference,0.07481088353761549,0.0748
+original tests,S2-dz - C2r,qadi_test_az,CI low,0.051017589656039745,0.051
+original tests,S2-dz - C2r,qadi_test_az,CI high,0.09798367285265384,0.098
+original tests,S2-dz - C2r,myc_latin,difference,0.23942329353457983,0.2394
+original tests,S2-dz - C2r,myc_latin,CI low,0.2162198693399414,0.2162
+original tests,S2-dz - C2r,myc_latin,CI high,0.26470038296913717,0.2647
+original tests,S2-dz - C2r,narabizi,difference,0.5665629860031103,0.5666
+original tests,S2-dz - C2r,narabizi,CI low,0.536547433903577,0.5365
+original tests,S2-dz - C2r,narabizi,CI high,0.5959564541213064,0.596
+original tests,S2-dz - C2r,tunizi,difference,0.0503221430993557,0.0503
+original tests,S2-dz - C2r,tunizi,CI low,0.017631400474737186,0.0176
+original tests,S2-dz - C2r,tunizi,CI high,0.08409799932180399,0.0841
+original tests,S2-dz - C2r,qadi_test_ar,difference,-0.021589110776079213,-0.0216
+original tests,S2-dz - C2r,qadi_test_ar,CI low,-0.0425839029385123,-0.0426
+original tests,S2-dz - C2r,qadi_test_ar,CI high,-0.0011700991723444423,-0.0012
+original tests,S2-dz - C4,qadi_test_az,difference,0.04104299033374816,0.041
+original tests,S2-dz - C4,qadi_test_az,CI low,0.015029657115390883,0.015
+original tests,S2-dz - C4,qadi_test_az,CI high,0.06713577776737659,0.0671
+original tests,S2-dz - C4,myc_latin,difference,0.023969362469024525,0.024
+original tests,S2-dz - C4,myc_latin,CI low,0.006848389276864175,0.0068
+original tests,S2-dz - C4,myc_latin,CI high,0.041045280468574016,0.041
+original tests,S2-dz - C4,narabizi,difference,0.46236391912908237,0.4624
+original tests,S2-dz - C4,narabizi,CI low,0.423950233281493,0.424
+original tests,S2-dz - C4,narabizi,CI high,0.5009331259720062,0.5009
+original tests,S2-dz - C4,tunizi,difference,0.04638860630722279,0.0464
+original tests,S2-dz - C4,tunizi,CI low,0.017226178365547674,0.0172
+original tests,S2-dz - C4,tunizi,CI high,0.07609528653780938,0.0761
+original tests,S2-dz - C4,nadi23_test_az,difference,-0.01618470597013937,-0.0162
+original tests,S2-dz - C4,nadi23_test_az,CI low,-0.06221838137235935,-0.0622
+original tests,S2-dz - C4,nadi23_test_az,CI high,0.029279319176546283,0.0293
+original tests,F - C5,qadi_test_az,difference,0.04798252281377173,0.048
+original tests,F - C5,qadi_test_az,CI low,0.03202450308174383,0.032
+original tests,F - C5,qadi_test_az,CI high,0.0657803907810982,0.0658
+original tests,F - C5,myc_latin,difference,0.0537958999774724,0.0538
+original tests,F - C5,myc_latin,CI low,0.036404595629646354,0.0364
+original tests,F - C5,myc_latin,CI high,0.07366523991890062,0.0737
+original tests,F - C5,narabizi,difference,0.2177293934681182,0.2177
+original tests,F - C5,narabizi,CI low,0.18926905132192848,0.1893
+original tests,F - C5,narabizi,CI high,0.24743779160186624,0.2474
+original tests,F - C5,tunizi,difference,0.06422516107154967,0.0642
+original tests,F - C5,tunizi,CI low,0.052153272295693484,0.0522
+original tests,F - C5,tunizi,CI high,0.0766378433367243,0.0766
+original tests,F - C5,qadi_test_ar,difference,0.01199869570479033,0.012
+original tests,F - C5,qadi_test_ar,CI low,-0.0020357567510089465,-0.002
+original tests,F - C5,qadi_test_ar,CI high,0.026035454445889828,0.026
+original tests,F - C5,nadi23_test_ar,difference,0.020052316756596,0.0201
+original tests,F - C5,nadi23_test_ar,CI low,-0.00331506653171359,-0.0033
+original tests,F - C5,nadi23_test_ar,CI high,0.04385875837231291,0.0439
+original tests,F - C5,nadi23_test_az,difference,0.025210513255643142,0.0252
+original tests,F - C5,nadi23_test_az,CI low,-0.0013724210897322652,-0.0014
+original tests,F - C5,nadi23_test_az,CI high,0.05259775054663257,0.0526
+original tests,C6 - C2r,myc_latin,difference,0.009101148907411571,0.0091
+original tests,C6 - C2r,myc_latin,CI low,-0.011489074115791831,-0.0115
+original tests,C6 - C2r,myc_latin,CI high,0.027663888263122317,0.0277
+original tests,C6 - C2r,narabizi,difference,-0.10824261275272162,-0.1082
+original tests,C6 - C2r,narabizi,CI low,-0.12939346811819594,-0.1294
+original tests,C6 - C2r,narabizi,CI high,-0.08802488335925349,-0.088
+original tests,C5 - C4,narabizi,difference,0.048367029548989124,0.0484
+original tests,C5 - C4,narabizi,CI low,0.032655520995334364,0.0327
+original tests,C5 - C4,narabizi,CI high,0.06454121306376359,0.0645
+original tests,S0-mix - C0r,qadi_test_ar,difference,-0.07802307912526626,-0.078
+original tests,S0-mix - C0r,qadi_test_ar,CI low,-0.1033095512653045,-0.1033
+original tests,S0-mix - C0r,qadi_test_ar,CI high,-0.053486316856671726,-0.0535
+original tests,S0-mix - C0r,nadi23_test_ar,difference,-0.1541188526866449,-0.1541
+original tests,S0-mix - C0r,nadi23_test_ar,CI low,-0.2031709193040786,-0.2032
+original tests,S0-mix - C0r,nadi23_test_ar,CI high,-0.10955740752900825,-0.1096
+direct tests,S0-dz - C4,myc_latin,difference,0.10664564091011489,0.1066
+direct tests,S0-dz - C4,myc_latin,CI low,0.06731133138094163,0.0673
+direct tests,S0-dz - C4,myc_latin,CI high,0.15386348276638873,0.1539
+direct tests,S0-dz - C4,narabizi,difference,0.5584758942457232,0.5585
+direct tests,S0-dz - C4,narabizi,CI low,0.5181959564541212,0.5182
+direct tests,S0-dz - C4,narabizi,CI high,0.6026438569206843,0.6026
+direct tests,S0-dz - C4,tunizi,difference,0.09901661580196677,0.099
+direct tests,S0-dz - C4,tunizi,CI low,0.04577822990844349,0.0458
+direct tests,S0-dz - C4,tunizi,CI high,0.1441861648016277,0.1442
+direct tests,S0-dz - C4,combined,difference,0.25471271698593495,0.2547
+direct tests,S0-dz - C4,combined,CI low,0.23922000024910403,0.2392
+direct tests,S0-dz - C4,combined,CI high,0.26989027522399295,0.2699
+direct tests,S0-dz - C5,myc_latin,difference,0.12525343545843662,0.1253
+direct tests,S0-dz - C5,myc_latin,CI low,0.07470150934895248,0.0747
+direct tests,S0-dz - C5,myc_latin,CI high,0.180131786438387,0.1801
+direct tests,S0-dz - C5,narabizi,difference,0.5101088646967341,0.5101
+direct tests,S0-dz - C5,narabizi,CI low,0.4678071539657854,0.4678
+direct tests,S0-dz - C5,narabizi,CI high,0.5600349922239501,0.56
+direct tests,S0-dz - C5,tunizi,difference,0.09440488301119021,0.0944
+direct tests,S0-dz - C5,tunizi,CI low,0.058594438792811135,0.0586
+direct tests,S0-dz - C5,tunizi,CI high,0.12560359443879285,0.1256
+direct tests,S0-dz - C5,combined,difference,0.2432557277221203,0.2433
+direct tests,S0-dz - C5,combined,CI low,0.22777347389294642,0.2278
+direct tests,S0-dz - C5,combined,CI high,0.25910054715627523,0.2591
+direct tests,S0-dz - F,myc_latin,difference,0.0714575354809642,0.0715
+direct tests,S0-dz - F,myc_latin,CI low,0.02748254111286323,0.0275
+direct tests,S0-dz - F,myc_latin,CI high,0.12931065555305243,0.1293
+direct tests,S0-dz - F,narabizi,difference,0.2923794712286159,0.2924
+direct tests,S0-dz - F,narabizi,CI low,0.24105365474339027,0.2411
+direct tests,S0-dz - F,narabizi,CI high,0.35521384136858475,0.3552
+direct tests,S0-dz - F,tunizi,difference,0.030179721939640535,0.0302
+direct tests,S0-dz - F,tunizi,CI low,-0.0014259070871482744,-0.0014
+direct tests,S0-dz - F,tunizi,CI high,0.0604272634791454,0.0604
+direct tests,S0-dz - F,combined,difference,0.1313389095497402,0.1313
+direct tests,S0-dz - F,combined,CI low,0.11649787268302822,0.1165
+direct tests,S0-dz - F,combined,CI high,0.14615207169852154,0.1462
+direct tests,S0-dz - S2-dz,myc_latin,difference,0.08267627844109035,0.0827
+direct tests,S0-dz - S2-dz,myc_latin,CI low,0.04090898851092587,0.0409
+direct tests,S0-dz - S2-dz,myc_latin,CI high,0.13831944131561158,0.1383
+direct tests,S0-dz - S2-dz,narabizi,difference,0.09611197511664075,0.0961
+direct tests,S0-dz - S2-dz,narabizi,CI low,0.07184681181959565,0.0718
+direct tests,S0-dz - S2-dz,narabizi,CI high,0.1206842923794712,0.1207
+direct tests,S0-dz - S2-dz,tunizi,difference,0.05262800949474398,0.0526
+direct tests,S0-dz - S2-dz,tunizi,CI low,0.017633095964733836,0.0176
+direct tests,S0-dz - S2-dz,tunizi,CI high,0.08565785011868428,0.0857
+direct tests,S0-dz - S2-dz,combined,difference,0.07713875435082503,0.0771
+direct tests,S0-dz - S2-dz,combined,CI low,0.05962385474784332,0.0596
+direct tests,S0-dz - S2-dz,combined,CI high,0.0934706613246223,0.0935
+direct tests,S0-dz - S0-mix,myc_latin,difference,-0.06875422392430723,-0.0688
+direct tests,S0-dz - S0-mix,myc_latin,CI low,-0.10669069610272586,-0.1067
+direct tests,S0-dz - S0-mix,myc_latin,CI high,-0.022885785086731326,-0.0229
+direct tests,S0-dz - S0-mix,narabizi,difference,0.18615863141524108,0.1862
+direct tests,S0-dz - S0-mix,narabizi,CI low,0.14463452566096424,0.1446
+direct tests,S0-dz - S0-mix,narabizi,CI high,0.22814930015552093,0.2281
+direct tests,S0-dz - S0-mix,tunizi,difference,0.13190912173618177,0.1319
+direct tests,S0-dz - S0-mix,tunizi,CI low,0.08165140725669709,0.0817
+direct tests,S0-dz - S0-mix,tunizi,CI high,0.1918633435062733,0.1919
+direct tests,S0-dz - S0-mix,combined,difference,0.08310450974237188,0.0831
+direct tests,S0-dz - S0-mix,combined,CI low,0.057370325680215925,0.0574
+direct tests,S0-dz - S0-mix,combined,CI high,0.1079725748197505,0.108
+direct tests,F - Fctl-seed,myc_latin,difference,0.05145302996170307,0.0515
+direct tests,F - Fctl-seed,myc_latin,CI low,0.03599909889614783,0.036
+direct tests,F - Fctl-seed,myc_latin,CI high,0.06943005181347145,0.0694
+direct tests,F - Fctl-seed,narabizi,difference,0.22099533437013993,0.221
+direct tests,F - Fctl-seed,narabizi,CI low,0.1884914463452566,0.1885
+direct tests,F - Fctl-seed,narabizi,CI high,0.25178849144634524,0.2518
+direct tests,F - Fctl-seed,tunizi,difference,0.06056290267887421,0.0606
+direct tests,F - Fctl-seed,tunizi,CI low,0.04326720922346552,0.0433
+direct tests,F - Fctl-seed,tunizi,CI high,0.07799253984401489,0.078
+direct tests,F - Fctl-seed,combined,difference,0.11100375567023907,0.111
+direct tests,F - Fctl-seed,combined,CI low,0.09509519200812931,0.0951
+direct tests,F - Fctl-seed,combined,CI high,0.12652716984415835,0.1265
+direct tests,F - Fctl-C2r,myc_latin,difference,0.07186303221446269,0.0719
+direct tests,F - Fctl-C2r,myc_latin,CI low,0.055282721333633655,0.0553
+direct tests,F - Fctl-C2r,myc_latin,CI high,0.09029060599234062,0.0903
+direct tests,F - Fctl-C2r,narabizi,difference,0.2716951788491446,0.2717
+direct tests,F - Fctl-C2r,narabizi,CI low,0.23716951788491444,0.2372
+direct tests,F - Fctl-C2r,narabizi,CI high,0.3069984447900467,0.307
+direct tests,F - Fctl-C2r,tunizi,difference,0.023804679552390674,0.0238
+direct tests,F - Fctl-C2r,tunizi,CI low,0.01044421837911158,0.0104
+direct tests,F - Fctl-C2r,tunizi,CI high,0.037504238724991534,0.0375
+direct tests,F - Fctl-C2r,combined,difference,0.12245429687199932,0.1225
+direct tests,F - Fctl-C2r,combined,CI low,0.1108439543216738,0.1108
+direct tests,F - Fctl-C2r,combined,CI high,0.13427106362047356,0.1343
+direct tests,S2-dz - C4,myc_latin,difference,0.023969362469024525,0.024
+direct tests,S2-dz - C4,myc_latin,CI low,0.006848389276864153,0.0068
+direct tests,S2-dz - C4,myc_latin,CI high,0.04104528046857403,0.041
+direct tests,S2-dz - C4,narabizi,difference,0.46236391912908237,0.4624
+direct tests,S2-dz - C4,narabizi,CI low,0.423950233281493,0.424
+direct tests,S2-dz - C4,narabizi,CI high,0.5009331259720062,0.5009
+direct tests,S2-dz - C4,tunizi,difference,0.04638860630722279,0.0464
+direct tests,S2-dz - C4,tunizi,CI low,0.01722617836554763,0.0172
+direct tests,S2-dz - C4,tunizi,CI high,0.07609528653780935,0.0761
+direct tests,S2-dz - C4,combined,difference,0.1775739626351099,0.1776
+direct tests,S2-dz - C4,combined,CI low,0.16403005558974257,0.164
+direct tests,S2-dz - C4,combined,CI high,0.19121125317740803,0.1912
+natural,C0r,combined,macro_recall CI low,0.36051920086059314,0.3605
+natural,C0r,combined,macro_recall CI high,0.37619373137997514,0.3762
+natural,C2,combined,macro_recall CI low,0.3674847225234885,0.3675
+natural,C2,combined,macro_recall CI high,0.3946491707676171,0.3946
+natural,C4,combined,macro_recall CI low,0.4726578526590786,0.4727
+natural,C4,combined,macro_recall CI high,0.49586281100860735,0.4959
+natural,C5,combined,macro_recall CI low,0.4807722800063488,0.4808
+natural,C5,combined,macro_recall CI high,0.5096751965280064,0.5097
+natural,C6a,combined,macro_recall CI low,0.23954500731301248,0.2395
+natural,C6a,combined,macro_recall CI high,0.2600006543636472,0.26
+natural,S0-mix,combined,macro_recall CI low,0.6329950379316138,0.633
+natural,S0-mix,combined,macro_recall CI high,0.6764591100428932,0.6765
+natural,S0-dz,combined,macro_recall CI low,0.726543798302001,0.7265
+natural,S0-dz,combined,macro_recall CI high,0.7515637621822872,0.7516
+natural,S2-dz,combined,macro_recall CI low,0.6470138957204098,0.647
+natural,S2-dz,combined,macro_recall CI high,0.6764853220056373,0.6765
+natural,F,combined,macro_recall CI low,0.5891779353759568,0.5892
+natural,F,combined,macro_recall CI high,0.6248983865847598,0.6249
