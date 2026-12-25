@@ -11,8 +11,8 @@ DATA = Path(__file__).resolve().parent / 'results'
 SIZES = {'myc_latin':4439, 'narabizi':1286, 'tunizi':2949}
 
 
-def read(filename):
-    with (DATA / (filename+'.csv')).open(encoding='utf-8-sig', newline='') as stream:
+def read(filename, folder=DATA):
+    with (folder / (filename+'.csv')).open(encoding='utf-8-sig', newline='') as stream:
         return list(csv.DictReader(stream))
 
 
@@ -105,5 +105,70 @@ def verify():
     print('PASS: 19 conditions, 232 primary/secondary tests and 12 paired sensitivity tests.')
 
 
+def macro_f1(row):
+    labels = ('MA','DZ','TN','LY')
+    out = []
+    for a in labels:
+        gold = sum(int(row[f'{a}>{b}']) for b in labels)
+        predicted = sum(int(row[f'{b}>{a}']) for b in labels)
+        out.append(2*int(row[f'{a}>{a}'])/(gold+predicted) if gold+predicted else 0)
+    return mean(out)
+
+
+def recall(row):
+    labels = ('MA','DZ','TN','LY')
+    correct = sum(int(row[f'{a}>{a}']) for a in labels)
+    return correct/sum(int(row[f'{a}>{b}']) for a in labels for b in labels)
+
+
+def verify_separate_accounts():
+    folder = DATA / 'separate_accounts'
+    runs = defaultdict(list)
+    for row in read('confusion_counts',folder):
+        score = macro_f1 if row['set'].startswith(('qadi','nadi')) else recall
+        runs[row['condition'],row['set']].append(score(row))
+    scores = {}
+    for row in read('metrics',folder):
+        c = row['condition']
+        for k in ('qadi_ar','qadi_az','nadi23_ar','nadi23_az','myc_arabic','myc_latin','myc_mixed','narabizi','tunizi'):
+            check(len(runs[c,k])==5,(c,k))
+            scores[c,k] = mean(runs[c,k])
+        scores[c,'gap'] = scores[c,'qadi_ar']-scores[c,'qadi_az']
+        scores[c,'combined'] = mean(scores[c,k] for k in SIZES)
+        for k in ('qadi_ar','qadi_az','gap','nadi23_ar','nadi23_az','myc_arabic','myc_latin','myc_mixed','narabizi','tunizi','combined'):
+            same(scores[c,k],row[k],(c,k))
+    check(len(scores)==16*11,'Conditions with separate accounts')
+    families = defaultdict(list)
+    for row in read('tests',folder):
+        a,_,b = row['comparison'].partition(' - ')
+        k = row['scope']
+        same(scores[a,k]-(scores[b,k] if b else 0),row['difference'],(a,b,k))
+        low,high = map(float,row['CI95'].strip('[]').split(','))
+        check(low <= float(row['difference']) <= high,(a,b,k))
+        families[row['family']].append((float(row['p']),row['p_holm']))
+    check(sorted(map(len,families.values()))==[2,3,8,11,14],'Families with separate accounts')
+    for name,rows in families.items():
+        for x,(_,saved) in zip(holm([p for p,_ in rows]),rows):
+            same(x,saved,name)
+    check(len(read('trainings',folder))==60,'Trainings')
+    print(f"QADI with separate accounts, C0 macro-F1 {scores['C0','qadi_ar']:.3f} -> {scores['C0','qadi_az']:.3f}")
+    print('PASS: 16 conditions and 38 tests with separate accounts.')
+
+
+def verify_annotations():
+    folder = DATA.parent / 'annotations'
+    rows = read('acceptability_250',folder)
+    check(len(rows)==250 and len({r['text_id'] for r in rows})==250,'Judged texts')
+    for r in rows:
+        check(all(r['accepted_'+c] in ('yes','no','unsure') for c in ('MA','DZ','TN','LY')),r['text_id'])
+    own = lambda qadi,answer: sum(r['accepted_'+r['corpus_label']]==answer for r in rows if (r['corpus']=='qadi_test')==qadi)
+    check([own(False,'yes'),own(False,'no'),own(True,'yes'),own(True,'no')]==[121,4,61,32],'Label country')
+    errors = [r['plausible_MA'] for r in read('errors_60',folder)]
+    check([errors.count(a) for a in ('yes','no','unsure')]==[19,13,28],'Counted errors')
+    print('PASS: 250 judged texts and 60 counted errors.')
+
+
 if __name__=='__main__':
     verify()
+    verify_separate_accounts()
+    verify_annotations()

@@ -1,0 +1,61 @@
+text_id,corpus,corpus_text_id,corpus_label,model,model_seed,predicted_country,plausible_MA,sampling_seed
+Q4D2TDD,myc_latin,row 4471,MA,C4,42,LY,unsure,42
+Q86ZLHC,myc_latin,row 14665,MA,C4,42,DZ,unsure,42
+QBL3Z7U,myc_latin,row 17964,MA,C4,42,LY,no,42
+QCWK7HS,myc_latin,row 6297,MA,C4,42,TN,no,42
+QHA227W,myc_latin,row 4526,MA,C4,42,TN,yes,42
+QNBJ5FD,myc_latin,row 10575,MA,C4,42,LY,unsure,42
+QPBR44W,myc_latin,row 10469,MA,C4,42,DZ,yes,42
+QVPRWCZ,myc_latin,row 16538,MA,C4,42,LY,no,42
+QZ34QKW,myc_latin,row 15361,MA,C4,42,DZ,no,42
+QZP9VWY,myc_latin,row 4642,MA,C4,42,TN,unsure,42
+Q3SV756,myc_latin,row 17993,MA,S0-dz,42,TN,no,42
+Q9WW32V,myc_latin,row 6205,MA,S0-dz,42,TN,unsure,42
+QCL9UAD,myc_latin,row 15278,MA,S0-dz,42,DZ,yes,42
+QDNKMLD,myc_latin,row 10402,MA,S0-dz,42,TN,unsure,42
+QF2L7SF,myc_latin,row 4353,MA,S0-dz,42,LY,unsure,42
+QMZPAAJ,myc_latin,row 14550,MA,S0-dz,42,DZ,yes,42
+QN2WZ4F,myc_latin,row 4423,MA,S0-dz,42,DZ,yes,42
+QPN27HK,myc_latin,row 4185,MA,S0-dz,42,DZ,no,42
+QSMNRKU,myc_latin,row 10438,MA,S0-dz,42,TN,unsure,42
+QVPBTTC,myc_latin,row 16626,MA,S0-dz,42,LY,no,42
+Q2WHLBJ,narabizi,"train, sent_id 1088",DZ,C4,42,TN,unsure,42
+Q4CB326,narabizi,"train, sent_id 3150",DZ,C4,42,TN,no,42
+Q59Q2JG,narabizi,"dev, sent_id 9358",DZ,C4,42,MA,yes,42
+QHSPXYV,narabizi,"train, sent_id 46",DZ,C4,42,LY,unsure,42
+QKXCWKG,narabizi,"train, sent_id 290",DZ,C4,42,MA,no,42
+QRLPJCK,narabizi,"train, sent_id 4502",DZ,C4,42,MA,unsure,42
+QUZ8F48,narabizi,"train, sent_id 1756",DZ,C4,42,TN,unsure,42
+QWJ7N5C,narabizi,"train, sent_id 25",DZ,C4,42,MA,no,42
+QXPDGFE,narabizi,"train, sent_id 2177",DZ,C4,42,MA,yes,42
+QZ58V5V,narabizi,"train, sent_id 93",DZ,C4,42,TN,yes,42
+Q4DJ2DF,narabizi,"train, sent_id 541",DZ,S0-dz,42,TN,yes,42
+Q67V8PG,narabizi,"train, sent_id 775",DZ,S0-dz,42,TN,yes,42
+Q7J5TZW,narabizi,"train, sent_id 4513",DZ,S0-dz,42,LY,unsure,42
+QAKLAW5,narabizi,"train, sent_id 9278",DZ,S0-dz,42,TN,no,42
+QCNSWSZ,narabizi,"train, sent_id 546",DZ,S0-dz,42,MA,unsure,42
+QEHNEXM,narabizi,"dev, sent_id 3392",DZ,S0-dz,42,MA,yes,42
+QGFJKJK,narabizi,"train, sent_id 3918",DZ,S0-dz,42,MA,unsure,42
+QMKD9GK,narabizi,"train, sent_id M2S22",DZ,S0-dz,42,MA,yes,42
+QTPGK7B,narabizi,"train, sent_id 4598",DZ,S0-dz,42,TN,unsure,42
+QXH72BZ,narabizi,"train, sent_id 305",DZ,S0-dz,42,TN,yes,42
+Q52BKVG,tunizi,line 208,TN,C4,42,DZ,yes,42
+Q8MLWDE,tunizi,line 2485,TN,C4,42,LY,unsure,42
+QBN2L9H,tunizi,line 1261,TN,C4,42,DZ,yes,42
+QBT8FT5,tunizi,line 191,TN,C4,42,DZ,unsure,42
+QL7NKVU,tunizi,line 2155,TN,C4,42,DZ,unsure,42
+QNC7UXJ,tunizi,line 645,TN,C4,42,DZ,unsure,42
+QT546ZP,tunizi,line 1806,TN,C4,42,DZ,unsure,42
+QX5JB65,tunizi,line 185,TN,C4,42,DZ,yes,42
+QXDE33W,tunizi,line 1934,TN,C4,42,LY,unsure,42
+QYQ8DJT,tunizi,line 1253,TN,C4,42,DZ,unsure,42
+Q5ABMSD,tunizi,line 1786,TN,S0-dz,42,LY,unsure,42
+Q5G74B6,tunizi,line 231,TN,S0-dz,42,MA,unsure,42
+Q5GLD75,tunizi,line 1182,TN,S0-dz,42,DZ,yes,42
+Q8FT935,tunizi,line 2550,TN,S0-dz,42,LY,unsure,42
+Q93HHWM,tunizi,line 2196,TN,S0-dz,42,LY,unsure,42
+QDDDCQK,tunizi,line 633,TN,S0-dz,42,DZ,unsure,42
+QFCCB9T,tunizi,line 216,TN,S0-dz,42,MA,no,42
+QGLDDEN,tunizi,line 208,TN,S0-dz,42,DZ,yes,42
+QK5U6BK,tunizi,line 1196,TN,S0-dz,42,MA,yes,42
+QYCDDZ6,tunizi,line 1929,TN,S0-dz,42,MA,no,42

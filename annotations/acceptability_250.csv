@@ -1,0 +1,251 @@
+text_id,corpus,corpus_text_id,corpus_label,accepted_MA,accepted_DZ,accepted_TN,accepted_LY,language_MA,language_DZ,language_TN,language_LY,sampling_seed
+X387RML,myc_latin,row 13815,MA,yes,yes,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+X392JUZ,myc_latin,repeated text,MA,unsure,unsure,unsure,unsure,French,French,French,other,42
+X3J2PVF,myc_latin,row 13081,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+X42BMRK,myc_latin,repeated text,MA,unsure,unsure,unsure,unsure,other,other,other,other,42
+X4RXNL8,myc_latin,repeated text,MA,unsure,unsure,unsure,unsure,other,other,other,other,42
+X5KJAB5,myc_latin,row 7152,MA,yes,yes,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+X5UY3X2,myc_latin,repeated text,MA,unsure,unsure,unsure,unsure,French,French,French,French,42
+X5XLV3E,myc_latin,row 18217,MA,unsure,unsure,unsure,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+X63438U,myc_latin,repeated text,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+X79BBUD,myc_latin,row 19001,MA,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+X84RS3T,myc_latin,row 6292,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+X8G4BKQ,myc_latin,row 9967,MA,unsure,unsure,unsure,unsure,other,other,other,other,42
+X8H4JD7,myc_latin,row 6523,MA,yes,no,no,no,mixed,mixed,mixed,mixed,42
+X8LPYF6,myc_latin,row 13801,MA,yes,no,no,no,Arabizi,mixed,Arabizi,Arabizi,42
+X9D2CPP,myc_latin,row 6237,MA,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+X9R66HW,myc_latin,row 5434,MA,unsure,unsure,unsure,unsure,French,French,French,French,42
+XANEV86,myc_latin,row 10238,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XAWSTHQ,myc_latin,row 2574,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XCRJJGH,myc_latin,row 17633,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XDDADWZ,myc_latin,row 19834,MA,unsure,unsure,unsure,unsure,French,French,French,French,42
+XDY76BF,myc_latin,row 5068,MA,yes,no,no,no,mixed,mixed,mixed,Arabizi,42
+XEAJN8V,myc_latin,row 18152,MA,unsure,unsure,unsure,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+XESQJTQ,myc_latin,row 1107,MA,unsure,unsure,unsure,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+XFXAQMH,myc_latin,row 9524,MA,yes,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+XGKXSFK,myc_latin,row 14124,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XGPWV5E,myc_latin,row 14640,MA,yes,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+XH3C4JH,myc_latin,row 12106,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XJ4QU8H,myc_latin,row 8529,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XJB64SL,myc_latin,repeated text,MA,yes,no,no,no,mixed,mixed,mixed,mixed,42
+XK27DKH,myc_latin,row 12963,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XK98HXY,myc_latin,row 14754,MA,unsure,unsure,unsure,unsure,other,other,other,other,42
+XKBBM3D,myc_latin,row 16454,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XKNNK22,myc_latin,row 19398,MA,unsure,unsure,unsure,unsure,English,other,English,other,42
+XLQK762,myc_latin,row 11852,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XMRZ99P,myc_latin,row 18961,MA,yes,yes,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XQXR48X,myc_latin,row 5206,MA,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+XRLGVNL,myc_latin,row 8982,MA,yes,yes,yes,yes,Arabizi,mixed,Arabizi,mixed,42
+XRTU985,myc_latin,row 16898,MA,unsure,unsure,unsure,unsure,other,other,other,other,42
+XSUW3CM,myc_latin,row 17984,MA,yes,no,no,no,mixed,mixed,mixed,mixed,42
+XT2NJTR,myc_latin,row 6509,MA,unsure,unsure,unsure,unsure,English,English,English,English,42
+XVVV65L,myc_latin,row 16792,MA,yes,no,no,no,mixed,mixed,mixed,mixed,42
+XWJW68A,myc_latin,row 19035,MA,yes,no,no,no,mixed,mixed,mixed,mixed,42
+XWMYK69,myc_latin,row 13257,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XX43992,myc_latin,row 4762,MA,yes,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+XX58AXU,myc_latin,row 13593,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XXF7PEK,myc_latin,row 5259,MA,yes,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+XXGK38E,myc_latin,row 18755,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XXW3THV,myc_latin,repeated text,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XY243HF,myc_latin,row 6151,MA,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XY7PNEY,myc_latin,row 6842,MA,yes,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+X33X7G3,narabizi,"test, sent_id 687",DZ,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+X4Z2KQP,narabizi,"test, sent_id M2S13",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+X52NJJP,narabizi,"train, sent_id 4375",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+X583VHS,narabizi,"train, sent_id 1304",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+X59LM9B,narabizi,"train, sent_id 4637",DZ,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+X5QMBZM,narabizi,"test, sent_id 4443",DZ,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+X5RYE54,narabizi,"train, sent_id 4048",DZ,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+X6K5RJC,narabizi,"test, sent_id 1810",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+X6X9BAL,narabizi,"train, sent_id M1S18",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+X8D24QC,narabizi,"train, sent_id 22",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+X8HYLJT,narabizi,"train, sent_id M3S65",DZ,no,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+X95LYW7,narabizi,"dev, sent_id M1S5",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XACH5MP,narabizi,"train, sent_id 9353",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XAWEB6E,narabizi,"dev, sent_id 2772",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XCREAFW,narabizi,"train, sent_id M3S15",DZ,yes,yes,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XCWBT3Q,narabizi,"dev, sent_id 4610",DZ,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XE7PPMY,narabizi,"train, sent_id 4598",DZ,no,yes,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XECH4N5,narabizi,"train, sent_id 3344",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XF2XUPR,narabizi,"train, sent_id 564",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XF3ABWV,narabizi,"train, sent_id 9320",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XG57LK3,narabizi,"train, sent_id 4432",DZ,no,yes,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XG5VPHG,narabizi,"train, sent_id 1141",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XG84RPS,narabizi,"train, sent_id 9345",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XH8SLU8,narabizi,"train, sent_id 3601",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XHC9JQ9,narabizi,"train, sent_id 1754",DZ,unsure,unsure,unsure,unsure,mixed,mixed,mixed,mixed,42
+XJJLKMB,narabizi,"train, sent_id 716",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XKSRZLX,narabizi,"dev, sent_id 2482",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XKUCKZV,narabizi,"train, sent_id 3818",DZ,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+XKWV7P3,narabizi,"train, sent_id M4S72",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XL4ACPL,narabizi,"test, sent_id M3S49",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XLEFJ9F,narabizi,"train, sent_id 2200",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XNMJX37,narabizi,"train, sent_id 4511",DZ,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+XP9KK6B,narabizi,"train, sent_id 534",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XPVFNZN,narabizi,"train, sent_id 726",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XQFMC5Z,narabizi,"test, sent_id 1914",DZ,unsure,unsure,unsure,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+XQYQKJU,narabizi,"train, sent_id 9371",DZ,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+XSR446M,narabizi,"train, sent_id 542",DZ,yes,yes,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XTKSL7U,narabizi,"dev, sent_id 4339",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XUBSB5B,narabizi,"train, sent_id M3S57",DZ,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XUSFWVS,narabizi,"train, sent_id 1242",DZ,yes,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+XVH5ZEC,narabizi,"train, sent_id 4588",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XVT68FA,narabizi,"train, sent_id 3013",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XWQE8N6,narabizi,"train, sent_id 4556",DZ,no,yes,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XWU24ZU,narabizi,"train, sent_id 3520",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XX4W95B,narabizi,"train, sent_id 2262",DZ,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+XXRKYFF,narabizi,"train, sent_id 2177",DZ,yes,yes,no,no,mixed,mixed,mixed,mixed,42
+XYN28EZ,narabizi,"train, sent_id 84",DZ,yes,yes,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XYRFD8S,narabizi,"train, sent_id 1591",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XYUSCXU,narabizi,"train, sent_id 3437",DZ,no,yes,no,no,mixed,mixed,mixed,mixed,42
+XZADL3P,narabizi,"train, sent_id M4S42",DZ,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+X37C6KX,qadi_test,1030936460801785984,DZ,unsure,unsure,unsure,unsure,other,other,other,other,42
+X3FWKEH,qadi_test,1001240977833590784,DZ,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X3Y45A9,qadi_test,1085482864886591616,DZ,no,no,unsure,yes,mixed,mixed,mixed,mixed,42
+X489UY8,qadi_test,1172573562072391680,DZ,yes,yes,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+X4ZZFPF,qadi_test,942168961642360832,DZ,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X5B2GAB,qadi_test,935984622369898368,DZ,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X64G6W5,qadi_test,1186011763554357248,DZ,yes,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+X77U8CW,qadi_test,950279582401335168,DZ,unsure,unsure,unsure,unsure,Arabic,Arabic,Arabic,Arabic,42
+X7KEV7Q,qadi_test,1169005429529202688,DZ,yes,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+XA4NTRR,qadi_test,1122888870587183232,DZ,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XCM9LMQ,qadi_test,941437062804361216,DZ,no,no,unsure,unsure,Arabic,Arabic,Arabic,Arabic,42
+XE7KZT6,qadi_test,1044638971471564800,DZ,yes,yes,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+XF6YG79,qadi_test,829431828083834880,DZ,no,no,no,no,Arabic,mixed,Arabic,mixed,42
+XFDBNU5,qadi_test,1184540965714968576,DZ,yes,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+XHKNCFL,qadi_test,951871623656820736,DZ,no,unsure,unsure,no,Arabic,Arabic,Arabic,Arabic,42
+XKAJZC3,qadi_test,957368585550262400,DZ,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XM7SMA2,qadi_test,959823875260461056,DZ,no,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+XQAPKT8,qadi_test,948326122596519936,DZ,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XSK7JDT,qadi_test,655784037957705728,DZ,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XUUQWGP,qadi_test,740154905902612480,DZ,yes,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+XWAA4NQ,qadi_test,1000456158384148352,DZ,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XXYAT7A,qadi_test,808392834730618880,DZ,no,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+XZAPPUS,qadi_test,1154495894705696768,DZ,unsure,unsure,unsure,unsure,Arabic,Arabic,Arabic,Arabic,42
+XZCDT7C,qadi_test,776548513882800128,DZ,no,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+XZKYQHW,qadi_test,1189473272519385088,DZ,no,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+X2NWR8W,qadi_test,865661929804648448,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+X2PZAL6,qadi_test,789008421777440768,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+X328KY4,qadi_test,995997985510166400,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+X7V342G,qadi_test,1097630817407434752,LY,no,no,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+X89M42P,qadi_test,646441406916116480,LY,unsure,unsure,unsure,yes,Arabic,Arabic,Arabic,Arabic,42
+X9UV7JU,qadi_test,492391193062699008,LY,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XAXFN83,qadi_test,1170785513160269824,LY,unsure,yes,unsure,yes,Arabic,Arabic,Arabic,Arabic,42
+XBRM26D,qadi_test,852436994881990656,LY,yes,yes,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+XCLVTCM,qadi_test,1138598277467824000,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XDGLQHP,qadi_test,977166121383194624,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XE5PLFG,qadi_test,1088776255405727616,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XEBBM4B,qadi_test,1120063728089817216,LY,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XLYLPXJ,qadi_test,975495801945411584,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XMT9Y25,qadi_test,977990795872620416,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XPC4TY3,qadi_test,1003543424577032192,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XQMD8A4,qadi_test,736048980648333312,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XQXVU2Q,qadi_test,940223836489953152,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XSL2SBK,qadi_test,978631367134187648,LY,no,yes,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+XUP3HJ3,qadi_test,845764783680970752,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XUPJPLC,qadi_test,1107259511520268416,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XXT4WKF,qadi_test,1176293730002886912,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XYC3WVR,qadi_test,879083011614134272,LY,yes,yes,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+XZ68EVR,qadi_test,885052314482094080,LY,unsure,unsure,unsure,unsure,Arabic,Arabic,Arabic,Arabic,42
+XZB34ZW,qadi_test,744629859125702656,LY,unsure,unsure,unsure,unsure,Arabic,Arabic,Arabic,Arabic,42
+XZNUKJQ,qadi_test,1121398511533219840,LY,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+X2G875Y,qadi_test,1079411660551532416,MA,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X59ES3D,qadi_test,1181573365531889664,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X5ZEHFU,qadi_test,1026203288180535168,MA,yes,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+X5ZQAWW,qadi_test,1177673437558562816,MA,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X65NZJT,qadi_test,1157994407699931136,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X65YWPJ,qadi_test,1022107080591855616,MA,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X6DW3GQ,qadi_test,855203234914414592,MA,yes,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+X78W42M,qadi_test,867172655631388672,MA,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X7NHC28,qadi_test,1133091215883362432,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X8E7SJJ,qadi_test,1022987016361762816,MA,yes,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+X9PVANP,qadi_test,826511906999500800,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XCC62KV,qadi_test,1068236604450459648,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XFLLDGH,qadi_test,1036220361745068032,MA,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XHGABMS,qadi_test,1103807181105831936,MA,yes,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+XKFXWXW,qadi_test,1052704723869024384,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XLLZZJ4,qadi_test,1152298832056786944,MA,yes,yes,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+XLSNSNJ,qadi_test,1164956168382550016,MA,no,no,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+XR89V57,qadi_test,1167944794804342784,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XSW7BJN,qadi_test,1098280774233702400,MA,yes,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XV27KH9,qadi_test,1039890262124912640,MA,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XV97RWP,qadi_test,1036228423855812608,MA,yes,yes,no,no,Arabic,Arabic,Arabic,Arabic,42
+XXP3374,qadi_test,1147073528111521792,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XY3MUVC,qadi_test,1153254326913130496,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XZ2TPD8,qadi_test,1152947108015722496,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XZ9JPJE,qadi_test,1145320909835788416,MA,yes,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X3CLTE5,qadi_test,559649030608023616,TN,no,no,yes,no,Arabic,Arabic,Arabic,Arabic,42
+X3PSERD,qadi_test,1153050691818151936,TN,no,yes,yes,no,Arabic,Arabic,Arabic,Arabic,42
+X5KYTVB,qadi_test,924523590338384000,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X66VJLZ,qadi_test,1111631761199587200,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+X68N4HT,qadi_test,790254933224386560,TN,no,no,yes,no,Arabic,Arabic,Arabic,Arabic,42
+X82988Y,qadi_test,576503823713361920,TN,no,no,yes,no,Arabic,Arabic,Arabic,Arabic,42
+X9JW5UR,qadi_test,1181918265842503680,TN,no,yes,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+XA9PMS7,qadi_test,961622866830741632,TN,no,no,no,yes,Arabic,Arabic,Arabic,Arabic,42
+XAVAJ6R,qadi_test,1155244438425391104,TN,unsure,unsure,yes,unsure,Arabic,Arabic,Arabic,Arabic,42
+XBSRXLZ,qadi_test,1086915624067043200,TN,no,no,yes,no,Arabic,Arabic,Arabic,Arabic,42
+XCLWLVH,qadi_test,1089929863795040384,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XCMLUXU,qadi_test,946859650791723008,TN,no,no,no,no,mixed,mixed,mixed,mixed,42
+XE5PCAD,qadi_test,1170026934484516864,TN,yes,yes,yes,yes,Arabic,Arabic,Arabic,Arabic,42
+XESYZFQ,qadi_test,1124614560080637952,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XFW6Y5B,qadi_test,693184781887148032,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XFYTM6R,qadi_test,619970832702566400,TN,unsure,unsure,unsure,unsure,Arabic,Arabic,Arabic,Arabic,42
+XHUNPNB,qadi_test,1080023688421036032,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XK74HMX,qadi_test,946790795444703232,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XLGARMD,qadi_test,759151965733548032,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XQ74WZE,qadi_test,964439145635598336,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XR5HFHW,qadi_test,677125097858195456,TN,no,yes,yes,no,Arabic,Arabic,Arabic,Arabic,42
+XS28MM7,qadi_test,671303196292325376,TN,no,no,yes,no,Arabic,Arabic,Arabic,Arabic,42
+XXQETVD,qadi_test,1025388159650156416,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XXRT2PL,qadi_test,660494464331423744,TN,no,no,no,no,Arabic,Arabic,Arabic,Arabic,42
+XYGFFCP,qadi_test,1059107956187451392,TN,no,yes,yes,no,Arabic,Arabic,Arabic,Arabic,42
+X2U3664,tunizi,line 1720,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+X3H9A9T,tunizi,line 533,TN,no,yes,yes,no,mixed,mixed,mixed,mixed,42
+X3HEL2M,tunizi,line 2454,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+X3V7KCN,tunizi,line 2551,TN,no,no,yes,no,mixed,mixed,mixed,Arabizi,42
+X3W54M9,tunizi,line 1273,TN,unsure,yes,yes,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+X4GEP7V,tunizi,line 594,TN,unsure,unsure,unsure,unsure,mixed,mixed,mixed,mixed,42
+X52EEDL,tunizi,line 2220,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+X5J8K85,tunizi,line 2886,TN,no,no,yes,no,mixed,mixed,Arabizi,mixed,42
+X5NJAUC,tunizi,line 963,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+X6DGEPE,tunizi,line 1910,TN,no,yes,yes,yes,mixed,mixed,mixed,mixed,42
+X6E6YSK,tunizi,line 1387,TN,unsure,unsure,unsure,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+X6VK3BF,tunizi,line 361,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+X7ZC4DR,tunizi,line 2421,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+X9CR2KL,tunizi,line 618,TN,no,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+X9FHEWH,tunizi,line 2814,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+X9MGK7C,tunizi,line 2569,TN,no,no,yes,no,mixed,mixed,Arabizi,mixed,42
+XB35GHU,tunizi,line 1077,TN,unsure,unsure,unsure,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+XCCD2GK,tunizi,line 693,TN,yes,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+XCWWQJF,tunizi,line 690,TN,yes,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+XEV2FLY,tunizi,line 2534,TN,no,yes,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XF7JSCT,tunizi,line 2537,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XF9ANZH,tunizi,line 94,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XGJ2J6P,tunizi,line 967,TN,unsure,unsure,unsure,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+XJNMWGD,tunizi,line 1303,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XJXTKWZ,tunizi,line 2879,TN,yes,yes,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XK4AA3N,tunizi,line 1071,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XKSL2ZA,tunizi,line 177,TN,yes,no,no,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XKWX9G2,tunizi,line 2897,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XL7MDNT,tunizi,line 1061,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XMGZG82,tunizi,line 2123,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XMH9FDR,tunizi,repeated text,TN,unsure,unsure,unsure,unsure,French,French,French,other,42
+XMNK6X7,tunizi,line 250,TN,no,yes,yes,no,mixed,mixed,mixed,mixed,42
+XMRYZDA,tunizi,line 1952,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XMZYJWY,tunizi,line 952,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XN7MU34,tunizi,line 2350,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XNZN7GC,tunizi,line 808,TN,no,no,yes,yes,mixed,mixed,Arabizi,mixed,42
+XP6RYP2,tunizi,line 2143,TN,unsure,unsure,unsure,unsure,French,French,French,French,42
+XRSSZR8,tunizi,line 568,TN,no,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42
+XSHRUNF,tunizi,line 2205,TN,no,no,yes,no,Arabizi,Arabizi,Arabizi,Arabizi,42
+XSWNBUA,tunizi,line 1126,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XTV6QBX,tunizi,line 205,TN,no,no,yes,no,Arabizi,mixed,mixed,Arabizi,42
+XTY9YSH,tunizi,line 615,TN,yes,yes,yes,no,mixed,mixed,mixed,mixed,42
+XU3FDF7,tunizi,line 1497,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XUZ4P5F,tunizi,line 2701,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XVPFSDY,tunizi,line 1023,TN,unsure,unsure,unsure,unsure,French,French,French,mixed,42
+XWG3EYB,tunizi,repeated text,TN,unsure,yes,unsure,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+XWTKUPV,tunizi,line 255,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XYMX6BH,tunizi,line 1886,TN,unsure,unsure,unsure,unsure,Arabizi,Arabizi,Arabizi,Arabizi,42
+XZEQXEE,tunizi,line 1726,TN,no,no,yes,no,mixed,mixed,mixed,mixed,42
+XZPCDUX,tunizi,repeated text,TN,yes,yes,yes,yes,Arabizi,Arabizi,Arabizi,Arabizi,42

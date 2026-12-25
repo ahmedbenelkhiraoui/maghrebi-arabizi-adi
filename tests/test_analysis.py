@@ -2,7 +2,7 @@ import unittest
 import numpy as np
 from analysis import density, metrics
 from baseline import CMAP, rule_translit
-from verify import holm
+from verify import holm, macro_f1, recall
 
 
 class AnalysisTest(unittest.TestCase):
@@ -30,6 +30,14 @@ class AnalysisTest(unittest.TestCase):
         obs,d = metrics.bootstrap_distinct_items(p,y,p[:,:2],y[:2],B=10)
         self.assertEqual(obs,0)
         self.assertTrue((d==0).all())
+
+    def test_counts(self):
+        labels = ('MA','DZ','TN','LY')
+        row = {f'{a}>{b}':int(a==b) for a in labels for b in labels}
+        self.assertEqual((macro_f1(row),recall(row)),(1,1))
+        row['MA>MA'],row['MA>DZ'] = 0,1
+        self.assertAlmostEqual(macro_f1(row),(0+2/3+1+1)/4)
+        self.assertAlmostEqual(recall(row),.75)
 
     def test_density(self):
         lines = ['# text = sample','1\t_\t_\t_\t_\t_\t_\t_\t_\tLangO=fr',

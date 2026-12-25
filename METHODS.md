@@ -4,7 +4,7 @@ These steps describe the recorded experimental design. Exact recovery depends on
 
 ## 1. Assemble the data locally
 
-1. Obtain [QADI](https://aclanthology.org/2021.wanlp-1.1/) and [NADI-2023](https://aclanthology.org/2023.arabicnlp-1.62/) through the providers. Keep MA, DZ, TN and LY. Use 8,000 QADI training tweets per country (sampling seed 42), official QADI development and test splits, and the NADI-2023 development split as an external test. Do not tune on the latter. The NADI-2021 and MADAR script census is separate.
+1. Obtain [QADI](https://aclanthology.org/2021.wanlp-1.1/), in the copy named below, and [NADI-2023](https://aclanthology.org/2023.arabicnlp-1.62/) through the providers. Keep MA, DZ, TN and LY. The experiments use a public copy of QADI on Hugging Face, [Abdelrahman-Rezk/Arabic_Dialect_Identification](https://huggingface.co/datasets/Abdelrahman-Rezk/Arabic_Dialect_Identification): 8,000 tweets per country from its training part (sampling seed 42), and its validation and test parts as development and test sets. These are **not** official QADI partitions. The official release has no development set and a different test set. The method and seed of the copy's split are not documented, and it does not separate accounts (see section 5). An earlier version of this guide called these parts official, which was wrong. The official NADI-2023 development split is an external test. Do not tune on it. The NADI-2021 and MADAR script census is separate.
 2. Replace URLs and mentions with placeholders. Keep Arabic, Latin, digits and spaces. Treat line breaks as spaces, shorten runs of three or more identical characters to two and collapse extra spaces. Keep Arabizi digits. Preserve item order, IDs and labels privately across the two scripts.
 3. Acquire [MYC](https://github.com/MouadJb/MYC), [NArabizi](https://github.com/UniversalDependencies/UD_Maghrebi_Arabic_French-Arabizi) and [TUNIZI](https://github.com/chaymafourati/TUNIZI-Sentiment-Analysis-Tunisian-Arabizi-Dataset). Check counts after filtering and deduplication. MYC has 12,543 Arabic, 4,439 Latin and 1,479 mixed texts. The Algerian and Tunisian natural evaluations use 1,286 and 2,949 items. Only the three natural Latin-script sets enter combined macro recall. Corpus membership acts as the country label.
 4. The parallel resource of [Touileb and Barnes](https://aclanthology.org/2021.findings-acl.324/) overlaps 1,230 of the 1,286 normalized NArabizi sentences. Exclude it from transliterator training.
@@ -41,6 +41,20 @@ For a bootstrap draw, sample seeds and items with replacement. Keep paired predi
 Use the Universal Dependencies revision and split digests in `results/density_method.json`. Parse train, dev and test with `analysis.density.parse_ud`. Deduplicate on sentence text and align normalized text keys bijectively with the local evaluation order. Count both LangO=fr and lango=fr on integer-ID words. Divide the sum by word count per sentence. The corrected bin sizes are 341, 395, 331, 219. For MYC mixed use the fraction of whitespace tokens containing a Latin character, with upper-inclusive cutoffs 0.25, 0.5 and 0.75.
 
 Pass dictionaries keyed by `narabizi` and `myc_mixed` to `analysis.density.evaluate(assignment, correct)`. Assign each item a zero-based bin number. Supply binary correctness arrays of shape (6, 5, items) in C0r, C4, C5, S0-dz, S2-dz, F order. The primary calculation restarts the random generator separately for each bin. The sensitivity calculation explicitly shares model seed draws across the two bins and samples their items separately. Both use low minus high.
+
+## 5. Accounts shared by QADI training and test tweets
+
+`results/qadi_partition.json` holds the counts. No file names the account of a tweet, so the accounts were recovered as follows.
+
+1. Match each text of the training sample and of the test set to the public copy and take its tweet number. The development set was not matched, so its overlap is unknown.
+2. The numbers in the copy are rounded. Take the only number of the official QADI training list within 256. For 96 tweets there was no single candidate, and the number of the copy was used.
+3. Ask the public embed service of X for the tweet and read the account. Accept it if at least half of the Arabic words of our text are in the tweet. All words were found for 29,500 of the 29,509 accepted tweets. Keep a salted code only.
+
+The account is known for 1,288 of 1,440 test tweets (206 accounts) and 28,221 of 32,000 training tweets. All 206 test accounts also occur in the training sample.
+
+**Runs with separate accounts.** A stricter rule (at least 90% of the words, one matching tweet) leaves 29,503 tweets of 325 eligible accounts. The accounts of each country are divided into five parts. Run k uses seed k of the list above and is tested on part k. Development accounts are kept apart from training accounts. Training has 4,750 tweets per country; test sets are balanced, with at most 20 tweets per account. Over the five runs, 284 accounts contribute 2,996 test tweets. The control C0-shared has the same size and test sets, but 50 or 51 of the 56 to 59 test accounts of each run also occur in its training tweets. The settings of section 3 are unchanged. The runs used PyTorch 2.14.1 and Transformers 5.24.1. `results/separate_accounts/` holds the design, scores, tests, counts per run and trainings.
+
+The two QADI versions differ in training size, class balance and test tweets as well as in accounts. Only the control isolates shared accounts. The accounts of NADI-2023 were not compared with those of QADI. Tweets that are no longer public cannot be matched again, so a later recovery will give fewer accounts.
 
 ## Scope
 

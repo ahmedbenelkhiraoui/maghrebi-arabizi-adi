@@ -1,0 +1,62 @@
+{
+  "copy": "https://huggingface.co/datasets/Abdelrahman-Rezk/Arabic_Dialect_Identification",
+  "rows_18_countries": {
+    "train": 440052,
+    "validation": 9164,
+    "test": 8981
+  },
+  "split_method_and_seed": "not documented by the copy",
+  "four_countries": {
+    "train": {
+      "MA": 11082,
+      "DZ": 15542,
+      "TN": 8880,
+      "LY": 35053
+    },
+    "validation": {
+      "MA": 231,
+      "DZ": 324,
+      "TN": 185,
+      "LY": 730
+    },
+    "test": {
+      "MA": 226,
+      "DZ": 317,
+      "TN": 181,
+      "LY": 716
+    }
+  },
+  "empty_after_cleaning": {
+    "train": 9,
+    "validation": 1,
+    "test": 0
+  },
+  "training_sample": {
+    "per_country": 8000,
+    "seed": 42
+  },
+  "test_pairs_kept": 1435,
+  "account_matching": {
+    "sets": "training sample and test set; the development set was not matched",
+    "number": "the numbers in the copy are rounded; the only number of the official training list within 256 was taken",
+    "unresolved_numbers": {
+      "train": 95,
+      "test": 1
+    },
+    "source": "public embed service of X",
+    "accepted_if": "at least 0.5 of the Arabic words of our text are in the tweet",
+    "accepted": 29509,
+    "all_words_found": 29500
+  },
+  "accounts_known": {
+    "test_tweets": 1288,
+    "test_accounts": 206,
+    "training_tweets": 28221,
+    "training_accounts": 325
+  },
+  "test_accounts_also_in_training": 206,
+  "evaluated_test_tweets": {
+    "account_shared_with_training": 1283,
+    "account_unknown": 152
+  }
+}
