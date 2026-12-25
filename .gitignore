@@ -20,3 +20,17 @@
 !results/density_method.json
 !results/density_recall.csv
 !results/density_tests.csv
+!LICENSE
+!annotations/
+!annotations/LICENSE
+!annotations/README.md
+!annotations/acceptability_250.csv
+!annotations/errors_60.csv
+!results/qadi_partition.json
+!results/class_weights.csv
+!results/separate_accounts/
+!results/separate_accounts/metrics.csv
+!results/separate_accounts/tests.csv
+!results/separate_accounts/confusion_counts.csv
+!results/separate_accounts/trainings.csv
+!results/separate_accounts/design.json
