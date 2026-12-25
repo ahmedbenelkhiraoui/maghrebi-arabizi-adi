@@ -18,7 +18,7 @@ Question 1: What is the language of the text? Answers: Arabizi, Arabic, French, 
 Question 2: Could a speaker of the dialect of [your country] have written it? Answers: yes (it contains colloquial material that a speaker of [your country] could write naturally, also when it is acceptable in other countries); no (it contains a word or form not used in [your country]); unsure (cannot judge, or no colloquial material in the text).
 
 ## errors_60.csv
-60 predictions that differ from the corpus label: ten per natural set for DziriBERT (S0-dz) and for the transliteration front-end (C4), seed 42. They cover 59 distinct texts, because one TUNIZI text (line 208) was drawn for both models. The Moroccan judge, an author, saw the text and the predicted country and knew that all 60 were counted as errors. Of 16 answers "no" for which evidence was requested, 3 became "unsure"; the file holds the final answers.
+60 predictions that differ from the corpus label: ten per natural set for DziriBERT (S0-dz) and for the transliteration front-end (C4), seed 42. They cover 59 distinct texts, because one TUNIZI text (line 208) was drawn for both models. Only the Moroccan judge did this task, so each error has one verdict, not four. This judge, an author, saw the text and the predicted country and knew that all 60 were counted as errors. Of 16 answers "no" for which evidence was requested, 3 became "unsure"; the file holds the final answers.
 
 Question (plausible_MA): Could this text come from the proposed country? Answers: yes (colloquial material that a person from this country could write); no (clear evidence against it); unsure (not enough evidence, or a dialect the judge does not master).
 

@@ -5,7 +5,18 @@
     "validation": 9164,
     "test": 8981
   },
-  "split_method_and_seed": "not documented by the copy",
+  "split": {
+    "source": "published code of the provider, github.com/Abdelrahmanrezk/dialect-prediction-with-transformers, commit 025f20fcd4f4265210286202c1211bed84070992",
+    "files": [
+      "notebooks/Split Data into train, validation and test.ipynb",
+      "assets/data_shuffling_split.py",
+      "notebooks/Load Dataset into huggingface.ipynb"
+    ],
+    "tweets": 458197,
+    "method": "2% for validation, then 2% of the rest for testing; both at tweet level, stratified by country (StratifiedShuffleSplit)",
+    "grouped_by_account": false,
+    "seed": "none specified in the published code; exact reproduction of the historical assignment cannot be guaranteed from the code alone"
+  },
   "four_countries": {
     "train": {
       "MA": 11082,
@@ -38,13 +49,13 @@
   "test_pairs_kept": 1435,
   "account_matching": {
     "sets": "training sample and test set; the development set was not matched",
-    "number": "the numbers in the copy are rounded; the only number of the official training list within 256 was taken",
+    "number": "the numbers in the copy are rounded; the same number if it is in the official training list, otherwise the only official number within 256, otherwise the number of the copy",
     "unresolved_numbers": {
       "train": 95,
       "test": 1
     },
     "source": "public embed service of X",
-    "accepted_if": "at least 0.5 of the Arabic words of our text are in the tweet",
+    "accepted_if": "at least 0.5 of the distinct Arabic words (two letters or more) of our cleaned text are in the returned tweet",
     "accepted": 29509,
     "all_words_found": 29500
   },
