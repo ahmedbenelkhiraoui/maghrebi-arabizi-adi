@@ -1,6 +1,6 @@
 # Judgments of native speakers
 
-Two files, one row per judged text. They hold no text, no name and no free comment of a judge.
+Three files, one row per text or per judged error. They hold no text, no name and no free comment of a judge.
 
 ## acceptability_250.csv
 250 texts: 50 random texts from each natural Latin-script set (MYC Latin, NArabizi, TUNIZI) and 25 Arabic-script QADI texts per country. Four native speakers, one each of Moroccan (MA), Algerian (DZ), Tunisian (TN) and Libyan (LY) Arabic, judged all 250 texts, each in a different random order. The Moroccan judge is an author of the paper. Corpus labels were hidden.
@@ -21,6 +21,13 @@ Question 2: Could a speaker of the dialect of [your country] have written it? An
 60 predictions that differ from the corpus label: ten per natural set for DziriBERT (S0-dz) and for the transliteration front-end (C4), seed 42. They cover 59 distinct texts, because one TUNIZI text (line 208) was drawn for both models. Only the Moroccan judge did this task, so each error has one verdict, not four. This judge, an author, saw the text and the predicted country and knew that all 60 were counted as errors. Of 16 answers "no" for which evidence was requested, 3 became "unsure"; the file holds the final answers.
 
 Question (plausible_MA): Could this text come from the proposed country? Answers: yes (colloquial material that a person from this country could write); no (clear evidence against it); unsure (not enough evidence, or a dialect the judge does not master).
+
+## predictions_150.csv
+Predictions of DziriBERT (S0-dz) and of the transliteration front-end (C4) for the 150 texts of `acceptability_250.csv` from the natural sets. Each model has five seeds, so there are 750 predictions per model and 1,500 in total. The `text_id` is the same as in `acceptability_250.csv`. The columns `S0-dz_seed42` to `C4_seed2026` give the predicted country (MA, DZ, TN, LY).
+
+A prediction that differs from `corpus_label` is a counted error. These are the denominators of Section 5.9 of the paper: 143 for S0-dz and 360 for C4. For each counted error, read the answer `accepted_XX` of the speaker of the predicted country XX. For S0-dz 44 are accepted (30.8%) and 47 rejected (32.9%); for C4 127 (35.3%) and 148 (41.1%). The other answers are unsure.
+
+The 95% intervals in the paper are percentile bootstrap intervals: 10,000 resamples of texts within each corpus, with the five seeds of a text kept together. The percentages are exact. Limits recomputed from this file can differ from the printed ones by a few tenths of a percentage point, because the random draws depend on the order of the rows.
 
 ## Limits
 One judge per dialect, so differences between dialects cannot be separated from differences between judges. The judgments are a pilot, not a multi-label gold standard.
@@ -76,4 +83,4 @@ Error task.
 > 9. يمكنك العمل على عدة مراحل. احفظ الملف بصيغة xlsx وبالاسم نفسه، ثم أعده إلى [الباحث].  
 
 ## Licence
-The judgments in this folder are under the Creative Commons Attribution 4.0 International licence (CC BY 4.0, see LICENSE). The texts belong to their corpora and are not included.
+The judgments and predictions in this folder are under the Creative Commons Attribution 4.0 International licence (CC BY 4.0, see LICENSE). The texts belong to their corpora and are not included.

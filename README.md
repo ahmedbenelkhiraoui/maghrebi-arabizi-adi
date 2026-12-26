@@ -43,10 +43,10 @@ The synthetic sets cover four countries. The combined natural evaluation average
 - [Bin statistics](results/density_recall.csv), [density tests](results/density_tests.csv) and [source and method metadata](results/density_method.json) are from analysis 18. The label `original` denotes the primary resampling scheme on **corrected** bins. Each gap is low minus high.
 - [Separate accounts](results/separate_accounts/) holds the runs with separate training and test accounts: design, scores with 95% intervals, 38 tests, confusion counts per run and the 60 trainings. Intervals keep the four decimals saved by the analysis. Counts per account are not released, so the intervals cannot be recomputed from these files.
 - [Origin of the QADI partitions](results/qadi_partition.json) gives sizes, empty items and shared accounts. [Class weights](results/class_weights.csv) gives macro-F1 with equal class weights, F1 per class and the shares of predicted countries.
-- [Judgments of native speakers](annotations/) gives the answers on 250 texts and 60 counted errors, without texts and without personal information, with the exact questions and instructions.
+- [Judgments of native speakers](annotations/) gives the answers on 250 texts and 60 counted errors, and the 1,500 predictions of S0-dz and C4 on the 150 natural texts among them, without texts and without personal information, with the exact questions and instructions.
 - The label `Table 9` in `metrics.csv` is the number in an earlier version of the paper. It is now Table 5.
 - [Reconstruction guide](METHODS.md) lists required data, splits, training settings and limitations.
-- [Analysis functions](analysis/) adapt the classification, bootstrap and language-tag calculations for locally supplied arrays. They cover selected analyses. The aggregate archive does not contain the complete training pipeline, raw annotation forms, account codes, model weights, per-item predictions or restricted corpora.
+- [Analysis functions](analysis/) adapt the classification, bootstrap and language-tag calculations for locally supplied arrays. They cover selected analyses. The aggregate archive does not contain the complete training pipeline, raw annotation forms, account codes, model weights, restricted corpora or per-item predictions other than those in `annotations/`.
 
 ## Optional analysis tests
 
@@ -62,7 +62,7 @@ The tests use synthetic fixtures. For a local analysis, call `analysis.metrics.p
 ## Licences
 
 - Code: MIT, see [LICENSE](LICENSE).
-- Judgments in `annotations/`: CC BY 4.0, see [annotations/LICENSE](annotations/LICENSE).
+- Judgments and predictions in `annotations/`: CC BY 4.0, see [annotations/LICENSE](annotations/LICENSE).
 - Corpora and pre-trained models are not included and keep the terms of their providers.
 
 ## Data access
